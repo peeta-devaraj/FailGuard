@@ -1,0 +1,20 @@
+[
+  {
+    "family": "source_impulse",
+    "snapshot_frame": 18,
+    "onset": 17,
+    "branch_steps": 25,
+    "max_absolute_observation_drift": 0.0,
+    "actions_phases_events_identical": true,
+    "remaining_override_steps_at_snapshot": 0
+  },
+  {
+    "family": "grasp_disruption",
+    "snapshot_frame": 51,
+    "onset": 50,
+    "branch_steps": 25,
+    "max_absolute_observation_drift": 0.0,
+    "actions_phases_events_identical": true,
+    "remaining_override_steps_at_snapshot": 2
+  }
+]

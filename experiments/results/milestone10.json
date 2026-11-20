@@ -1,0 +1,279 @@
+{
+  "status": "engineering_complete",
+  "at_utc": "2026-11-19T05:11:52.666481+00:00",
+  "scope": "M10 FG-052 through FG-055. No publication or M11 work.",
+  "tasks": {
+    "FG-052": "PASS: six byte-identical M9 clips, synchronized causal scores and source-verified outcomes exported",
+    "FG-053": "PASS: React/Vite paired playback, shared seek/speed, scenario and method selection, family/severity filters",
+    "FG-054": "PASS: three individual signals, frozen calibrated thresholds, combined score, event markers, failed/successful recoveries and missed alerts",
+    "FG-055": "PASS: responsive accessible production bundle and exact 60-second captioned demo; not published"
+  },
+  "tests": {
+    "python": {
+      "passed": 7,
+      "failures": 0,
+      "receipt": "experiments/results/milestone10-tests.xml"
+    },
+    "node": {
+      "passed": 6,
+      "failures": 0
+    },
+    "browser": {
+      "passed": 10,
+      "failures": 0,
+      "receipt": "experiments/results/milestone10-browser.json"
+    },
+    "responsive": {
+      "controlsLabeled": true,
+      "hasPair": 2,
+      "scroll": 375,
+      "width": 375
+    },
+    "production_console_errors": 0
+  },
+  "production_build": {
+    "status": "passed",
+    "compiler_builds": 1,
+    "directory": "rescue-lab/dist",
+    "local_preview": "http://127.0.0.1:4173/",
+    "scope": "One Vite production compilation. Versioned demo media and the static 16:9 modal shell were finalized and checked against the completed bundle."
+  },
+  "export": {
+    "status": "passed",
+    "recordings": 6,
+    "scenarios": 2,
+    "frames_checked": 1105,
+    "source_sha256": {
+      "experiments/evaluation/m9-v1/episodes/core-70002-grasp_disruption-medium--full--no_recovery.json.gz": "86bc6f761b17fbf0a3b356e54269a1e5b4c6118a7aec85285c5fee76c5081dc3",
+      "experiments/evaluation/m9-v1/videos/core-70002-grasp_disruption-medium--full--no_recovery.mp4": "08c950e5bf1c8e0e96faec2aacd5c12c7303523ebd7e8817aac5a340be207446",
+      "experiments/evaluation/m9-v1/episodes/core-70002-grasp_disruption-medium--full--fixed_retry.json.gz": "6ae87d80c356e76045e6201802965d0723efae97e0bcc9f4c5aa5e4b143ea3b1",
+      "experiments/evaluation/m9-v1/videos/core-70002-grasp_disruption-medium--full--fixed_retry.mp4": "4842e5f5133a78f07d876c824a0edd6f3194f6b51f690040f6e26ae74bf6144f",
+      "experiments/evaluation/m9-v1/episodes/core-70002-grasp_disruption-medium--full--dqn_seed_1.json.gz": "40642679f797198432047f6fff70f55e207193508f0319507d52e8c2245a6554",
+      "experiments/evaluation/m9-v1/videos/core-70002-grasp_disruption-medium--full--dqn_seed_1.mp4": "999f8ace0032fb049afb4ae46f9084903551607811659412d124afd8898d4571",
+      "experiments/evaluation/m9-v1/episodes/core-70000-source_impulse-high--full--no_recovery.json.gz": "b257abc9c49c12129963bd9ffd0954329db71c427d1787f510ce4a05e2de0bac",
+      "experiments/evaluation/m9-v1/videos/core-70000-source_impulse-high--full--no_recovery.mp4": "8e14132589a49b63937acd5badc6c4b44d0bacab6f53a1e0b33b5c89ee48e473",
+      "experiments/evaluation/m9-v1/episodes/core-70000-source_impulse-high--full--fixed_retry.json.gz": "88b1629109d2c9427b4bd7487c8686f81f5d444f10330c08386eddf314ba7302",
+      "experiments/evaluation/m9-v1/videos/core-70000-source_impulse-high--full--fixed_retry.mp4": "463770e69bcff73bf7682a6b8bc9af8edaf49f7268cf87df0631de0f2b2f3488",
+      "experiments/evaluation/m9-v1/episodes/core-70000-source_impulse-high--full--dqn_seed_1.json.gz": "7c5cd9effd800ad958bed4e1453c0d9882102959b5283f625d5b4b0bb5ffcf83",
+      "experiments/evaluation/m9-v1/videos/core-70000-source_impulse-high--full--dqn_seed_1.mp4": "b4a80c6444784646738ae8734043032e97fa4d1bd0b4e04e3b358bdd3793a9c0",
+      "experiments/results/milestone9.json": "8fdd1d3adc8d9c2b9123d2743bc4b7cf10159e3d4cdc89d21c1a3e9c7bd1cd44",
+      "experiments/results/milestone9-recomputed.json": "98b699a462f8316fc4ed8cecc91e4845a7d7c33d267de8761c54095d85f060c6",
+      "experiments/results/milestone9-recordings.json": "55d580f6c8e572ec7940e2e8638f894373148eab2ced95a2d9cfc23cab11e8d5",
+      "experiments/detection/m6-v1-calibration/detector.json": "39a0f1cdc3996f33b0147f5895fbdb6c2ba8b45bfef4f3ce5505ce16e90c5c1f"
+    },
+    "manifest_sha256": "3644980f80ca7d8f6a1acff401a93ca1f1277bd64d8385d3df1ca1df38b223b5"
+  },
+  "demo": {
+    "status": "passed",
+    "duration_s": 60.0,
+    "frames": 1200,
+    "fps": 20.0,
+    "video_sha256": "6bbadd3c5ac0abae5e962893c9440d41cb343470b379e0d56229d96bc7e0c96d",
+    "scenes": [
+      {
+        "start_s": 0,
+        "end_s": 10,
+        "case_id": "core-70000-source_impulse-high",
+        "methods": [
+          "no_recovery",
+          "fixed_retry"
+        ],
+        "source_videos": [
+          "media/core-70000-source_impulse-high--full--no_recovery.mp4",
+          "media/core-70000-source_impulse-high--full--fixed_retry.mp4"
+        ],
+        "source_sha256": [
+          "8e14132589a49b63937acd5badc6c4b44d0bacab6f53a1e0b33b5c89ee48e473",
+          "463770e69bcff73bf7682a6b8bc9af8edaf49f7268cf87df0631de0f2b2f3488"
+        ],
+        "source_speed": 1,
+        "source_start_s": 0,
+        "end_frame_hold": true,
+        "title": "Start with a real rescue.",
+        "caption": "Fixed retry finishes this high source-impulse case. The unprotected policy times out.",
+        "recorded_end_states_only": false
+      },
+      {
+        "start_s": 10,
+        "end_s": 20,
+        "case_id": "core-70000-source_impulse-high",
+        "methods": [
+          "dqn_seed_1",
+          "fixed_retry"
+        ],
+        "source_videos": [
+          "media/core-70000-source_impulse-high--full--dqn_seed_1.mp4",
+          "media/core-70000-source_impulse-high--full--fixed_retry.mp4"
+        ],
+        "source_sha256": [
+          "b4a80c6444784646738ae8734043032e97fa4d1bd0b4e04e3b358bdd3793a9c0",
+          "463770e69bcff73bf7682a6b8bc9af8edaf49f7268cf87df0631de0f2b2f3488"
+        ],
+        "source_speed": 1,
+        "source_start_s": 0,
+        "end_frame_hold": true,
+        "title": "A completed action is not a completed task.",
+        "caption": "Replay of the same case: the DQN completes two realign actions but does not finish stacking.",
+        "recorded_end_states_only": false
+      },
+      {
+        "start_s": 20,
+        "end_s": 30,
+        "case_id": "core-70002-grasp_disruption-medium",
+        "methods": [
+          "no_recovery",
+          "fixed_retry"
+        ],
+        "source_videos": [
+          "media/core-70002-grasp_disruption-medium--full--no_recovery.mp4",
+          "media/core-70002-grasp_disruption-medium--full--fixed_retry.mp4"
+        ],
+        "source_sha256": [
+          "08c950e5bf1c8e0e96faec2aacd5c12c7303523ebd7e8817aac5a340be207446",
+          "4842e5f5133a78f07d876c824a0edd6f3194f6b51f690040f6e26ae74bf6144f"
+        ],
+        "source_speed": 1,
+        "source_start_s": 0,
+        "end_frame_hold": true,
+        "title": "A dropped grasp. A physical retry.",
+        "caption": "After the medium grasp disruption, fixed retry regrasps and finishes in 159 controls.",
+        "recorded_end_states_only": false
+      },
+      {
+        "start_s": 30,
+        "end_s": 40,
+        "case_id": "core-70002-grasp_disruption-medium",
+        "methods": [
+          "no_recovery",
+          "dqn_seed_1"
+        ],
+        "source_videos": [
+          "media/core-70002-grasp_disruption-medium--full--no_recovery.mp4",
+          "media/core-70002-grasp_disruption-medium--full--dqn_seed_1.mp4"
+        ],
+        "source_sha256": [
+          "08c950e5bf1c8e0e96faec2aacd5c12c7303523ebd7e8817aac5a340be207446",
+          "999f8ace0032fb049afb4ae46f9084903551607811659412d124afd8898d4571"
+        ],
+        "source_speed": 1,
+        "source_start_s": 2,
+        "end_frame_hold": true,
+        "title": "The frozen DQN also succeeds here.",
+        "caption": "Replay from source time 2.00s: the DQN realigns, resumes the base policy, and completes the task in 199 controls.",
+        "recorded_end_states_only": false
+      },
+      {
+        "start_s": 40,
+        "end_s": 50,
+        "case_id": "core-70000-source_impulse-high",
+        "methods": [
+          "no_recovery",
+          "dqn_seed_1"
+        ],
+        "source_videos": [
+          "media/core-70000-source_impulse-high--full--no_recovery.mp4",
+          "media/core-70000-source_impulse-high--full--dqn_seed_1.mp4"
+        ],
+        "source_sha256": [
+          "8e14132589a49b63937acd5badc6c4b44d0bacab6f53a1e0b33b5c89ee48e473",
+          "b4a80c6444784646738ae8734043032e97fa4d1bd0b4e04e3b358bdd3793a9c0"
+        ],
+        "source_speed": 1,
+        "source_start_s": 0,
+        "end_frame_hold": true,
+        "title": "Detection can arrive after failure onset.",
+        "caption": "Replay: baseline failure onset is observation frame 41. The first alert is decision 42, too late for advance detection.",
+        "recorded_end_states_only": false
+      },
+      {
+        "start_s": 50,
+        "end_s": 60,
+        "case_id": "core-70000-source_impulse-high",
+        "methods": [
+          "no_recovery",
+          "fixed_retry"
+        ],
+        "source_videos": [
+          "media/core-70000-source_impulse-high--full--no_recovery.mp4",
+          "media/core-70000-source_impulse-high--full--fixed_retry.mp4"
+        ],
+        "source_sha256": [
+          "8e14132589a49b63937acd5badc6c4b44d0bacab6f53a1e0b33b5c89ee48e473",
+          "463770e69bcff73bf7682a6b8bc9af8edaf49f7268cf87df0631de0f2b2f3488"
+        ],
+        "source_speed": 1,
+        "source_start_s": "recorded final frame",
+        "end_frame_hold": true,
+        "title": "Read the full held-out comparison.",
+        "caption": "36 disturbed core cases: fixed retry 36 successes, DQN 19, no recovery 16. Six seed groups limit inference.",
+        "recorded_end_states_only": true
+      }
+    ],
+    "captions": "en.vtt",
+    "transcript": "transcript.txt",
+    "scope": "Existing M9 clips are scaled and paired; motion is never synthesized or re-simulated. Frozen end-frame holds are labeled."
+  },
+  "preservation": {
+    "status": "passed",
+    "protected_files_checked": 4703,
+    "changed_files": [],
+    "m9_shared_source_files_checked": 12,
+    "baseline": ".setup/m10-work/protected.json"
+  },
+  "evidence": {
+    "desktop": "experiments/results/milestone10-rescue-lab-desktop.jpg",
+    "mobile": "experiments/results/milestone10-rescue-lab-mobile.jpg",
+    "demo_preview": "experiments/results/milestone10-demo-preview.jpg",
+    "guide": "docs/rescue_lab.md"
+  },
+  "limits": [
+    "Only two M9 scenarios have all three verified recordings; low-severity footage is unavailable",
+    "Inspection examples are outcome-selected and do not estimate their population frequency",
+    "Primitive completion is a geometry proxy, distinct from native task success",
+    "Six core seed groups make intervals coarse; no DQN generalizable-learning or superiority claim",
+    "The 60-second edit is silent, with burned captions, optional English caption track and a transcript",
+    "A labeled crop starts the DQN-success replay at source time 2.00s; playback remains 1x and holds the genuine final frame",
+    "Accessibility checks cover labels, keyboard controls, focus styling, captions and responsive layout; no formal screen-reader certification"
+  ],
+  "dist_sha256": {
+    "rescue-lab/dist/lab/export-receipt.json": "c70e6cf7c1d5af1083bf2f65b028ba83d6f3b73d5578ddaafc2287457253aaca",
+    "rescue-lab/dist/lab/manifest.json": "3644980f80ca7d8f6a1acff401a93ca1f1277bd64d8385d3df1ca1df38b223b5",
+    "rescue-lab/dist/lab/demo/en.vtt": "04e22f61bd31a8dc7c67af623d6cc2b2739974ab5e840174cfddf032e619f77d",
+    "rescue-lab/dist/lab/demo/receipt.json": "0bebaa1276e03554f152b619ef25b52927a87bd80d94dab77fb796b394dc1252",
+    "rescue-lab/dist/lab/demo/rescue-lab-60s.mp4": "6bbadd3c5ac0abae5e962893c9440d41cb343470b379e0d56229d96bc7e0c96d",
+    "rescue-lab/dist/lab/demo/transcript.txt": "a4e58534d4336366b12f53c0110d65f6c296e71636041976002aa7472fccd570",
+    "rescue-lab/dist/lab/media/core-70000-source_impulse-high--full--dqn_seed_1.jpg": "4802d065abde38b84248b6d9a98b1414f15c16995d31376322fd9c44cc454c61",
+    "rescue-lab/dist/lab/media/core-70000-source_impulse-high--full--dqn_seed_1.mp4": "b4a80c6444784646738ae8734043032e97fa4d1bd0b4e04e3b358bdd3793a9c0",
+    "rescue-lab/dist/lab/media/core-70000-source_impulse-high--full--fixed_retry.jpg": "4802d065abde38b84248b6d9a98b1414f15c16995d31376322fd9c44cc454c61",
+    "rescue-lab/dist/lab/media/core-70000-source_impulse-high--full--fixed_retry.mp4": "463770e69bcff73bf7682a6b8bc9af8edaf49f7268cf87df0631de0f2b2f3488",
+    "rescue-lab/dist/lab/media/core-70000-source_impulse-high--full--no_recovery.jpg": "4802d065abde38b84248b6d9a98b1414f15c16995d31376322fd9c44cc454c61",
+    "rescue-lab/dist/lab/media/core-70000-source_impulse-high--full--no_recovery.mp4": "8e14132589a49b63937acd5badc6c4b44d0bacab6f53a1e0b33b5c89ee48e473",
+    "rescue-lab/dist/lab/media/core-70002-grasp_disruption-medium--full--dqn_seed_1.jpg": "c71bb7b3bc1b6a62a5920ff8de6fc335edb6696e68a098bfda40717c440c9d29",
+    "rescue-lab/dist/lab/media/core-70002-grasp_disruption-medium--full--dqn_seed_1.mp4": "999f8ace0032fb049afb4ae46f9084903551607811659412d124afd8898d4571",
+    "rescue-lab/dist/lab/media/core-70002-grasp_disruption-medium--full--fixed_retry.jpg": "c71bb7b3bc1b6a62a5920ff8de6fc335edb6696e68a098bfda40717c440c9d29",
+    "rescue-lab/dist/lab/media/core-70002-grasp_disruption-medium--full--fixed_retry.mp4": "4842e5f5133a78f07d876c824a0edd6f3194f6b51f690040f6e26ae74bf6144f",
+    "rescue-lab/dist/lab/media/core-70002-grasp_disruption-medium--full--no_recovery.jpg": "c71bb7b3bc1b6a62a5920ff8de6fc335edb6696e68a098bfda40717c440c9d29",
+    "rescue-lab/dist/lab/media/core-70002-grasp_disruption-medium--full--no_recovery.mp4": "08c950e5bf1c8e0e96faec2aacd5c12c7303523ebd7e8817aac5a340be207446",
+    "rescue-lab/dist/lab/scenarios/core-70000-source_impulse-high.json": "3c503b4e8d74bf433fd1510daa41ac14e2be596bcc79bc3e9cf4f7731717f667",
+    "rescue-lab/dist/lab/scenarios/core-70002-grasp_disruption-medium.json": "500fb72ab73d59d2c515994f85090f3d86788bc689e86980ee3930cc818e2f95",
+    "rescue-lab/dist/index.html": "8893fbee4b118a2c416f29dc3fc53b3f05acb6451faf216b77a2f43b1b130344",
+    "rescue-lab/dist/assets/index-2V96Azhn.css": "f016f560ba45b5ec61ae63ff08cd3746eed54b26ca5ce42f0361c72efd38f605",
+    "rescue-lab/dist/assets/index-Bpf8SMAg.js": "9c98ea790adbc9ee1dc844d9ceb472036c913eb2dc0a02c19b7739da63199677"
+  },
+  "source_sha256": {
+    "src/failguard/demo_export.py": "486346e9ebe71c00ebc92e9dcd31a98b6dfeb33dbb59bae8c89159a99c7503c7",
+    "scripts/export_demo.py": "e2a75369b3f9e76874159831fd9722a6bd9ae54c52f6405d2252b46b25ff50b6",
+    "scripts/render_rescue_demo.py": "2c61971a445144a78ff3a4ae1f5083a09767720f2e439f9ad16604cb29aaa4b1",
+    "scripts/check_rescue_lab.py": "95db35ab94eab773b32af43926e3c1d49ce477eb7b3fcd0354186924d1391354",
+    "tests/test_demo_export.py": "6fb84811ad24136009c4550d9eb50a50fab13ca1d33d92505800ddf3538f0d62",
+    "rescue-lab/src/main.jsx": "0ccecce6f6ef450f13a06d99ec98c5f68de85017b0aaf3077677ec577c3eaf69",
+    "rescue-lab/src/playback.mjs": "101f7c23d783a7ea3ba4ce6089074823fb6e79a89d25cbd2197e570d8ec41746",
+    "rescue-lab/src/style.css": "920f0dc69b27872cc32befc53694935813ccb8632424e752dcd82c98cb438d81",
+    "rescue-lab/tests/browser-checks.mjs": "041b0186fb1032ca0e0f7d5043431d04260592b7ee59450b8fa3bf9e487070b0",
+    "rescue-lab/tests/playback.test.mjs": "e32aa9bb4c16be491c8f7c98cf25f71608160479292ed6c0299f0e293cad6f11",
+    "rescue-lab/package-lock.json": "0f691ca32e78e8ab2197397b84cdc7654287b0c6c9de7a2c981f5571143a2576",
+    "rescue-lab/package.json": "5fd0231d95a1754747a57abb12bd122a41229bee4d60e8a7c4df5fac06cb0731",
+    "rescue-lab/index.html": "97f1c072379b05b19aba68c9617146c7e3022577b3a22e9572f0e632436c2a37",
+    "rescue-lab/vite.config.js": "856b217fa57cfbd53ac2e7a3aaba11007d1890debd6c687a1539261a1c0f1833"
+  }
+}

@@ -1,0 +1,947 @@
+{
+  "status": "implemented_and_verified",
+  "scope": "Milestone 5 FG-027 through FG-031 only",
+  "monitor_identity": "b6c880ba2c8e1d6e140184e5a833d3a68978d27daf902d20d0291ae523d12f55",
+  "primary_seed": 0,
+  "statistics": {
+    "identity": "97e12ed907d127a23860f717b19560121481bcaed6d683fcd974d5c042f5120f",
+    "training_rows": 74760,
+    "training_histories": 44154,
+    "training_positive_histories": 1899,
+    "positive_weight": 22.251184834123222,
+    "phase_counts": {
+      "approach": 31254,
+      "grasp": 19064,
+      "lift": 15354,
+      "alignment": 6179,
+      "release": 2161,
+      "complete": 108
+    },
+    "action_std": [
+      0.06653686421207249,
+      0.11743834568816303,
+      0.11632313016067768,
+      0.8468287653095536
+    ],
+    "phase_energy": {
+      "approach": 0.1800523007294444,
+      "grasp": 0.030864536787412064,
+      "lift": 0.1316388887589453,
+      "alignment": 0.03459185560164118,
+      "release": 0.4742897493716929,
+      "complete": 0.038643569874948686
+    }
+  },
+  "training": [
+    {
+      "seed": 0,
+      "updates": 500,
+      "selected_update": 350,
+      "best_checkpoint_sha256": "349d51e27a09ed22b3b5f1c1aca7b41e2a0c16796e90c860160fb24a05ecd50f",
+      "selected_validation": {
+        "bce": 0.36394718289375305,
+        "auroc": 0.843849529386659,
+        "auprc": 0.27290890239967597,
+        "prevalence": 0.03431621938943863,
+        "histories": 11802,
+        "positives": 405
+      },
+      "baseline_validation": {
+        "bce": 0.6912813782691956,
+        "auroc": 0.4919509899182912,
+        "auprc": 0.03089166175959837,
+        "prevalence": 0.03431621938943863,
+        "histories": 11802,
+        "positives": 405
+      },
+      "training_validation_loop_seconds": 13.782993499997247,
+      "optimization_changes_parameters": true,
+      "directory": "experiments\\failure-model\\m5-v1-seed-0"
+    },
+    {
+      "seed": 1,
+      "updates": 500,
+      "selected_update": 450,
+      "best_checkpoint_sha256": "07773c8a5c98f8b0cbbc5756afbff02d0aef64c41b43ca5cb7092e23cf9d25fb",
+      "selected_validation": {
+        "bce": 0.33434751629829407,
+        "auroc": 0.849900504464571,
+        "auprc": 0.24260604223011817,
+        "prevalence": 0.03431621938943863,
+        "histories": 11802,
+        "positives": 405
+      },
+      "baseline_validation": {
+        "bce": 0.6442622542381287,
+        "auroc": 0.5903055493269292,
+        "auprc": 0.05383608183396456,
+        "prevalence": 0.03431621938943863,
+        "histories": 11802,
+        "positives": 405
+      },
+      "training_validation_loop_seconds": 14.08755299999757,
+      "optimization_changes_parameters": true,
+      "directory": "experiments\\failure-model\\m5-v1-seed-1"
+    },
+    {
+      "seed": 2,
+      "updates": 500,
+      "selected_update": 500,
+      "best_checkpoint_sha256": "a58007aeedfac3da9e19349546f40e9f4709b2e1835b064936f808ee2ef6034b",
+      "selected_validation": {
+        "bce": 0.3971671462059021,
+        "auroc": 0.8401294687685843,
+        "auprc": 0.271941351967868,
+        "prevalence": 0.03431621938943863,
+        "histories": 11802,
+        "positives": 405
+      },
+      "baseline_validation": {
+        "bce": 0.6451202034950256,
+        "auroc": 0.6458278494340617,
+        "auprc": 0.07471457453926014,
+        "prevalence": 0.03431621938943863,
+        "histories": 11802,
+        "positives": 405
+      },
+      "training_validation_loop_seconds": 10.660531900000933,
+      "optimization_changes_parameters": true,
+      "directory": "experiments\\failure-model\\m5-v1-seed-2"
+    }
+  ],
+  "evaluations": {
+    "validation": {
+      "partition": "validation",
+      "monitor_config_sha256": "5f94a7583c8820543cc18409a6ad06916fa963fb66e994332c2aae650551be86",
+      "registry_audit": {
+        "datasets": 3,
+        "episodes": 1161,
+        "environment_seeds": 765,
+        "cross_version_overlap": false
+      },
+      "horizon": 15,
+      "target": "physical",
+      "common_metric_first_step": 9,
+      "metric_rule": "Frozen valid H=15 anticipation targets only; all three scores on the same decision rows",
+      "exposure_rule": "Raw score traces retain every control, including warmup, tails and post-event decisions",
+      "score_interpretation": "Individual predictive associations; no calibrated thresholds, fusion or alarm-rate claims",
+      "populations": {
+        "core_v1": {
+          "episodes_scored": 60,
+          "controls_scored": 7415,
+          "final_15_controls_retained": 900,
+          "post_event_controls_retained": 2245,
+          "placement_episodes": 1,
+          "signals": {
+            "ensemble_score": {
+              "decisions": 4014,
+              "positive_decisions": 240,
+              "prevalence": 0.059790732436472344,
+              "auroc": 0.5322789701466173,
+              "auprc": 0.07028688178588045,
+              "environment_seed_groups": 12,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.40664716806673323,
+                    0.6203533796493439
+                  ],
+                  "auprc": [
+                    0.03402129521171893,
+                    0.20913033511655052
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            },
+            "volatility_score": {
+              "decisions": 4014,
+              "positive_decisions": 240,
+              "prevalence": 0.059790732436472344,
+              "auroc": 0.7373487458046282,
+              "auprc": 0.14670905450601784,
+              "environment_seed_groups": 12,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.6748403554965342,
+                    0.7864321303936357
+                  ],
+                  "auprc": [
+                    0.0794407624766918,
+                    0.22807080763471982
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            },
+            "failure_classifier_score": {
+              "decisions": 4014,
+              "positive_decisions": 240,
+              "prevalence": 0.059790732436472344,
+              "auroc": 0.8348966613672495,
+              "auprc": 0.2573875640891465,
+              "environment_seed_groups": 12,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.7806078229908499,
+                    0.8851336013245781
+                  ],
+                  "auprc": [
+                    0.1329535756024163,
+                    0.3988724136154841
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            }
+          }
+        },
+        "nominal_supplement_v1": {
+          "episodes_scored": 100,
+          "controls_scored": 10065,
+          "final_15_controls_retained": 1500,
+          "post_event_controls_retained": 810,
+          "placement_episodes": 0,
+          "signals": {
+            "ensemble_score": {
+              "decisions": 7039,
+              "positive_decisions": 90,
+              "prevalence": 0.012785907089075153,
+              "auroc": 0.9080555155817783,
+              "auprc": 0.5033052654125282,
+              "environment_seed_groups": 100,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.7962995211038051,
+                    0.9980279116628588
+                  ],
+                  "auprc": [
+                    0.12133587501963758,
+                    0.8374543611416677
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            },
+            "volatility_score": {
+              "decisions": 7039,
+              "positive_decisions": 90,
+              "prevalence": 0.012785907089075153,
+              "auroc": 0.6297820629666938,
+              "auprc": 0.19811767216475093,
+              "environment_seed_groups": 100,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.4810810822826199,
+                    0.7946631420886126
+                  ],
+                  "auprc": [
+                    0.0039636625166223115,
+                    0.5661400311587867
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            },
+            "failure_classifier_score": {
+              "decisions": 7039,
+              "positive_decisions": 90,
+              "prevalence": 0.012785907089075153,
+              "auroc": 0.9109576118066548,
+              "auprc": 0.5256671226579895,
+              "environment_seed_groups": 100,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.8309036169954795,
+                    0.9893996510853377
+                  ],
+                  "auprc": [
+                    0.23468940157025667,
+                    0.8262744376220332
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            }
+          }
+        },
+        "geometry_stress_v1": {
+          "episodes_scored": 15,
+          "controls_scored": 1766,
+          "final_15_controls_retained": 225,
+          "post_event_controls_retained": 742,
+          "placement_episodes": 1,
+          "signals": {
+            "ensemble_score": {
+              "decisions": 749,
+              "positive_decisions": 75,
+              "prevalence": 0.10013351134846461,
+              "auroc": 0.7721266073194857,
+              "auprc": 0.5042953064252577,
+              "environment_seed_groups": 15,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.5980764233308481,
+                    0.9409973467481746
+                  ],
+                  "auprc": [
+                    0.2453036321101502,
+                    0.6643349040825447
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 199,
+                  "auprc": 199
+                }
+              }
+            },
+            "volatility_score": {
+              "decisions": 749,
+              "positive_decisions": 75,
+              "prevalence": 0.10013351134846461,
+              "auroc": 0.6187734915924827,
+              "auprc": 0.13201583871343037,
+              "environment_seed_groups": 15,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.4880243601235281,
+                    0.7626097526097525
+                  ],
+                  "auprc": [
+                    0.04832700772984509,
+                    0.2652035847287797
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 199,
+                  "auprc": 199
+                }
+              }
+            },
+            "failure_classifier_score": {
+              "decisions": 749,
+              "positive_decisions": 75,
+              "prevalence": 0.10013351134846461,
+              "auroc": 0.7368941641938674,
+              "auprc": 0.26425221703483054,
+              "environment_seed_groups": 15,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.6024423076923077,
+                    0.8517799342987395
+                  ],
+                  "auprc": [
+                    0.07988335307041472,
+                    0.6006209252308649
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 199,
+                  "auprc": 199
+                }
+              }
+            }
+          }
+        }
+      },
+      "status": "passed",
+      "elapsed_seconds": 38.728671299999405,
+      "score_trace_sha256": "88e406a8e3f91fd8431c50db9ccdae3f35b31a44128e1c53278050401b5e32e8"
+    },
+    "test": {
+      "partition": "test",
+      "monitor_config_sha256": "5f94a7583c8820543cc18409a6ad06916fa963fb66e994332c2aae650551be86",
+      "registry_audit": {
+        "datasets": 3,
+        "episodes": 1161,
+        "environment_seeds": 765,
+        "cross_version_overlap": false
+      },
+      "horizon": 15,
+      "target": "physical",
+      "common_metric_first_step": 9,
+      "metric_rule": "Frozen valid H=15 anticipation targets only; all three scores on the same decision rows",
+      "exposure_rule": "Raw score traces retain every control, including warmup, tails and post-event decisions",
+      "score_interpretation": "Individual predictive associations; no calibrated thresholds, fusion or alarm-rate claims",
+      "populations": {
+        "core_v1": {
+          "episodes_scored": 126,
+          "controls_scored": 18414,
+          "final_15_controls_retained": 1890,
+          "post_event_controls_retained": 9388,
+          "placement_episodes": 0,
+          "signals": {
+            "ensemble_score": {
+              "decisions": 6996,
+              "positive_decisions": 930,
+              "prevalence": 0.13293310463121785,
+              "auroc": 0.606721227784691,
+              "auprc": 0.2717121989908119,
+              "environment_seed_groups": 18,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.563532054138784,
+                    0.662141431911623
+                  ],
+                  "auprc": [
+                    0.2081094721475474,
+                    0.3500778601140166
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            },
+            "volatility_score": {
+              "decisions": 6996,
+              "positive_decisions": 930,
+              "prevalence": 0.13293310463121785,
+              "auroc": 0.7764702076442289,
+              "auprc": 0.3578750099983007,
+              "environment_seed_groups": 18,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.759016690788836,
+                    0.7917972437823982
+                  ],
+                  "auprc": [
+                    0.31860731373442674,
+                    0.3968672522700446
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            },
+            "failure_classifier_score": {
+              "decisions": 6996,
+              "positive_decisions": 930,
+              "prevalence": 0.13293310463121785,
+              "auroc": 0.8528672062509528,
+              "auprc": 0.4765778212244954,
+              "environment_seed_groups": 18,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.8363973228134816,
+                    0.8707924091383173
+                  ],
+                  "auprc": [
+                    0.4056413713589885,
+                    0.5472020291604772
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            }
+          }
+        },
+        "nominal_supplement": {
+          "episodes_scored": 100,
+          "controls_scored": 9397,
+          "final_15_controls_retained": 1500,
+          "post_event_controls_retained": 480,
+          "placement_episodes": 0,
+          "signals": {
+            "ensemble_score": {
+              "decisions": 6673,
+              "positive_decisions": 60,
+              "prevalence": 0.008991458114790948,
+              "auroc": 0.7585009325066787,
+              "auprc": 0.3526222857924828,
+              "environment_seed_groups": 100,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.5190987739339051,
+                    0.9891287572902646
+                  ],
+                  "auprc": [
+                    0.14945163243921003,
+                    0.8634777994599191
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 197,
+                  "auprc": 197
+                }
+              }
+            },
+            "volatility_score": {
+              "decisions": 6673,
+              "positive_decisions": 60,
+              "prevalence": 0.008991458114790948,
+              "auroc": 0.7416805282524321,
+              "auprc": 0.2552621189273343,
+              "environment_seed_groups": 100,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.575194342607862,
+                    0.9654000680137499
+                  ],
+                  "auprc": [
+                    0.005430738963029248,
+                    0.7917150880798969
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 197,
+                  "auprc": 197
+                }
+              }
+            },
+            "failure_classifier_score": {
+              "decisions": 6673,
+              "positive_decisions": 60,
+              "prevalence": 0.008991458114790948,
+              "auroc": 0.6734563234033973,
+              "auprc": 0.07346221055771016,
+              "environment_seed_groups": 100,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.43601452077109,
+                    0.9296850643985333
+                  ],
+                  "auprc": [
+                    0.003424315876421221,
+                    0.5154854414077686
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 197,
+                  "auprc": 197
+                }
+              }
+            }
+          }
+        },
+        "geometry_stress": {
+          "episodes_scored": 20,
+          "controls_scored": 2303,
+          "final_15_controls_retained": 300,
+          "post_event_controls_retained": 733,
+          "placement_episodes": 1,
+          "signals": {
+            "ensemble_score": {
+              "decisions": 1180,
+              "positive_decisions": 75,
+              "prevalence": 0.0635593220338983,
+              "auroc": 0.5453876319758674,
+              "auprc": 0.07419707209324808,
+              "environment_seed_groups": 20,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.34826825586210297,
+                    0.8059688484925663
+                  ],
+                  "auprc": [
+                    0.01661284740575542,
+                    0.6569648740897348
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            },
+            "volatility_score": {
+              "decisions": 1180,
+              "positive_decisions": 75,
+              "prevalence": 0.0635593220338983,
+              "auroc": 0.6699366515837104,
+              "auprc": 0.10611471086338932,
+              "environment_seed_groups": 20,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.5257841618991163,
+                    0.774495252605175
+                  ],
+                  "auprc": [
+                    0.03277792585529008,
+                    0.21390841941173439
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            },
+            "failure_classifier_score": {
+              "decisions": 1180,
+              "positive_decisions": 75,
+              "prevalence": 0.0635593220338983,
+              "auroc": 0.5808868778280543,
+              "auprc": 0.07798280875040628,
+              "environment_seed_groups": 20,
+              "seed_cluster_bootstrap": {
+                "requested_repetitions": 200,
+                "rule": "Resample whole environment-seed groups, retaining all matched episodes and overlapping decisions",
+                "percentile_95": {
+                  "auroc": [
+                    0.4365861573151671,
+                    0.7555264520747353
+                  ],
+                  "auprc": [
+                    0.025862595003272305,
+                    0.24572470721686138
+                  ]
+                },
+                "defined_repetitions": {
+                  "auroc": 200,
+                  "auprc": 200
+                }
+              }
+            }
+          }
+        }
+      },
+      "status": "passed",
+      "elapsed_seconds": 59.5534306000045,
+      "score_trace_sha256": "11464bb6657f6797630930fa3f91c055d5bcb7e99bbda9ad418a9f0d9577b4a7"
+    }
+  },
+  "verification": {
+    "completed_utc": "2026-11-18T14:54:01.5922099Z",
+    "passive_monitor_physics_smoke": "passed",
+    "monitor_artifacts": "passed",
+    "unit_only": false,
+    "tests": {
+      "errors": 0,
+      "failures": 0,
+      "count": 94,
+      "seconds": 47.476,
+      "skipped": 0
+    },
+    "scoring": "passed",
+    "learned_policy_physics_smoke": "passed",
+    "started_utc": "2026-11-18T14:52:01.8990160Z",
+    "status": "passed"
+  },
+  "physics_and_wsl_latency": {
+    "status": "passed",
+    "monitor_config_sha256": "5f94a7583c8820543cc18409a6ad06916fa963fb66e994332c2aae650551be86",
+    "artifacts": {
+      "status": "passed",
+      "controls": 103,
+      "repeat_scores_identical": true,
+      "base_command_sequence_unchanged": true,
+      "complete_episode_tail_retained": true
+    },
+    "latency": {
+      "machine": {
+        "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+        "cpu_count": 12,
+        "cpu_percent_before": 0.1,
+        "available_ram_bytes": 6984732672,
+        "torch_threads": 1
+      },
+      "rounds": [
+        {
+          "controls": 103,
+          "gru_predictions": 94,
+          "errors": 0,
+          "p50_ms": 0.5261390000015354,
+          "p95_ms": 0.6031126999957337,
+          "max_ms": 1.775005999988366,
+          "cpu_seconds": 0.0565352429999999
+        },
+        {
+          "controls": 103,
+          "gru_predictions": 94,
+          "errors": 0,
+          "p50_ms": 0.5143879999991441,
+          "p95_ms": 0.6055994999925928,
+          "max_ms": 1.0966309999957957,
+          "cpu_seconds": 0.05377070200000045
+        },
+        {
+          "controls": 103,
+          "gru_predictions": 94,
+          "errors": 0,
+          "p50_ms": 0.524134999992043,
+          "p95_ms": 0.6208715000013854,
+          "max_ms": 0.6879799999950365,
+          "cpu_seconds": 0.0537518299999995
+        },
+        {
+          "controls": 103,
+          "gru_predictions": 94,
+          "errors": 0,
+          "p50_ms": 0.5237579999999298,
+          "p95_ms": 0.6242023000041285,
+          "max_ms": 0.7154320000068992,
+          "cpu_seconds": 0.0532708340000001
+        },
+        {
+          "controls": 103,
+          "gru_predictions": 94,
+          "errors": 0,
+          "p50_ms": 0.5274220000046626,
+          "p95_ms": 0.628339600007166,
+          "max_ms": 0.6856389999967405,
+          "cpu_seconds": 0.053766686999999536
+        }
+      ],
+      "control_period_ms": 50,
+      "median_round_p95_ms": 0.6208715000013854,
+      "round_p95_range_ms": [
+        0.6031126999957337,
+        0.628339600007166
+      ],
+      "median_p95_fraction_of_control_period": 0.012417430000027707,
+      "all_round_p95_below_control_period": true,
+      "scope": "Warmed CPU batch-one full observe: phase reconstruction, rolling windows, three BC predictions and GRU; excludes physics, file I/O and model loading",
+      "untimed_profile": "         48876 function calls (44792 primitive calls) in 0.065 seconds\n\n   Ordered by: cumulative time\n   List reduced from 115 to 15 due to restriction <15>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.000    0.000    0.065    0.065 monitors.py:197(score_episode)\n        1    0.000    0.000    0.065    0.065 monitors.py:199(<listcomp>)\n      103    0.003    0.000    0.065    0.001 monitors.py:149(observe)\n 2445/403    0.001    0.000    0.041    0.000 module.py:1775(_wrapped_call_impl)\n 2445/403    0.002    0.000    0.040    0.000 module.py:1783(_call_impl)\n      103    0.001    0.000    0.031    0.000 monitors.py:165(<listcomp>)\n      309    0.002    0.000    0.029    0.000 bc.py:68(predict_actions)\n      309    0.002    0.000    0.024    0.000 bc.py:49(forward)\n       94    0.001    0.000    0.016    0.000 failure_model.py:27(forward)\n       94    0.001    0.000    0.014    0.000 rnn.py:1387(forward)\n      309    0.001    0.000    0.011    0.000 container.py:248(forward)\n       94    0.011    0.000    0.011    0.000 {built-in method torch.gru}\n      309    0.006    0.000    0.009    0.000 bc.py:18(select_features)\n     1021    0.001    0.000    0.007    0.000 linear.py:130(forward)\n     1021    0.006    0.000    0.006    0.000 {built-in method torch._C._nn.linear}\n\n\n",
+      "errors": 0
+    },
+    "physics": {
+      "status": "passed",
+      "passive_comparisons": [
+        {
+          "seed": 40000,
+          "family": "none",
+          "controls": 103,
+          "identical_actions_observations_outcomes_events": true,
+          "offline_online_scores_identical": true,
+          "baseline_directory": "experiments/hardening/m5-physics-latency-v2/runs/20261118T144645Z-dfdf9b8da3",
+          "monitored_directory": "experiments/hardening/m5-physics-latency-v2/runs/20261118T144649Z-284c1e8828",
+          "baseline_wall_seconds": 3.412468556999997,
+          "monitored_wall_seconds": 1.4450153189999924,
+          "runtime_monitor_measurements": {
+            "monitor": {
+              "identity": "b6c880ba2c8e1d6e140184e5a833d3a68978d27daf902d20d0291ae523d12f55",
+              "decisions": 103,
+              "latency_ms_p50": 1.4960080000037124,
+              "latency_ms_p95": 3.181913900004926,
+              "total_seconds": 0.17116541800011476
+            }
+          }
+        },
+        {
+          "seed": 40016,
+          "family": "grasp_disruption",
+          "controls": 200,
+          "identical_actions_observations_outcomes_events": true,
+          "offline_online_scores_identical": true,
+          "baseline_directory": "experiments/hardening/m5-physics-latency-v2/runs/20261118T144652Z-8ea39be3bd",
+          "monitored_directory": "experiments/hardening/m5-physics-latency-v2/runs/20261118T144655Z-e5ecaf030b",
+          "baseline_wall_seconds": 1.9111248679999875,
+          "monitored_wall_seconds": 2.033082262999997,
+          "runtime_monitor_measurements": {
+            "monitor": {
+              "identity": "b6c880ba2c8e1d6e140184e5a833d3a68978d27daf902d20d0291ae523d12f55",
+              "decisions": 200,
+              "latency_ms_p50": 1.2667335000031699,
+              "latency_ms_p95": 3.00643250000121,
+              "total_seconds": 0.29903951300001097
+            }
+          }
+        }
+      ],
+      "restored_monitor_branches_identical": true,
+      "restored_controls": 60,
+      "snapshot_sha256": "f1455e3f112004922fe187ae851ed34f941804876dab3a98717356ebc420f505",
+      "branch_protocol": "cold_restore_before_each_continuation_v1"
+    }
+  },
+  "windows_latency": {
+    "machine": {
+      "platform": "Windows-10-10.0.26300-SP0",
+      "cpu_count": 12,
+      "cpu_percent_before": 5.1,
+      "available_ram_bytes": 2006450176,
+      "torch_threads": 1
+    },
+    "rounds": [
+      {
+        "controls": 103,
+        "gru_predictions": 94,
+        "errors": 0,
+        "p50_ms": 1.7654999974183738,
+        "p95_ms": 2.0934699990903027,
+        "max_ms": 3.60509999882197,
+        "cpu_seconds": 0.1875
+      },
+      {
+        "controls": 103,
+        "gru_predictions": 94,
+        "errors": 0,
+        "p50_ms": 1.8094000042765401,
+        "p95_ms": 2.496930003690067,
+        "max_ms": 3.482100000837818,
+        "cpu_seconds": 0.1875
+      },
+      {
+        "controls": 103,
+        "gru_predictions": 94,
+        "errors": 0,
+        "p50_ms": 1.6863999990164302,
+        "p95_ms": 2.6062699987960496,
+        "max_ms": 5.390199999965262,
+        "cpu_seconds": 0.15625
+      },
+      {
+        "controls": 103,
+        "gru_predictions": 94,
+        "errors": 0,
+        "p50_ms": 1.3115000037942082,
+        "p95_ms": 1.9037199970625807,
+        "max_ms": 2.770899998722598,
+        "cpu_seconds": 0.140625
+      },
+      {
+        "controls": 103,
+        "gru_predictions": 94,
+        "errors": 0,
+        "p50_ms": 1.3032999995630234,
+        "p95_ms": 2.2892800021509156,
+        "max_ms": 3.1270000035874546,
+        "cpu_seconds": 0.15625
+      }
+    ],
+    "control_period_ms": 50,
+    "median_round_p95_ms": 2.2892800021509156,
+    "round_p95_range_ms": [
+      1.9037199970625807,
+      2.6062699987960496
+    ],
+    "median_p95_fraction_of_control_period": 0.045785600043018314,
+    "all_round_p95_below_control_period": true,
+    "scope": "Warmed CPU batch-one full observe: phase reconstruction, rolling windows, three BC predictions and GRU; excludes physics, file I/O and model loading",
+    "untimed_profile": "         46713 function calls (42629 primitive calls) in 0.178 seconds\n\n   Ordered by: cumulative time\n   List reduced from 109 to 15 due to restriction <15>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.000    0.000    0.178    0.178 monitors.py:197(score_episode)\n        1    0.001    0.001    0.178    0.178 monitors.py:199(<listcomp>)\n      103    0.007    0.000    0.177    0.002 monitors.py:149(observe)\n 2445/403    0.003    0.000    0.120    0.000 module.py:1775(_wrapped_call_impl)\n 2445/403    0.005    0.000    0.119    0.000 module.py:1783(_call_impl)\n      103    0.003    0.000    0.091    0.001 monitors.py:165(<listcomp>)\n      309    0.006    0.000    0.086    0.000 bc.py:68(predict_actions)\n      309    0.006    0.000    0.072    0.000 bc.py:49(forward)\n       94    0.003    0.000    0.046    0.000 failure_model.py:28(forward)\n       94    0.002    0.000    0.039    0.000 rnn.py:1387(forward)\n      309    0.002    0.000    0.034    0.000 container.py:248(forward)\n       94    0.034    0.000    0.034    0.000 {built-in method torch.gru}\n      309    0.018    0.000    0.028    0.000 bc.py:18(select_features)\n     1021    0.003    0.000    0.022    0.000 linear.py:130(forward)\n     1021    0.019    0.000    0.019    0.000 {built-in method torch._C._nn.linear}\n\n\n",
+    "errors": 0
+  },
+  "preservation": {
+    "checked_original_data_files": 1249,
+    "changed_original_data_files": [],
+    "verification_input_files_checked": 93,
+    "verification_input_mismatches": [],
+    "changed_preexisting_verification_receipts": [],
+    "verification_directory": "<LOCAL_PATH>",
+    "policy_action_execution_unchanged": "BCPolicy.act retains its original implementation; real passive comparisons are separate evidence"
+  },
+  "registry_provenance": {
+    "registry_sha256": "351e6427db58ab74a1596e614340d27e7bee1ab202efde3649078805a5516c17",
+    "datasets": {
+      "core_v1": {
+        "manifest_sha256": "b4a1139b77d5ac6cc227a6beb8be3ac4393cca115c806fdbb8e22e2f9c7994f7",
+        "dataset_sha256": "f799cd903a2181a58dffa483364be4025cdc6ad7a2158c969e7ba66fcebae6c5"
+      },
+      "nominal_supplement_v1": {
+        "manifest_sha256": "a5fd7bd845037a8b5d80078cfb419822265cec4fe9da5499bd9ab8c0868510b8",
+        "dataset_sha256": "0b4dbac9b1c8881e4a2ef38d23a58a2a88a03db558cfee1e11e7963482a9fc4b"
+      },
+      "geometry_stress_v1": {
+        "manifest_sha256": "1c1a4b63420bce9c6aad5517e18f4a66166039289eb9be4ec3ebb167fc445693",
+        "dataset_sha256": "0d545b1d38ec7d77140b234a6198f84111ec40dada75d23875aaa1ca4a471b3d"
+      }
+    },
+    "audit": {
+      "datasets": 3,
+      "episodes": 1161,
+      "environment_seeds": 765,
+      "cross_version_overlap": false
+    }
+  },
+  "source_sha256": {
+    "src/failguard/bc.py": "5167b84606ee691b5288c6b649bc9429f353cec9a594494e92ae5277f70c02cc",
+    "src/failguard/monitors.py": "b79fa4d422470adc54ea4beb0213a1c703f7e2f566291fb4d50c83ff698e096e",
+    "src/failguard/failure_model.py": "ac51ad2f294fa40f9cdeee36e77b21bb51ac3a891d06286077058f0329840774",
+    "src/failguard/runtime.py": "05e03b787ef96c11045dbd2f51e21fd69441f54ba2a3cb479d1a2648d940f12b",
+    "src/failguard/snapshot.py": "fd5a1a8b9d058c69cb677b5f4c8557c2f376cd59323b488bf2fa1f21cb63991b",
+    "src/failguard/verification.py": "87222a4a05797f429f302c31319a1353d9f358110095ec53ca00dd2982f64ace",
+    "src/failguard/cli.py": "c0c66be9be5f40a83d69c22880a795f3bcf719af3e5077dd67c6931fe2a1eb42",
+    "scripts/prepare_monitors.py": "f556d77853ba2695882f12df7adb8887bea663c6f2428dcedcb7282c872d5b40",
+    "scripts/train_failure_model.py": "a7698327da28e558805b6d8264ebaff71799392aa366f64fd0e13021c7960034",
+    "scripts/evaluate_monitors.py": "2596cf272db440436a479d90962afc73694a97cc26ca5e179bc629160a828ba3",
+    "scripts/check_monitors.py": "3cf7be9ec428f6cb2e369c46eeac4ead578144b2f63146c9c3e04ce7870f5f2f",
+    "scripts/verify.ps1": "f59b2e2b2e93ef7e2e3adf325752fef03d37e9ca162e505bd56507477cb90c59",
+    "configs/monitor_ensemble_v1.json": "516c5c0ccbfe0865478ee6250a52cbfc3bfc86a4cf9f9f087f58db1ca244d8d3",
+    "configs/monitors_v1.json": "5f94a7583c8820543cc18409a6ad06916fa963fb66e994332c2aae650551be86",
+    "configs/failure_model_v1.json": "664a52564dfcf12c7dee805e6d513772c1b3e6da6fd138614dcf0c8fcb19876e"
+  },
+  "completion_gate": "Three finite traceable held-out scores, saved trained classifier, nontrivial validation discriminator, passive physics invariance and complete verification",
+  "limits": [
+    "Placement examples remain sparse and operational deadline labels can precede eventual success",
+    "Disagreement and volatility are individual ranking signals, with negative results retained",
+    "Window metrics describe correlated decisions; intervals cluster whole environment seeds",
+    "No calibration, threshold, alert, fusion, recovery or M6 false-alarm claim",
+    "Three GRU seeds and two passive development scenarios provide limited variability/physics coverage",
+    "Warmed latency is not a hard realtime guarantee; live logger timing is reported separately"
+  ]
+}

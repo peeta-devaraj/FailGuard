@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "partition": "v2-development",
+  "output": "experiments/v2/decision-pilot-01",
+  "seed_interval": [210000, 210999],
+  "budget": 200,
+  "max_states": 20,
+  "max_continuations": 128,
+  "actions": ["continue", "realign", "regrasp", "abort"],
+  "baselines": ["fixed_retry", "budget_aware"],
+  "budget_aware_reserve": 90,
+  "categories": [
+    {"name": "grasp_disruption", "seeds": [210000, 210001, 210002, 210003], "family": "grasp_disruption", "severity": "medium", "capture_delay": 8, "trigger": "lift"},
+    {"name": "source_displacement", "seeds": [210004, 210005, 210006, 210007], "family": "source_impulse", "severity": "high", "capture_delay": 6, "trigger": "pregrasp"},
+    {"name": "late_failure", "seeds": [210008, 210009, 210010, 210011], "family": "grasp_disruption", "severity": "medium", "capture_delay": 8, "trigger": "held_after_100"},
+    {"name": "near_target", "seeds": [210012, 210013, 210014, 210015], "family": "grasp_disruption", "severity": "low", "capture_delay": 5, "trigger": "held_near_target"},
+    {"name": "geometry_variation", "seeds": [], "family": "source_impulse", "severity": "medium", "capture_delay": 6, "trigger": "pregrasp"}
+  ],
+  "geometry_selection": {"candidate_start": 210100, "candidate_count": 64, "take": 4, "minimum_xy": 0.055, "maximum_xy": 0.11, "target_left": true},
+  "repeat_rule": "For the first planned seed of each of the first four categories, repeat continue and fixed_retry if its state is reached; no replacement for missing states.",
+  "state_selection": "Unprotected frozen BC prefix. First boundary at onset + capture_delay, provided the episode is still live. Selection never reads task outcome, action eligibility, detector alert or future continuation outcomes. Completed or unreached prefixes remain in the state ledger. Geometry candidates are selected only by initial covariates, before rollouts.",
+  "action_semantics": "One eligible option, then frozen BC until native end or original horizon. No further recovery in action branches. Full fixed_retry and budget_aware branches repeatedly choose at option boundaries with the original two-attempt cap. All branches start at the same forced diagnostic decision boundary, independently of detector alerts; these are feasibility diagnostics, not deployed detection performance.",
+  "disturbance_protocol": "V2 scheduled V1 magnitudes/durations: tangential grounded source impulse, or open-gripper override. Lift/pregrasp triggers follow V1; late triggers require step >= 100 while source z > .05, width < .07 and tcp-source distance < .05; near-target additionally requires source-target xy < .045, without the time requirement. No actor pose assignment, dwell, clock reset or horizon extension.",
+  "objective": "Native task success first. Abort is terminal failure irrespective of primitive or native completion. Cost = .001 * continuation controls + .05 * physical attempts. Compare costs only on jointly successful matched states; never count abort's shorter duration as an improvement.",
+  "gate": {"minimum_states_per_category": 3, "minimum_wins": 3, "maximum_losses": 1, "minimum_winning_seeds": 3, "cost_controls_margin": 10, "cost_only_is_go": false, "rule": "GO only if an eligible pair of non-abort actions has >=3 matched success wins and <=1 loss in one category and the reverse in a different category, each across >=3 distinct seeds. All pairing/reproduction/preservation checks must pass. Otherwise NO-GO for adaptive learning; cost-only differences are reported separately. Category/seed labels are never deployable selector features."},
+  "stopping": "Fixed candidate/state lists, at most 20 reached states, at most 120 initial branches and 8 reserved repeat branches. No outcome-dependent replacement, extension, threshold/primitive tuning or training. Stop on pairing/contract drift or exhausted cap; retain attempts and errors. No test partition access."
+}

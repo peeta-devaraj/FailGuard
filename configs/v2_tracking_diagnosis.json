@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "output": "experiments/v2/tracking-diagnosis-03",
+  "partition": "existing-v2-development-diagnostic-only",
+  "source": "experiments/v2/near-target-02",
+  "states": ["near_target_drop-211000", "release_impulse-211009", "clean_near_target-211012"],
+  "boundary_option_controls": 24,
+  "magnitudes": [0.0, -0.02, -0.05, -0.1, -0.25, -0.5],
+  "repeat_magnitudes": [-0.05, -0.5],
+  "maximum_probe_controls": 3,
+  "maximum_total_controls": 160,
+  "guard_metres": 0.003,
+  "protocol": "For each fixed source state, restore the saved V2-02 decision snapshot and replay exactly 24 frozen near_then_fixed controls to the first lowering boundary. Verify the complete replay against its saved trace. Save that boundary and execute one warm original lowering control to reproduce the saved failure. From identical cold-restored boundaries, apply one [0,0,magnitude,-1] control followed by at most two [0,0,0,-1] controls. Stop immediately at a frozen primitive guard failure, native end or original 200-control horizon. No BC continuation, task-success comparison, primitive revision, or new recovery episode. Repeat the two listed magnitudes once per state. Maximum actual controls: 3*(24+1+6*3+2*3)=147, within 160. All errors and stopped branches consume their controls and remain recorded. No replacement states or outcome-dependent extension.",
+  "instrumentation": "Read-only instance wrappers call the original arm set_action and before_simulation_step exactly once. Record normalized/scaled action, root/world target pose, IK result and target joints, joint bounds, FK target/path, actual TCP/link and observation positions, actual joints/velocities/drive targets, and all CPU contact-pair impulses at every physics boundary. FK calculations do not alter articulation/controller targets. No model or controller configuration is changed.",
+  "restoration": "Hash physical/controller/policy/monitor/experiment/RNG/cached prediction components for every cold branch. Require all starts to match exactly across branches of a state, with <=1e-6 physical/observation restore drift. Exact repeated probe traces must match. Compare warm original versus cold -0.5 to isolate snapshot/contact-cache effects.",
+  "analysis": "Describe all seven existing first-lowering failures passively, and three actively reproduced examples separately. Compare requested target displacement, FK-realized joint target and observed X/Y/Z displacement, within-control path and later hold response. Smaller pulses are diagnostics, not a selected new behavior. A 3 mm guard crossing remains failure. Do not relax guard or choose new deployed parameters from these measurements. GO can authorize only a separately reviewed future primitive revision, never deployment or a shared controller change.",
+  "stop": "Stop on cap, mismatched contract, nonmatching replay, differing branch starts, out-of-bounds command or irreproducible repeated branches. Guard-triggered stops are expected negative results, retained without replacement. No further recovery pilot or controller change follows this diagnosis."
+}

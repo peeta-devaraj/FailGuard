@@ -1,0 +1,14 @@
+{
+  "at_utc": "2026-11-19T03:55:29.885250+00:00",
+  "kind": "evaluator snapshot-observation correction, no experimental selection change",
+  "reason": "Contact-rich strict branch restored get_obs differs by 5.960464477539063e-08 from captured causal observation; preserve captured observation/history at seam and report numerical delta; reject drift above 1e-6",
+  "failed_attempts_retained": true,
+  "settings_jobs_models_thresholds_unchanged": true,
+  "completed_jobs_before_correction": 188,
+  "source_changes": {
+    "src/failguard/evaluation_runtime.py": {
+      "before": "6abf8899f7124b818bce2bcec3c3bbb4714a95e8bc8e17f860c765879cbe257e",
+      "after": "9763af05fd4544cc9f9af5ff78395ceb32094c990ff5343be24aae1e16dec543"
+    }
+  }
+}

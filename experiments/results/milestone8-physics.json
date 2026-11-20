@@ -1,0 +1,452 @@
+{
+  "status": "passed",
+  "trace_exact": true,
+  "episode": {
+    "seed": 50000,
+    "family": "grasp_disruption",
+    "partition": "development",
+    "success": true,
+    "controls": 152,
+    "prefix_controls": 54,
+    "decisions": 10,
+    "interventions": 1,
+    "aborted": false,
+    "truncated": false,
+    "return": 0.7979999999999998,
+    "physics_seconds": 0.3775672110000272,
+    "initial_physical_sha256": "bf67d6d8752bc263ae36663488c82ee448f64b5c3e4909a922e26f0c45415b29",
+    "trigger_step": 54,
+    "primitive_outcomes": [
+      {
+        "name": "realign",
+        "start_step": 54,
+        "trigger": "detector_smdp",
+        "duration": 16,
+        "stage": "realign",
+        "stage_controls": 16,
+        "height": 0.16673643738031388,
+        "start_tcp": [
+          0.017590787261724472,
+          0.1083730161190033,
+          0.06673643738031387
+        ],
+        "eligibility": {
+          "continue": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 10
+          },
+          "abort": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 1
+          },
+          "realign": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 16
+          },
+          "regrasp": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 58
+          }
+        },
+        "index": 0,
+        "intervention_index": 1,
+        "end_step": 70,
+        "primitive_completed": true,
+        "reason": "retracted_open",
+        "return_to_policy": true,
+        "cost": 0.066
+      },
+      {
+        "name": "continue",
+        "start_step": 70,
+        "trigger": "detector_smdp",
+        "duration": 10,
+        "stage": "continue",
+        "stage_controls": 10,
+        "height": 0.26670721769332884,
+        "start_tcp": [
+          0.01784483715891838,
+          0.10842572152614594,
+          0.16670721769332886
+        ],
+        "eligibility": {
+          "continue": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 10
+          },
+          "abort": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 1
+          },
+          "realign": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 16
+          },
+          "regrasp": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 58
+          }
+        },
+        "index": 1,
+        "intervention_index": null,
+        "end_step": 80,
+        "primitive_completed": true,
+        "reason": "continue_interval",
+        "return_to_policy": false,
+        "cost": 0.01
+      },
+      {
+        "name": "continue",
+        "start_step": 80,
+        "trigger": "detector_smdp",
+        "duration": 10,
+        "stage": "continue",
+        "stage_controls": 10,
+        "height": 0.21811889708042145,
+        "start_tcp": [
+          0.02233807183802128,
+          0.10714327543973923,
+          0.11811889708042145
+        ],
+        "eligibility": {
+          "continue": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 10
+          },
+          "abort": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 1
+          },
+          "realign": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 16
+          },
+          "regrasp": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 58
+          }
+        },
+        "index": 2,
+        "intervention_index": null,
+        "end_step": 90,
+        "primitive_completed": true,
+        "reason": "continue_interval",
+        "return_to_policy": false,
+        "cost": 0.01
+      },
+      {
+        "name": "continue",
+        "start_step": 90,
+        "trigger": "detector_smdp",
+        "duration": 10,
+        "stage": "continue",
+        "stage_controls": 10,
+        "height": 0.17518715411424637,
+        "start_tcp": [
+          0.024135258048772812,
+          0.10598555952310562,
+          0.07518715411424637
+        ],
+        "eligibility": {
+          "continue": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 10
+          },
+          "abort": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 1
+          },
+          "realign": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 16
+          },
+          "regrasp": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 58
+          }
+        },
+        "index": 3,
+        "intervention_index": null,
+        "end_step": 100,
+        "primitive_completed": true,
+        "reason": "continue_interval",
+        "return_to_policy": false,
+        "cost": 0.01
+      },
+      {
+        "name": "continue",
+        "start_step": 100,
+        "trigger": "detector_smdp",
+        "duration": 10,
+        "stage": "continue",
+        "stage_controls": 10,
+        "height": 0.16,
+        "start_tcp": [
+          0.025345299392938614,
+          0.10672760009765625,
+          0.055505476891994476
+        ],
+        "eligibility": {
+          "continue": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 10
+          },
+          "abort": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 1
+          },
+          "realign": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 16
+          },
+          "regrasp": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 58
+          }
+        },
+        "index": 4,
+        "intervention_index": null,
+        "end_step": 110,
+        "primitive_completed": true,
+        "reason": "continue_interval",
+        "return_to_policy": false,
+        "cost": 0.01
+      },
+      {
+        "name": "continue",
+        "start_step": 110,
+        "trigger": "detector_smdp",
+        "duration": 10,
+        "stage": "continue",
+        "stage_controls": 10,
+        "height": 0.16,
+        "start_tcp": [
+          0.02505628764629364,
+          0.10702423751354218,
+          0.020188897848129272
+        ],
+        "eligibility": {
+          "continue": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 10
+          },
+          "abort": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 1
+          },
+          "realign": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 16
+          },
+          "regrasp": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 58
+          }
+        },
+        "index": 5,
+        "intervention_index": null,
+        "end_step": 120,
+        "primitive_completed": true,
+        "reason": "continue_interval",
+        "return_to_policy": false,
+        "cost": 0.01
+      },
+      {
+        "name": "continue",
+        "start_step": 120,
+        "trigger": "detector_smdp",
+        "duration": 10,
+        "stage": "continue",
+        "stage_controls": 10,
+        "height": 0.16,
+        "start_tcp": [
+          0.024111419916152954,
+          0.10721033811569214,
+          0.04948641359806061
+        ],
+        "eligibility": {
+          "continue": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 10
+          },
+          "abort": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 1
+          },
+          "realign": {
+            "eligible": false,
+            "reason": "source_not_grounded",
+            "reserved_controls": 16
+          },
+          "regrasp": {
+            "eligible": false,
+            "reason": "source_not_grounded",
+            "reserved_controls": 58
+          }
+        },
+        "index": 6,
+        "intervention_index": null,
+        "end_step": 130,
+        "primitive_completed": true,
+        "reason": "continue_interval",
+        "return_to_policy": false,
+        "cost": 0.01
+      },
+      {
+        "name": "continue",
+        "start_step": 130,
+        "trigger": "detector_smdp",
+        "duration": 10,
+        "stage": "continue",
+        "stage_controls": 10,
+        "height": 0.1994478315114975,
+        "start_tcp": [
+          0.03227623924612999,
+          0.0658927783370018,
+          0.0994478315114975
+        ],
+        "eligibility": {
+          "continue": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 10
+          },
+          "abort": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 1
+          },
+          "realign": {
+            "eligible": false,
+            "reason": "source_not_grounded",
+            "reserved_controls": 16
+          },
+          "regrasp": {
+            "eligible": false,
+            "reason": "source_not_grounded",
+            "reserved_controls": 58
+          }
+        },
+        "index": 7,
+        "intervention_index": null,
+        "end_step": 140,
+        "primitive_completed": true,
+        "reason": "continue_interval",
+        "return_to_policy": false,
+        "cost": 0.01
+      },
+      {
+        "name": "continue",
+        "start_step": 140,
+        "trigger": "detector_smdp",
+        "duration": 10,
+        "stage": "continue",
+        "stage_controls": 10,
+        "height": 0.17506266236305237,
+        "start_tcp": [
+          0.04299590736627579,
+          -0.044148191809654236,
+          0.07506266236305237
+        ],
+        "eligibility": {
+          "continue": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 10
+          },
+          "abort": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 1
+          },
+          "realign": {
+            "eligible": false,
+            "reason": "source_not_grounded",
+            "reserved_controls": 16
+          },
+          "regrasp": {
+            "eligible": false,
+            "reason": "source_not_grounded",
+            "reserved_controls": 58
+          }
+        },
+        "index": 8,
+        "intervention_index": null,
+        "end_step": 150,
+        "primitive_completed": true,
+        "reason": "continue_interval",
+        "return_to_policy": false,
+        "cost": 0.01
+      },
+      {
+        "name": "continue",
+        "start_step": 150,
+        "trigger": "detector_smdp",
+        "duration": 2,
+        "stage": "continue",
+        "stage_controls": 2,
+        "height": 0.16370700150728226,
+        "start_tcp": [
+          0.04466579854488373,
+          -0.07759822905063629,
+          0.06370700150728226
+        ],
+        "eligibility": {
+          "continue": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 10
+          },
+          "abort": {
+            "eligible": true,
+            "reason": null,
+            "reserved_controls": 1
+          },
+          "realign": {
+            "eligible": false,
+            "reason": "source_not_grounded",
+            "reserved_controls": 16
+          },
+          "regrasp": {
+            "eligible": false,
+            "reason": "insufficient_budget",
+            "reserved_controls": 50
+          }
+        },
+        "index": 9,
+        "intervention_index": null,
+        "end_step": 152,
+        "primitive_completed": false,
+        "reason": "episode_ended",
+        "return_to_policy": false,
+        "cost": 0.002
+      }
+    ]
+  }
+}

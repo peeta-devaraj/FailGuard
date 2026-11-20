@@ -1,0 +1,13 @@
+{
+  "algorithm": "double_dqn",
+  "checkpoint": "experiments/recovery-rl/m8-v1-seed-1/best.pt",
+  "sha256": "d027f180c12b9d4c47692bbf55edfb5b5c11934e178eb14c253d1e17d946d96e",
+  "settings": "configs/recovery_rl_v1.json",
+  "settings_sha256": "771587453e4ef60a914762b29f99eb9772528f2b5bdbd49b46c45ec11e8f3688",
+  "selected_seed": 1,
+  "development_report": "experiments/recovery-rl/m8-development-v1/metrics.json",
+  "development_sha256": "7f779321f51233620740e6326c5ff9482faa5f39558d9c51c8c133acf9d835dc",
+  "smdp_identity": "8eccdcc1e9b84a7fa7767a38a78fa797fb5bc8a708abbde1042c4edf467a77cc",
+  "selection_partition": "development",
+  "frozen": true
+}

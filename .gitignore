@@ -1,0 +1,12 @@
+.venv/
+.setup/
+__pycache__/
+.pytest_cache/
+node_modules/
+rescue-lab/dist/
+data/
+experiments/evaluation/
+experiments/v2/
+experiments/recovery-rl/
+releases/
+*.egg-info/

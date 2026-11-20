@@ -1,0 +1,182 @@
+{
+  "status": "passed",
+  "reference_episodes": 93,
+  "test_episodes": 246,
+  "episode_detector_records": 1968,
+  "recomputed": {
+    "core_v1": {
+      "ensemble_score": {
+        "fixed": {
+          "detected": 26,
+          "failures": 62,
+          "false_alarms": 9,
+          "clean": 18
+        },
+        "calibrated": {
+          "detected": 19,
+          "failures": 62,
+          "false_alarms": 5,
+          "clean": 18
+        }
+      },
+      "volatility_score": {
+        "fixed": {
+          "detected": 17,
+          "failures": 62,
+          "false_alarms": 9,
+          "clean": 18
+        },
+        "calibrated": {
+          "detected": 7,
+          "failures": 62,
+          "false_alarms": 0,
+          "clean": 18
+        }
+      },
+      "failure_classifier_score": {
+        "fixed": {
+          "detected": 17,
+          "failures": 62,
+          "false_alarms": 9,
+          "clean": 18
+        },
+        "calibrated": {
+          "detected": 9,
+          "failures": 62,
+          "false_alarms": 0,
+          "clean": 18
+        }
+      },
+      "combined": {
+        "fixed": {
+          "detected": 26,
+          "failures": 62,
+          "false_alarms": 15,
+          "clean": 18
+        },
+        "calibrated": {
+          "detected": 20,
+          "failures": 62,
+          "false_alarms": 5,
+          "clean": 18
+        }
+      }
+    },
+    "nominal_supplement": {
+      "ensemble_score": {
+        "fixed": {
+          "detected": 4,
+          "failures": 4,
+          "false_alarms": 40,
+          "clean": 96
+        },
+        "calibrated": {
+          "detected": 4,
+          "failures": 4,
+          "false_alarms": 1,
+          "clean": 96
+        }
+      },
+      "volatility_score": {
+        "fixed": {
+          "detected": 2,
+          "failures": 4,
+          "false_alarms": 36,
+          "clean": 96
+        },
+        "calibrated": {
+          "detected": 1,
+          "failures": 4,
+          "false_alarms": 4,
+          "clean": 96
+        }
+      },
+      "failure_classifier_score": {
+        "fixed": {
+          "detected": 2,
+          "failures": 4,
+          "false_alarms": 39,
+          "clean": 96
+        },
+        "calibrated": {
+          "detected": 1,
+          "failures": 4,
+          "false_alarms": 2,
+          "clean": 96
+        }
+      },
+      "combined": {
+        "fixed": {
+          "detected": 4,
+          "failures": 4,
+          "false_alarms": 74,
+          "clean": 96
+        },
+        "calibrated": {
+          "detected": 4,
+          "failures": 4,
+          "false_alarms": 1,
+          "clean": 96
+        }
+      }
+    },
+    "geometry_stress": {
+      "ensemble_score": {
+        "fixed": {
+          "detected": 5,
+          "failures": 5,
+          "false_alarms": 9,
+          "clean": 14
+        },
+        "calibrated": {
+          "detected": 2,
+          "failures": 5,
+          "false_alarms": 1,
+          "clean": 14
+        }
+      },
+      "volatility_score": {
+        "fixed": {
+          "detected": 1,
+          "failures": 5,
+          "false_alarms": 7,
+          "clean": 14
+        },
+        "calibrated": {
+          "detected": 0,
+          "failures": 5,
+          "false_alarms": 0,
+          "clean": 14
+        }
+      },
+      "failure_classifier_score": {
+        "fixed": {
+          "detected": 4,
+          "failures": 5,
+          "false_alarms": 7,
+          "clean": 14
+        },
+        "calibrated": {
+          "detected": 0,
+          "failures": 5,
+          "false_alarms": 1,
+          "clean": 14
+        }
+      },
+      "combined": {
+        "fixed": {
+          "detected": 5,
+          "failures": 5,
+          "false_alarms": 14,
+          "clean": 14
+        },
+        "calibrated": {
+          "detected": 2,
+          "failures": 5,
+          "false_alarms": 1,
+          "clean": 14
+        }
+      }
+    }
+  }
+}

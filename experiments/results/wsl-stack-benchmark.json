@@ -1,0 +1,70 @@
+{
+  "platform": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "config": {
+    "task": "StackCube-v1",
+    "controller": "pd_joint_pos",
+    "seed": 0,
+    "policy_seed": 0,
+    "max_episode_steps": 200,
+    "render": false,
+    "output_dir": "experiments/runs"
+  },
+  "episodes": [
+    {
+      "render": false,
+      "run_directory": "experiments/runs/20261118T044824Z-083bf0fae9",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 9.151449754834175,
+      "physics_steps_per_second": 325.28542018750494,
+      "step_latency_ms_p50": 3.0929049999990355,
+      "step_latency_ms_p95": 3.8779967999994724,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 2.344302353,
+      "resident_ram_bytes_at_end": 503341056,
+      "system_ram_available_bytes_at_end": 6970896384,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      }
+    },
+    {
+      "render": true,
+      "run_directory": "experiments/runs/20261118T044827Z-9a76c37477",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 9.151449754834175,
+      "physics_steps_per_second": 263.26917446000346,
+      "step_latency_ms_p50": 3.7617320000009613,
+      "step_latency_ms_p95": 4.717028399998568,
+      "render_seconds": 9.237335431999995,
+      "video_encode_seconds": 1.1280966580000396,
+      "wall_seconds": 12.059103937,
+      "resident_ram_bytes_at_end": 914333696,
+      "system_ram_available_bytes_at_end": 6575616000,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      }
+    }
+  ],
+  "model_inference": [
+    {
+      "device": "cpu",
+      "batch_size": 1,
+      "iterations": 100,
+      "latency_ms_p50": 0.021495000002147435,
+      "latency_ms_p95": 0.049578749998246956,
+      "peak_torch_allocated_bytes": null
+    }
+  ]
+}

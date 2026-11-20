@@ -1,0 +1,9 @@
+{
+  "task": "StackCube-v1",
+  "controller": "pd_joint_pos",
+  "branch_steps": 25,
+  "max_absolute_observation_drift": 0.0,
+  "absolute_tolerance": 0.001,
+  "rng_continuation": "passed",
+  "episode_limit_restore": "passed"
+}

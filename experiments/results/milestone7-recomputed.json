@@ -1,0 +1,429 @@
+{
+  "status": "passed",
+  "episodes": 36,
+  "matched_initial_scenarios": 6,
+  "cross_platform_command_atol": 0,
+  "max_recomputed_command_delta": 0.0,
+  "recomputed": [
+    {
+      "seed": 40000,
+      "family": "source_impulse",
+      "trigger": "confirmed_failure",
+      "method": "no_recovery",
+      "success": false,
+      "steps": 200,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40000,
+      "family": "source_impulse",
+      "trigger": "confirmed_failure",
+      "method": "realign",
+      "success": true,
+      "steps": 178,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40000,
+      "family": "source_impulse",
+      "trigger": "confirmed_failure",
+      "method": "regrasp",
+      "success": true,
+      "steps": 163,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40000,
+      "family": "source_impulse",
+      "trigger": "detector",
+      "method": "no_recovery",
+      "success": false,
+      "steps": 200,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40000,
+      "family": "source_impulse",
+      "trigger": "detector",
+      "method": "fixed_retry",
+      "success": true,
+      "steps": 136,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40000,
+      "family": "source_impulse",
+      "trigger": "detector",
+      "method": "random_valid",
+      "success": true,
+      "steps": 151,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40000,
+      "family": "grasp_disruption",
+      "trigger": "confirmed_failure",
+      "method": "no_recovery",
+      "success": false,
+      "steps": 200,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40000,
+      "family": "grasp_disruption",
+      "trigger": "confirmed_failure",
+      "method": "realign",
+      "success": true,
+      "steps": 170,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40000,
+      "family": "grasp_disruption",
+      "trigger": "confirmed_failure",
+      "method": "regrasp",
+      "success": true,
+      "steps": 158,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40000,
+      "family": "grasp_disruption",
+      "trigger": "detector",
+      "method": "no_recovery",
+      "success": false,
+      "steps": 200,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40000,
+      "family": "grasp_disruption",
+      "trigger": "detector",
+      "method": "fixed_retry",
+      "success": true,
+      "steps": 157,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40000,
+      "family": "grasp_disruption",
+      "trigger": "detector",
+      "method": "random_valid",
+      "success": true,
+      "steps": 169,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40016,
+      "family": "source_impulse",
+      "trigger": "confirmed_failure",
+      "method": "no_recovery",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40016,
+      "family": "source_impulse",
+      "trigger": "confirmed_failure",
+      "method": "realign",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40016,
+      "family": "source_impulse",
+      "trigger": "confirmed_failure",
+      "method": "regrasp",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40016,
+      "family": "source_impulse",
+      "trigger": "detector",
+      "method": "no_recovery",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40016,
+      "family": "source_impulse",
+      "trigger": "detector",
+      "method": "fixed_retry",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40016,
+      "family": "source_impulse",
+      "trigger": "detector",
+      "method": "random_valid",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40016,
+      "family": "grasp_disruption",
+      "trigger": "confirmed_failure",
+      "method": "no_recovery",
+      "success": false,
+      "steps": 200,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40016,
+      "family": "grasp_disruption",
+      "trigger": "confirmed_failure",
+      "method": "realign",
+      "success": true,
+      "steps": 158,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40016,
+      "family": "grasp_disruption",
+      "trigger": "confirmed_failure",
+      "method": "regrasp",
+      "success": true,
+      "steps": 142,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40016,
+      "family": "grasp_disruption",
+      "trigger": "detector",
+      "method": "no_recovery",
+      "success": false,
+      "steps": 200,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40016,
+      "family": "grasp_disruption",
+      "trigger": "detector",
+      "method": "fixed_retry",
+      "success": true,
+      "steps": 144,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40016,
+      "family": "grasp_disruption",
+      "trigger": "detector",
+      "method": "random_valid",
+      "success": true,
+      "steps": 160,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40029,
+      "family": "source_impulse",
+      "trigger": "confirmed_failure",
+      "method": "no_recovery",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40029,
+      "family": "source_impulse",
+      "trigger": "confirmed_failure",
+      "method": "realign",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40029,
+      "family": "source_impulse",
+      "trigger": "confirmed_failure",
+      "method": "regrasp",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40029,
+      "family": "source_impulse",
+      "trigger": "detector",
+      "method": "no_recovery",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40029,
+      "family": "source_impulse",
+      "trigger": "detector",
+      "method": "fixed_retry",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40029,
+      "family": "source_impulse",
+      "trigger": "detector",
+      "method": "random_valid",
+      "success": true,
+      "steps": 76,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40029,
+      "family": "grasp_disruption",
+      "trigger": "confirmed_failure",
+      "method": "no_recovery",
+      "success": false,
+      "steps": 200,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40029,
+      "family": "grasp_disruption",
+      "trigger": "confirmed_failure",
+      "method": "realign",
+      "success": false,
+      "steps": 200,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    },
+    {
+      "seed": 40029,
+      "family": "grasp_disruption",
+      "trigger": "confirmed_failure",
+      "method": "regrasp",
+      "success": true,
+      "steps": 141,
+      "physical_attempts": 1,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40029,
+      "family": "grasp_disruption",
+      "trigger": "detector",
+      "method": "no_recovery",
+      "success": false,
+      "steps": 200,
+      "physical_attempts": 0,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40029,
+      "family": "grasp_disruption",
+      "trigger": "detector",
+      "method": "fixed_retry",
+      "success": true,
+      "steps": 143,
+      "physical_attempts": 1,
+      "primitive_completed": 0
+    },
+    {
+      "seed": 40029,
+      "family": "grasp_disruption",
+      "trigger": "detector",
+      "method": "random_valid",
+      "success": false,
+      "steps": 190,
+      "physical_attempts": 1,
+      "primitive_completed": 1
+    }
+  ],
+  "aggregate": {
+    "confirmed_failure": {
+      "no_recovery": {
+        "episodes": 6,
+        "successes": 2,
+        "interventions": 0,
+        "aborts": 0,
+        "primitive_completed": 0,
+        "primitive_attempts": 0,
+        "recovery_controls": 0
+      },
+      "realign": {
+        "episodes": 6,
+        "successes": 5,
+        "interventions": 4,
+        "aborts": 0,
+        "primitive_completed": 4,
+        "primitive_attempts": 4,
+        "recovery_controls": 64
+      },
+      "regrasp": {
+        "episodes": 6,
+        "successes": 6,
+        "interventions": 4,
+        "aborts": 0,
+        "primitive_completed": 3,
+        "primitive_attempts": 4,
+        "recovery_controls": 214
+      }
+    },
+    "detector": {
+      "fixed_retry": {
+        "episodes": 6,
+        "successes": 6,
+        "interventions": 4,
+        "aborts": 0,
+        "primitive_completed": 3,
+        "primitive_attempts": 4,
+        "recovery_controls": 214
+      },
+      "no_recovery": {
+        "episodes": 6,
+        "successes": 2,
+        "interventions": 0,
+        "aborts": 0,
+        "primitive_completed": 0,
+        "primitive_attempts": 0,
+        "recovery_controls": 0
+      },
+      "random_valid": {
+        "episodes": 6,
+        "successes": 5,
+        "interventions": 4,
+        "aborts": 1,
+        "primitive_completed": 4,
+        "primitive_attempts": 4,
+        "recovery_controls": 65
+      }
+    }
+  }
+}

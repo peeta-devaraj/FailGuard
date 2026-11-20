@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "ensemble": "configs/monitor_ensemble_v1.json",
+  "statistics": "data/monitors/m5-v1/statistics.json",
+  "classifier": "experiments/failure-model/m5-v1-seed-0/best.pt",
+  "classifier_sha256": "349d51e27a09ed22b3b5f1c1aca7b41e2a0c16796e90c860160fb24a05ecd50f"
+}

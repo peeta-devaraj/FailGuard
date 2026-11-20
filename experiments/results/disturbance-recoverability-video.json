@@ -1,0 +1,113 @@
+{
+  "selection": "First failing development scenario in each medium/high cell with a successful clean counterpart",
+  "witnesses": [
+    {
+      "family": "source_impulse",
+      "severity": "medium",
+      "seed": 30002,
+      "branch_frame": 21,
+      "disturbance_onset": 16,
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "eddff9e453f483bf3f903f00eeff88c007c7f873bacd3690a915db409d6d3473",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 179,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 100,
+          "total_episode_steps": 121,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    },
+    {
+      "family": "source_impulse",
+      "severity": "high",
+      "seed": 30000,
+      "branch_frame": 22,
+      "disturbance_onset": 17,
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "fd92e6f7e890b646cd24efa746851141e05357853d652e489689fec2b4d6b0c9",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 178,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 103,
+          "total_episode_steps": 125,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "seed": 30000,
+      "branch_frame": 55,
+      "disturbance_onset": 50,
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "5f6661e8d4b50e36dca90cecda6542c84f6813a72786a33ef70d837b76b9bc9d",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 145,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 104,
+          "total_episode_steps": 159,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "high",
+      "seed": 30000,
+      "branch_frame": 55,
+      "disturbance_onset": 50,
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "bc326cde108cf27bd3eb76e5e4d62e5a3999279bfd1ca39e42981c78edf8ae06",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 145,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 104,
+          "total_episode_steps": 159,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    }
+  ]
+}

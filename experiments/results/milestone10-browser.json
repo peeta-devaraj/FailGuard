@@ -1,0 +1,143 @@
+{
+  "status": "passed",
+  "production_checks": {
+    "status": "passed",
+    "checks": [
+      {
+        "name": "Default comparison leads with a fixed-retry success",
+        "status": "passed"
+      },
+      {
+        "name": "Paired videos advance and pause within one 20 Hz frame",
+        "status": "passed",
+        "details": [
+          {
+            "duration": 10,
+            "paused": true,
+            "ready": 4,
+            "time": 1.0642
+          },
+          {
+            "duration": 7.35,
+            "paused": true,
+            "ready": 4,
+            "time": 1.0642
+          }
+        ]
+      },
+      {
+        "name": "Unequal-length recordings hold real final frames",
+        "status": "passed",
+        "details": [
+          {
+            "duration": 10,
+            "paused": true,
+            "ready": 1,
+            "time": 9.95
+          },
+          {
+            "duration": 7.35,
+            "paused": true,
+            "ready": 1,
+            "time": 7.3
+          }
+        ]
+      },
+      {
+        "name": "DQN completion proxy is distinct from native task success",
+        "status": "passed"
+      },
+      {
+        "name": "Family filter selects the genuine second scenario",
+        "status": "passed"
+      },
+      {
+        "name": "Incompatible filters show an honest empty state",
+        "status": "passed"
+      },
+      {
+        "name": "Event list exposes retrospective evaluator labels",
+        "status": "passed"
+      },
+      {
+        "name": "Evaluator frame 41 seeks both source videos to 2.00s",
+        "status": "passed",
+        "details": [
+          {
+            "duration": 10,
+            "paused": true,
+            "ready": 4,
+            "time": 2
+          },
+          {
+            "duration": 7.35,
+            "paused": true,
+            "ready": 4,
+            "time": 2
+          }
+        ]
+      },
+      {
+        "name": "Demo has accessible captions and transcript",
+        "status": "passed"
+      },
+      {
+        "name": "Controls have labels and the desktop layout fits its viewport",
+        "status": "passed",
+        "details": {
+          "labels": true,
+          "language": "en",
+          "scroll": 1521,
+          "width": 1521
+        }
+      }
+    ]
+  },
+  "responsive_and_rate_checks": {
+    "status": "passed",
+    "mobile": {
+      "controlsLabeled": true,
+      "hasPair": 2,
+      "scroll": 375,
+      "width": 375
+    },
+    "rates": [
+      {
+        "paused": true,
+        "rate": 2
+      },
+      {
+        "paused": true,
+        "rate": 2
+      }
+    ],
+    "demoInfo": {
+      "duration": 60,
+      "language": "en"
+    },
+    "escapeClosesDemo": true
+  },
+  "final_browser": {
+    "status": "passed",
+    "demoFitsViewport": true,
+    "demoLayout": {
+      "captions": "./lab/demo/en.vtt?v=04e22f61bd31",
+      "height": 461.8500061035156,
+      "ratio": 2.239688233721101,
+      "source": "./lab/demo/rescue-lab-60s.mp4?v=6bbadd3c5ac0",
+      "width": 1034.4000244140625
+    },
+    "nativeCaptionCuesObserved": 6,
+    "nativeCaptionMode": "showing",
+    "nativeCaptionReadyState": 2,
+    "captionPlaybackVisuallyObserved": true,
+    "productionConsoleErrors": [],
+    "desktopProof": "experiments/results/milestone10-rescue-lab-desktop.jpg",
+    "mobileProof": "experiments/results/milestone10-rescue-lab-mobile.jpg"
+  },
+  "notes": [
+    "A browser-check assumption was corrected: resetting filters retains a valid selected scenario",
+    "Native caption playback and six English cue intervals were verified",
+    "Temporary mobile viewport override was reset; production preview was retained locally"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "completed_utc": "2026-11-19T02:17:49.5318652Z",
+  "passive_monitor_physics_smoke": "passed",
+  "scoring": "passed",
+  "detector_artifacts": "passed",
+  "tests": {
+    "seconds": 65.496,
+    "count": 101,
+    "skipped": 0,
+    "errors": 0,
+    "failures": 0
+  },
+  "started_utc": "2026-11-19T02:15:16.9161298Z",
+  "monitor_artifacts": "passed",
+  "unit_only": false,
+  "learned_policy_physics_smoke": "passed",
+  "status": "passed",
+  "detector_physics": "passed"
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "purpose": "Covariate-selected placement coverage challenge; distinct from nominal evaluation",
+  "rule_origin": "Core-v1 training clean episodes only: 5/60 initializations satisfy the rule and 3/5 have placement failures. No validation or test outcome was used to choose the rule.",
+  "rule": {"minimum_source_target_xy_distance": 0.055, "maximum_source_target_xy_distance": 0.085, "target_x_less_than_source_x": true},
+  "partitions": {
+    "train": {"candidate_start_seed": 84000, "candidate_budget": 1000, "selected_count": 40},
+    "validation": {"candidate_start_seed": 85000, "candidate_budget": 1000, "selected_count": 15},
+    "test": {"candidate_start_seed": 86000, "candidate_budget": 1000, "selected_count": 20}
+  },
+  "selection_uses_only_initial_geometry": true,
+  "retain_every_selected_episode_outcome": true,
+  "no_actor_pose_assignment": true,
+  "evaluation_rule": "Report separately from core-v1 and nominal supplement; no representative-population claim"
+}

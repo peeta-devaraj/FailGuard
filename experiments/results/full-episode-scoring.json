@@ -1,0 +1,112 @@
+{
+  "status": "passed",
+  "registry_audit": {
+    "datasets": 3,
+    "episodes": 1161,
+    "environment_seeds": 765,
+    "cross_version_overlap": false
+  },
+  "datasets": [
+    {
+      "dataset": "core_v1",
+      "partitions": {
+        "train": {
+          "episodes": 300,
+          "controls_retained": 40861,
+          "full_history_windows": 38161,
+          "tail_present": true
+        },
+        "validation": {
+          "episodes": 60,
+          "controls_retained": 7415,
+          "full_history_windows": 6875,
+          "tail_present": true
+        },
+        "calibration": {
+          "episodes": 80,
+          "controls_retained": 7811,
+          "full_history_windows": 7091,
+          "tail_present": true
+        },
+        "test": {
+          "episodes": 126,
+          "controls_retained": 18414,
+          "full_history_windows": 17280,
+          "tail_present": true
+        }
+      },
+      "calibration_references": 74,
+      "supervised_future_mask_used_for_scoring": false
+    },
+    {
+      "dataset": "nominal_supplement_v1",
+      "partitions": {
+        "train": {
+          "episodes": 300,
+          "controls_retained": 29885,
+          "full_history_windows": 27185,
+          "tail_present": true
+        },
+        "validation": {
+          "episodes": 100,
+          "controls_retained": 10065,
+          "full_history_windows": 9165,
+          "tail_present": true
+        },
+        "calibration": {
+          "episodes": 20,
+          "controls_retained": 1946,
+          "full_history_windows": 1766,
+          "tail_present": true
+        },
+        "test": {
+          "episodes": 100,
+          "controls_retained": 9397,
+          "full_history_windows": 8497,
+          "tail_present": true
+        }
+      },
+      "calibration_references": 19,
+      "supervised_future_mask_used_for_scoring": false
+    },
+    {
+      "dataset": "geometry_stress_v1",
+      "partitions": {
+        "train": {
+          "episodes": 40,
+          "controls_retained": 4014,
+          "full_history_windows": 3654,
+          "tail_present": true
+        },
+        "validation": {
+          "episodes": 15,
+          "controls_retained": 1766,
+          "full_history_windows": 1631,
+          "tail_present": true
+        },
+        "calibration": {
+          "episodes": 0,
+          "controls_retained": 0,
+          "full_history_windows": 0,
+          "tail_present": true
+        },
+        "test": {
+          "episodes": 20,
+          "controls_retained": 2303,
+          "full_history_windows": 2123,
+          "tail_present": true
+        }
+      },
+      "calibration_references": 0,
+      "supervised_future_mask_used_for_scoring": false
+    }
+  ],
+  "features": "48 current/past state values plus 4 current/past base commands",
+  "excluded_feature_fields": [
+    "evaluator flags",
+    "future labels",
+    "final outcomes",
+    "disturbance identity"
+  ],
+  "calibration_scope": "Score full eligible nominal episodes; reference population is explicitly outcome-conditioned"
+}

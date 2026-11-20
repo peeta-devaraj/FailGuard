@@ -1,0 +1,30 @@
+{
+  "reviewer": "Codex agent visual inspection",
+  "method": "Reviewed six boundary/terminal frames from each decoded video, alongside full-trace native-grasp, timing, label and observation checks. No human review is claimed.",
+  "reviews": {
+    "f8efdc2e2a8f399637feb74b": "Opening begins above the target at frame 80; the source is on the table beside the target by confirmation frame 95 and remains unstacked at 200. Placement-command onset and delayed confirmation match the declared rule.",
+    "b9d09c947f9569b83467330c": "Fingers close beside the source at frame 33; the source stays on the table through frame 48 and 200. This is a natural missed grasp; the requested lifting disturbance never becomes eligible.",
+    "96dc5d81fc4337efe2a87b0f": "The source is held high at frames 131/135, loses grasp at 136, and lands on the table by 141. The final source remains far from the target; drop onset and floor confirmation are consistent.",
+    "1b5c015df92bbf9f7bd55612": "The closing attempt at 41 briefly shows one native grasp flag while the source remains on the table. By 56 the gripper is empty and the source never lifted; the two-consecutive-frame stable-grasp rule correctly rejects the transient contact.",
+    "69448df679b7da3ea122b502": "At closing frame 57 the fingers miss the displaced table-height cube. At confirmation 72 they close empty, with no lift through 200; the 15-control confirmation is consistent.",
+    "9e4d746771296f33423e75a1": "The cube is grasped and lifted at frame 43, loses contact at 44 during the opening disruption, and is on the table at confirmation 46. It remains unstacked at 200.",
+    "ae52565a0dd65bcc05a8b272": "This clean episode has a real late drop: the source is visibly held above the table at 147/151, falls at 152, and lies on the table by 158. Native flags and height agree with the visual boundary.",
+    "aac62351814aeabe7a1a2630": "The source and TCP show little progress across frames 80 to 100 and remain unstacked at 200. The event is a 20-step stall, not a confirmed grasp failure; the lifting disturbance is unreached.",
+    "bf8ea45eaf5e6f18d39ab04b": "Opening starts near the target at frame 71. The source slips to the table beside the target by confirmation 86 and stays unstacked through 200; the delayed placement-failure label is supported.",
+    "500296c8f42e2cba74820356": "The gripper closes on the displaced source's edge at frame 49 and is fully closed empty at 64. The source remains on the table through 200; no sustained grasp is visible.",
+    "b8977dbe1b4ebfbedba2f410": "A previously held cube is visibly elevated at 63/67 and loses contact at 68. By confirmation 71 it is down near table height and remains separate from the target at 200.",
+    "06c25962ac19b9488a3d97e7": "The lifted cube is grasped at 59 and falls as the opening disturbance starts at 60. It is on the table by confirmation 63, matching the native-contact and two-floor-frame rule.",
+    "9ccfd6ae28ef92cdd404b54c": "The placement opening command begins at 88, but the cube remains grasped above the target at 103 and 200. This supports the frozen command-based placement/release-failure definition; it is an inability-to-release case and not a landed drop.",
+    "6e120dce56d9166b6d962be0": "Closing starts at frame 44 beside the source, with the object still at table height. The gripper is closed empty at 59 and the source stays unstacked at 200.",
+    "9756361f986f56cc895627a2": "The cube is held above the table at 53; loss occurs at 54 and floor contact is confirmed at 56. The six selected frames show a clear disturbance-associated drop.",
+    "446dc1767f686969d4216fcc": "There is a transient native grasp flag at closing frame 41, but the source stays at table height and the gripper is empty at 56. The requirement for two consecutive contact flags correctly yields a missed-grasp event.",
+    "dd04995ba35179151f2942f5": "The source is held and rising at frame 59; the opening disturbance causes contact loss at 60 and a near-floor landing by 63. It remains separate from the target at 200.",
+    "73d9f492c264e12cfc5e25af": "The closing command at 36 is offset from the cube, and the gripper is empty at confirmation 51. The source never leaves table height in the reviewed boundary and terminal frames.",
+    "8bdcced14dba4e4aa98e6f50": "The grasped source is elevated at 58, drops as the gripper opens at 59, and reaches near-floor height by 61. The terminal frame confirms unsuccessful stacking.",
+    "6a67082d599811ff8893ee3b": "The fingers close alongside the displaced cube at 49 and are empty at 64. The source remains on the table while the robot retracts, supporting the missed-grasp annotation.",
+    "6c3392fdbd0f906910bcb23b": "The cube is grasped at frame 52 and visibly falling after contact loss at 53. By confirmation 55 it is back on the table; the final source is unstacked.",
+    "ff99619ba0be2f7283d12471": "The initial closing attempt at 36 misses, with no grasp at confirmation 51. A later grasp is visible at the episode limit, but the task remains incomplete. The earlier event remains valid despite partial spontaneous recovery.",
+    "c71035cef6badb86502be73d": "A clear lifted grasp at 51 is followed by gripper opening and loss at 52. The source reaches near-floor height by confirmation 54 and is unstacked at 200.",
+    "ab5bb89632fe1955e11ef24b": "The attempt at 45 closes beside the source; at confirmation 60 the gripper is empty and the cube is still on the table. Final separation from the target supports the failed episode outcome."
+  }
+}

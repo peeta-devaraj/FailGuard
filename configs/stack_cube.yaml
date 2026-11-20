@@ -1,0 +1,7 @@
+task: StackCube-v1
+controller: pd_joint_pos
+seed: 0
+policy_seed: 0
+max_episode_steps: 200
+render: false
+output_dir: experiments/runs

@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "dataset": "stackcube-geometry-stress-v1",
+  "checkpoint": "data/checkpoints/stackcube-bc-v1/policy.pt",
+  "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+  "protocol": "configs/disturbances/protocol_v1.json",
+  "policy_seed": 0,
+  "partitions": {
+    "train": {
+      "start_seed": 84001,
+      "seed_count": 40,
+      "explicit_environment_seeds": [
+        84001,
+        84012,
+        84030,
+        84048,
+        84079,
+        84115,
+        84166,
+        84177,
+        84196,
+        84220,
+        84235,
+        84244,
+        84369,
+        84375,
+        84406,
+        84410,
+        84420,
+        84457,
+        84462,
+        84491,
+        84493,
+        84500,
+        84537,
+        84540,
+        84550,
+        84560,
+        84563,
+        84564,
+        84570,
+        84635,
+        84640,
+        84651,
+        84680,
+        84681,
+        84722,
+        84726,
+        84736,
+        84742,
+        84757,
+        84779
+      ],
+      "severities": [],
+      "clean": true
+    },
+    "validation": {
+      "start_seed": 85002,
+      "seed_count": 15,
+      "explicit_environment_seeds": [
+        85002,
+        85008,
+        85019,
+        85020,
+        85024,
+        85035,
+        85050,
+        85056,
+        85078,
+        85088,
+        85107,
+        85118,
+        85132,
+        85141,
+        85167
+      ],
+      "severities": [],
+      "clean": true
+    },
+    "calibration": {
+      "start_seed": 87000,
+      "seed_count": 0,
+      "explicit_environment_seeds": [],
+      "severities": [],
+      "clean": true
+    },
+    "test": {
+      "start_seed": 86003,
+      "seed_count": 20,
+      "explicit_environment_seeds": [
+        86003,
+        86034,
+        86071,
+        86087,
+        86116,
+        86138,
+        86154,
+        86165,
+        86177,
+        86182,
+        86227,
+        86228,
+        86263,
+        86264,
+        86294,
+        86304,
+        86322,
+        86337,
+        86351,
+        86375
+      ],
+      "severities": [],
+      "clean": true
+    }
+  },
+  "reserved_configuration_severities": [
+    "high"
+  ],
+  "excluded_seed_ranges_inclusive": [
+    [
+      0,
+      999
+    ],
+    [
+      10000,
+      10009
+    ],
+    [
+      20000,
+      20029
+    ],
+    [
+      30000,
+      30009
+    ],
+    [
+      40000,
+      40059
+    ],
+    [
+      50000,
+      50011
+    ],
+    [
+      60000,
+      60079
+    ],
+    [
+      70000,
+      70017
+    ],
+    [
+      80000,
+      80299
+    ],
+    [
+      81000,
+      81099
+    ],
+    [
+      82000,
+      82019
+    ],
+    [
+      83000,
+      83099
+    ],
+    [
+      90000,
+      90029
+    ]
+  ],
+  "calibration_reference_rule": "Unperturbed, successful, without confirmed physical or stall events; retain all other calibration-pool episodes separately",
+  "label_horizons": [
+    10,
+    15,
+    25
+  ],
+  "primary_horizon": 15,
+  "history_steps": 10,
+  "primary_events": [
+    "grasp_failure",
+    "object_drop",
+    "placement_failure"
+  ],
+  "secondary_events": [
+    "stalled_execution"
+  ],
+  "timeout_is_separate_outcome": true,
+  "censoring": "Exclude incomplete H-step windows, times at/after first target onset, and windows containing unresolved candidate onsets; confirmed positives also require complete H-step windows",
+  "monitor_input_fields": [
+    "observations_before_action",
+    "base_actions"
+  ],
+  "audit_failure_videos": 24,
+  "purpose": "Covariate-selected placement coverage challenge; distinct from nominal evaluation",
+  "geometry_selection_profile_sha256": "8dac1f76c2ccc917b500857610de5194deeaf7fff1e895bdb1453b8e62b00119"
+}

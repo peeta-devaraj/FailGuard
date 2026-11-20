@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "unit_only": false,
+  "started_utc": "2026-11-18T13:16:36.5946278Z",
+  "tests": {
+    "count": 71,
+    "skipped": 0,
+    "seconds": 46.704,
+    "failures": 0,
+    "errors": 0
+  },
+  "completed_utc": "2026-11-18T13:17:43.4505403Z",
+  "error": "You cannot call a method on a null-valued expression."
+}

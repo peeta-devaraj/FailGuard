@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "seed": 40000,
+      "family": "none",
+      "controls": 103,
+      "passive_identical": true,
+      "offline_online_exact": true,
+      "restored_detector_state_exact": true
+    },
+    {
+      "seed": 40016,
+      "family": "grasp_disruption",
+      "controls": 200,
+      "passive_identical": true,
+      "offline_online_exact": true,
+      "restored_detector_state_exact": true
+    }
+  ]
+}

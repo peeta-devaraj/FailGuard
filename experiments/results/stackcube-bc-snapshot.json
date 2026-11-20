@@ -1,0 +1,7 @@
+{
+  "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+  "branch_steps": 25,
+  "pending_actions_at_snapshot": 3,
+  "max_observation_drift": 0.0,
+  "action_sequence_identical": true
+}

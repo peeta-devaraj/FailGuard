@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-11-18T17:55:22.034789+05:30",
+  "command": ".venv/Scripts/python.exe -m pytest -q --junitxml=experiments/results/milestone4-tests.xml",
+  "report": "experiments/results/milestone4-tests.xml",
+  "tests": 57,
+  "status": "passed",
+  "skipped": 0,
+  "seconds": 47.648,
+  "failures": 0,
+  "errors": 0
+}

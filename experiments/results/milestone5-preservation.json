@@ -1,0 +1,9 @@
+{
+  "checked_original_data_files": 1249,
+  "changed_original_data_files": [],
+  "verification_input_files_checked": 93,
+  "verification_input_mismatches": [],
+  "changed_preexisting_verification_receipts": [],
+  "verification_directory": "<LOCAL_PATH>",
+  "policy_action_execution_unchanged": "BCPolicy.act retains its original implementation; real passive comparisons are separate evidence"
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "budget": 200,
+  "max_interventions": 2,
+  "intervention_definition": "Realign and regrasp attempts; abort is a terminal hold control, continue is base execution. Both remain eligible until the episode ends.",
+  "durations": {"continue": 10, "abort": 1, "realign": 16, "regrasp": 58},
+  "workspace_low": [-0.3, -0.3, 0.012],
+  "workspace_high": [0.3, 0.3, 0.3],
+  "safe_height": 0.16,
+  "target_clearance": 0.065,
+  "max_translation_command_norm": 0.5,
+  "position_tolerance": 0.012,
+  "controller_translation_metres": 0.1,
+  "intervention_cost": 0.05,
+  "control_cost": 0.001,
+  "development_seeds": [40000, 40016, 40029],
+  "families": ["source_impulse", "grasp_disruption"],
+  "severity": "medium",
+  "selector_seed": 731,
+  "scope": "Development-only bounded physical feasibility and detector baseline pilot. No held-out recovery selection."
+}

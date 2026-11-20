@@ -1,0 +1,2432 @@
+{
+  "status": "development pilot",
+  "seeds": [
+    30000,
+    30001,
+    30002
+  ],
+  "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+  "protocol": {
+    "family": "none",
+    "severity": "low",
+    "seed": 0,
+    "slide_distances": [
+      0.01,
+      0.02,
+      0.03
+    ],
+    "disruption_steps": [
+      1,
+      2,
+      3
+    ],
+    "protocol": "stackcube-disturbances-v1-pilot"
+  },
+  "initial_physical_states_matched": true,
+  "cells": [
+    {
+      "family": "none",
+      "severity": "low",
+      "episodes": 3,
+      "successes": 3,
+      "trigger_reached": 0,
+      "workspace_violations": 0,
+      "measured_horizontal_metres": [],
+      "failure_event_counts": {}
+    },
+    {
+      "family": "source_impulse",
+      "severity": "low",
+      "episodes": 3,
+      "successes": 3,
+      "trigger_reached": 3,
+      "workspace_violations": 0,
+      "measured_horizontal_metres": [
+        0.020553164184093475,
+        0.020579438656568527,
+        0.020539140328764915
+      ],
+      "failure_event_counts": {}
+    },
+    {
+      "family": "source_impulse",
+      "severity": "medium",
+      "episodes": 3,
+      "successes": 2,
+      "trigger_reached": 3,
+      "workspace_violations": 0,
+      "measured_horizontal_metres": [
+        0.03872079402208328,
+        0.038757581263780594,
+        0.03870546072721481
+      ],
+      "failure_event_counts": {
+        "grasp_failure": 1,
+        "timeout": 1
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "high",
+      "episodes": 3,
+      "successes": 0,
+      "trigger_reached": 3,
+      "workspace_violations": 0,
+      "measured_horizontal_metres": [
+        0.05655024200677872,
+        0.05659685656428337,
+        0.056530337780714035
+      ],
+      "failure_event_counts": {
+        "grasp_failure": 3,
+        "timeout": 3,
+        "stalled_execution": 1
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "low",
+      "episodes": 3,
+      "successes": 3,
+      "trigger_reached": 3,
+      "workspace_violations": 0,
+      "measured_horizontal_metres": [
+        0.004461116157472134,
+        0.006023419555276632,
+        0.009366977959871292
+      ],
+      "failure_event_counts": {}
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "episodes": 3,
+      "successes": 0,
+      "trigger_reached": 3,
+      "workspace_violations": 0,
+      "measured_horizontal_metres": [
+        0.006978321820497513,
+        0.007643242832273245,
+        0.009252048097550869
+      ],
+      "failure_event_counts": {
+        "object_drop": 3,
+        "timeout": 3
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "high",
+      "episodes": 3,
+      "successes": 0,
+      "trigger_reached": 3,
+      "workspace_violations": 0,
+      "measured_horizontal_metres": [
+        0.006978321820497513,
+        0.007643242832273245,
+        0.009252048097550869
+      ],
+      "failure_event_counts": {
+        "object_drop": 3,
+        "stalled_execution": 2,
+        "timeout": 3
+      }
+    }
+  ],
+  "episodes": [
+    {
+      "family": "none",
+      "severity": "low",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/exploratory/none/low/20261118T113434Z-0b3356c058",
+      "initial_physical_sha256": "91f1ed480f1d8faf7a79067a0f6ef5d9dae605d732658da3d7ebcf54eeb0a48c",
+      "steps": 87,
+      "success": true,
+      "terminated": true,
+      "truncated": false,
+      "reward": 34.82029190659523,
+      "physics_steps_per_second": 139.44763892627154,
+      "step_latency_ms_p50": 6.579149000000228,
+      "step_latency_ms_p95": 12.032249500001058,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 3.695494096000001,
+      "resident_ram_bytes_at_end": 504815616,
+      "system_ram_available_bytes_at_end": 6962737152,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "none",
+          "severity": "low",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": false,
+        "onset_step": null,
+        "disturbances": [],
+        "measured_motion": null,
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 38,
+            "phase": "lift"
+          },
+          {
+            "frame": 76,
+            "phase": "alignment"
+          }
+        ],
+        "failure_events": []
+      }
+    },
+    {
+      "family": "none",
+      "severity": "low",
+      "seed": 30001,
+      "run_directory": "experiments/disturbance-pilot/exploratory/none/low/20261118T113439Z-da321c5c5b",
+      "initial_physical_sha256": "cf1361b2766647e2ffbcb20a3b981877e7677df1ee10eb0944b634d6c6a45a20",
+      "steps": 84,
+      "success": true,
+      "terminated": true,
+      "truncated": false,
+      "reward": 34.82216648757458,
+      "physics_steps_per_second": 181.96518881594884,
+      "step_latency_ms_p50": 5.241214499999813,
+      "step_latency_ms_p95": 8.01196254999894,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.2802113970000022,
+      "resident_ram_bytes_at_end": 527011840,
+      "system_ram_available_bytes_at_end": 6941782016,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "none",
+          "severity": "low",
+          "seed": 30001,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": false,
+        "onset_step": null,
+        "disturbances": [],
+        "measured_motion": null,
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 15,
+            "phase": "grasp"
+          },
+          {
+            "frame": 35,
+            "phase": "lift"
+          },
+          {
+            "frame": 71,
+            "phase": "alignment"
+          }
+        ],
+        "failure_events": []
+      }
+    },
+    {
+      "family": "none",
+      "severity": "low",
+      "seed": 30002,
+      "run_directory": "experiments/disturbance-pilot/exploratory/none/low/20261118T113441Z-b6b6d9e38c",
+      "initial_physical_sha256": "0fc746a7dacbe849fad4838b1e3e721bf69f2a4aee334fd9102e61c0ea6b0f86",
+      "steps": 83,
+      "success": true,
+      "terminated": true,
+      "truncated": false,
+      "reward": 33.92778392136097,
+      "physics_steps_per_second": 200.0885900670018,
+      "step_latency_ms_p50": 4.7829370000016525,
+      "step_latency_ms_p95": 7.177064300000423,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.109016167,
+      "resident_ram_bytes_at_end": 527368192,
+      "system_ram_available_bytes_at_end": 6939803648,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "none",
+          "severity": "low",
+          "seed": 30002,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": false,
+        "onset_step": null,
+        "disturbances": [],
+        "measured_motion": null,
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 39,
+            "phase": "lift"
+          },
+          {
+            "frame": 67,
+            "phase": "alignment"
+          }
+        ],
+        "failure_events": []
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "low",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/exploratory/source_impulse/low/20261118T113443Z-5e1816015b",
+      "initial_physical_sha256": "91f1ed480f1d8faf7a79067a0f6ef5d9dae605d732658da3d7ebcf54eeb0a48c",
+      "steps": 86,
+      "success": true,
+      "terminated": true,
+      "truncated": false,
+      "reward": 33.55698190629482,
+      "physics_steps_per_second": 195.9781210481431,
+      "step_latency_ms_p50": 4.882642500000145,
+      "step_latency_ms_p95": 7.918187999998771,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.2015124129999997,
+      "resident_ram_bytes_at_end": 527634432,
+      "system_ram_available_bytes_at_end": 6942248960,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "low",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 17,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 17,
+            "observation_frame": 17,
+            "phase": "approach",
+            "severity": "low",
+            "source_position": [
+              0.07713460922241211,
+              -0.05732452869415283,
+              0.0199999138712883
+            ],
+            "force_newtons": [
+              -0.19136604358603868,
+              -2.3105477674755326,
+              0.0
+            ],
+            "nominal_slide_metres": 0.01,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.0019136604358603868,
+              -0.023105477674755327,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 22,
+          "delta_metres": [
+            -0.0016829892992973328,
+            -0.020484142005443573,
+            0.0
+          ],
+          "horizontal_metres": 0.020553164184093475,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 19,
+            "phase": "grasp"
+          },
+          {
+            "frame": 39,
+            "phase": "lift"
+          },
+          {
+            "frame": 76,
+            "phase": "alignment"
+          }
+        ],
+        "failure_events": []
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "low",
+      "seed": 30001,
+      "run_directory": "experiments/disturbance-pilot/exploratory/source_impulse/low/20261118T113445Z-be331e6532",
+      "initial_physical_sha256": "cf1361b2766647e2ffbcb20a3b981877e7677df1ee10eb0944b634d6c6a45a20",
+      "steps": 84,
+      "success": true,
+      "terminated": true,
+      "truncated": false,
+      "reward": 33.2810248285532,
+      "physics_steps_per_second": 204.81113498452976,
+      "step_latency_ms_p50": 4.761359499998008,
+      "step_latency_ms_p95": 7.518388399999761,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.1461715310000002,
+      "resident_ram_bytes_at_end": 527495168,
+      "system_ram_available_bytes_at_end": 6942875648,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "low",
+          "seed": 30001,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 14,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 14,
+            "observation_frame": 14,
+            "phase": "approach",
+            "severity": "low",
+            "source_position": [
+              -0.006053416058421135,
+              0.08192982524633408,
+              0.02000008337199688
+            ],
+            "force_newtons": [
+              -0.3091481168397233,
+              2.297755293820122,
+              0.0
+            ],
+            "nominal_slide_metres": 0.01,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.0030914811683972333,
+              0.02297755293820122,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 19,
+          "delta_metres": [
+            -0.0027148230001330376,
+            0.020399585366249084,
+            -1.3969838619232178e-07
+          ],
+          "horizontal_metres": 0.020579438656568527,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 17,
+            "phase": "grasp"
+          },
+          {
+            "frame": 39,
+            "phase": "lift"
+          },
+          {
+            "frame": 73,
+            "phase": "alignment"
+          }
+        ],
+        "failure_events": []
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "low",
+      "seed": 30002,
+      "run_directory": "experiments/disturbance-pilot/exploratory/source_impulse/low/20261118T113447Z-310fd79cf9",
+      "initial_physical_sha256": "0fc746a7dacbe849fad4838b1e3e721bf69f2a4aee334fd9102e61c0ea6b0f86",
+      "steps": 86,
+      "success": true,
+      "terminated": true,
+      "truncated": false,
+      "reward": 34.59746567904949,
+      "physics_steps_per_second": 197.0752475001581,
+      "step_latency_ms_p50": 4.839774000000574,
+      "step_latency_ms_p95": 7.636748500000401,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.1958392720000006,
+      "resident_ram_bytes_at_end": 527392768,
+      "system_ram_available_bytes_at_end": 6941552640,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "low",
+          "seed": 30002,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 16,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 16,
+            "observation_frame": 16,
+            "phase": "approach",
+            "severity": "low",
+            "source_position": [
+              -0.000610488757956773,
+              0.0388314388692379,
+              0.01999993994832039
+            ],
+            "force_newtons": [
+              -0.14624243258662167,
+              2.313842064475251,
+              0.0
+            ],
+            "nominal_slide_metres": 0.01,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.0014624243258662168,
+              0.02313842064475251,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 21,
+          "delta_metres": [
+            -0.0012840761337429285,
+            0.020498961210250854,
+            0.0
+          ],
+          "horizontal_metres": 0.020539140328764915,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 19,
+            "phase": "grasp"
+          },
+          {
+            "frame": 41,
+            "phase": "lift"
+          },
+          {
+            "frame": 72,
+            "phase": "alignment"
+          }
+        ],
+        "failure_events": []
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "medium",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/exploratory/source_impulse/medium/20261118T113449Z-4bc87d946c",
+      "initial_physical_sha256": "91f1ed480f1d8faf7a79067a0f6ef5d9dae605d732658da3d7ebcf54eeb0a48c",
+      "steps": 109,
+      "success": true,
+      "terminated": true,
+      "truncated": false,
+      "reward": 46.34924502670765,
+      "physics_steps_per_second": 205.0877900487497,
+      "step_latency_ms_p50": 4.569001000000128,
+      "step_latency_ms_p95": 7.493255600000736,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.3376662340000003,
+      "resident_ram_bytes_at_end": 526934016,
+      "system_ram_available_bytes_at_end": 6939885568,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "medium",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 17,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 17,
+            "observation_frame": 17,
+            "phase": "approach",
+            "severity": "medium",
+            "source_position": [
+              0.07713460922241211,
+              -0.05732452869415283,
+              0.0199999138712883
+            ],
+            "force_newtons": [
+              -0.2598997592510051,
+              -3.1380217579449887,
+              0.0
+            ],
+            "nominal_slide_metres": 0.02,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.002598997592510051,
+              -0.031380217579449886,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 22,
+          "delta_metres": [
+            -0.003180578351020813,
+            -0.038589946925640106,
+            -3.725290298461914e-09
+          ],
+          "horizontal_metres": 0.03872079402208328,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 22,
+            "phase": "grasp"
+          },
+          {
+            "frame": 40,
+            "phase": "lift"
+          },
+          {
+            "frame": 96,
+            "phase": "alignment"
+          }
+        ],
+        "failure_events": []
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "medium",
+      "seed": 30001,
+      "run_directory": "experiments/disturbance-pilot/exploratory/source_impulse/medium/20261118T113451Z-3c1fd2f760",
+      "initial_physical_sha256": "cf1361b2766647e2ffbcb20a3b981877e7677df1ee10eb0944b634d6c6a45a20",
+      "steps": 86,
+      "success": true,
+      "terminated": true,
+      "truncated": false,
+      "reward": 33.39418864250183,
+      "physics_steps_per_second": 206.62507752346275,
+      "step_latency_ms_p50": 4.626311499997371,
+      "step_latency_ms_p95": 7.178656749998069,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.1975640289999987,
+      "resident_ram_bytes_at_end": 527249408,
+      "system_ram_available_bytes_at_end": 6943240192,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "medium",
+          "seed": 30001,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 14,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 14,
+            "observation_frame": 14,
+            "phase": "approach",
+            "severity": "medium",
+            "source_position": [
+              -0.006053416058421135,
+              0.08192982524633408,
+              0.02000008337199688
+            ],
+            "force_newtons": [
+              -0.4198629999027034,
+              3.1206479294383063,
+              0.0
+            ],
+            "nominal_slide_metres": 0.02,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.0041986299990270344,
+              0.031206479294383062,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 19,
+          "delta_metres": [
+            -0.005128955468535423,
+            0.03841671347618103,
+            -1.5832483768463135e-07
+          ],
+          "horizontal_metres": 0.038757581263780594,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 40,
+            "phase": "lift"
+          },
+          {
+            "frame": 75,
+            "phase": "alignment"
+          }
+        ],
+        "failure_events": []
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "medium",
+      "seed": 30002,
+      "run_directory": "experiments/disturbance-pilot/exploratory/source_impulse/medium/20261118T113453Z-8abe04562a",
+      "initial_physical_sha256": "0fc746a7dacbe849fad4838b1e3e721bf69f2a4aee334fd9102e61c0ea6b0f86",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 18.215858086943626,
+      "physics_steps_per_second": 224.53145791368823,
+      "step_latency_ms_p50": 4.297168500002613,
+      "step_latency_ms_p95": 6.338595800001555,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.7314074339999976,
+      "resident_ram_bytes_at_end": 527523840,
+      "system_ram_available_bytes_at_end": 6946590720,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "medium",
+          "seed": 30002,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 16,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 16,
+            "observation_frame": 16,
+            "phase": "approach",
+            "severity": "medium",
+            "source_position": [
+              -0.000610488757956773,
+              0.0388314388692379,
+              0.01999993994832039
+            ],
+            "force_newtons": [
+              -0.19861607790650515,
+              3.142495837991186,
+              0.0
+            ],
+            "nominal_slide_metres": 0.02,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.0019861607790650515,
+              0.03142495837991186,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 21,
+          "delta_metres": [
+            -0.002426904160529375,
+            0.03862929716706276,
+            -4.0978193283081055e-08
+          ],
+          "horizontal_metres": 0.03870546072721481,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 24,
+            "phase": "grasp"
+          },
+          {
+            "frame": 40,
+            "phase": "lift"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "grasp_failure",
+            "onset_frame": 45,
+            "confirmation_frame": 60,
+            "evidence": {
+              "unconfirmed_grasp_steps": 15
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "high",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/exploratory/source_impulse/high/20261118T113455Z-3242994907",
+      "initial_physical_sha256": "91f1ed480f1d8faf7a79067a0f6ef5d9dae605d732658da3d7ebcf54eeb0a48c",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 16.51368038356304,
+      "physics_steps_per_second": 209.99161083513013,
+      "step_latency_ms_p50": 4.567964000003144,
+      "step_latency_ms_p95": 7.061389699998699,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.8524461209999998,
+      "resident_ram_bytes_at_end": 527360000,
+      "system_ram_available_bytes_at_end": 6945087488,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "high",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 17,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 17,
+            "observation_frame": 17,
+            "phase": "approach",
+            "severity": "high",
+            "source_position": [
+              0.07713460922241211,
+              -0.05732452869415283,
+              0.0199999138712883
+            ],
+            "force_newtons": [
+              -0.3124875288672104,
+              -3.7729648826828472,
+              0.0
+            ],
+            "nominal_slide_metres": 0.03,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.0031248752886721036,
+              -0.03772964882682847,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 22,
+          "delta_metres": [
+            -0.004651263356208801,
+            -0.05635863542556763,
+            -7.450580596923828e-09
+          ],
+          "horizontal_metres": 0.05655024200677872,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 26,
+            "phase": "grasp"
+          },
+          {
+            "frame": 32,
+            "phase": "lift"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "grasp_failure",
+            "onset_frame": 37,
+            "confirmation_frame": 52,
+            "evidence": {
+              "unconfirmed_grasp_steps": 15
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "high",
+      "seed": 30001,
+      "run_directory": "experiments/disturbance-pilot/exploratory/source_impulse/high/20261118T113458Z-ec3b91c9c1",
+      "initial_physical_sha256": "cf1361b2766647e2ffbcb20a3b981877e7677df1ee10eb0944b634d6c6a45a20",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 16.796780914068222,
+      "physics_steps_per_second": 207.35968693928487,
+      "step_latency_ms_p50": 4.6274114999995675,
+      "step_latency_ms_p95": 7.039737300004843,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.8867214249999975,
+      "resident_ram_bytes_at_end": 527761408,
+      "system_ram_available_bytes_at_end": 6942076928,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "high",
+          "seed": 30001,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 14,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 14,
+            "observation_frame": 14,
+            "phase": "approach",
+            "severity": "high",
+            "source_position": [
+              -0.006053416058421135,
+              0.08192982524633408,
+              0.02000008337199688
+            ],
+            "force_newtons": [
+              -0.5048175176478628,
+              3.7520756569572757,
+              0.0
+            ],
+            "nominal_slide_metres": 0.03,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.005048175176478628,
+              0.03752075656957276,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 19,
+          "delta_metres": [
+            -0.007501872256398201,
+            0.056097470223903656,
+            -1.4156103134155273e-07
+          ],
+          "horizontal_metres": 0.05659685656428337,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 20,
+            "phase": "grasp"
+          },
+          {
+            "frame": 39,
+            "phase": "lift"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "grasp_failure",
+            "onset_frame": 41,
+            "confirmation_frame": 56,
+            "evidence": {
+              "unconfirmed_grasp_steps": 15
+            }
+          },
+          {
+            "type": "stalled_execution",
+            "onset_frame": 148,
+            "confirmation_frame": 148,
+            "evidence": {
+              "window_start_frame": 128,
+              "window_steps": 20
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "high",
+      "seed": 30002,
+      "run_directory": "experiments/disturbance-pilot/exploratory/source_impulse/high/20261118T113501Z-5befbd6a5a",
+      "initial_physical_sha256": "0fc746a7dacbe849fad4838b1e3e721bf69f2a4aee334fd9102e61c0ea6b0f86",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 15.570398226380348,
+      "physics_steps_per_second": 211.36238685405033,
+      "step_latency_ms_p50": 4.583642500001872,
+      "step_latency_ms_p95": 6.9090472999981465,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.868515140999996,
+      "resident_ram_bytes_at_end": 527847424,
+      "system_ram_available_bytes_at_end": 6942035968,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "high",
+          "seed": 30002,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 16,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 16,
+            "observation_frame": 16,
+            "phase": "approach",
+            "severity": "high",
+            "source_position": [
+              -0.000610488757956773,
+              0.0388314388692379,
+              0.01999993994832039
+            ],
+            "force_newtons": [
+              -0.23880378941928973,
+              3.778344242100568,
+              0.0
+            ],
+            "nominal_slide_metres": 0.03,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.002388037894192897,
+              0.03778344242100568,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 21,
+          "delta_metres": [
+            -0.0035491364542394876,
+            0.05641881749033928,
+            7.450580596923828e-09
+          ],
+          "horizontal_metres": 0.056530337780714035,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 26,
+            "phase": "grasp"
+          },
+          {
+            "frame": 48,
+            "phase": "approach"
+          },
+          {
+            "frame": 51,
+            "phase": "grasp"
+          },
+          {
+            "frame": 53,
+            "phase": "approach"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "grasp_failure",
+            "onset_frame": 38,
+            "confirmation_frame": 53,
+            "evidence": {
+              "unconfirmed_grasp_steps": 15
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "low",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/exploratory/grasp_disruption/low/20261118T113503Z-df062aa118",
+      "initial_physical_sha256": "91f1ed480f1d8faf7a79067a0f6ef5d9dae605d732658da3d7ebcf54eeb0a48c",
+      "steps": 117,
+      "success": true,
+      "terminated": true,
+      "truncated": false,
+      "reward": 51.84759101271629,
+      "physics_steps_per_second": 200.69472176124532,
+      "step_latency_ms_p50": 4.8570059999946125,
+      "step_latency_ms_p95": 7.063162399998644,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.3629264830000025,
+      "resident_ram_bytes_at_end": 527736832,
+      "system_ram_available_bytes_at_end": 6940823552,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "grasp_disruption",
+          "severity": "low",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 50,
+        "disturbances": [
+          {
+            "type": "grasp_disruption",
+            "step_index": 50,
+            "observation_frame": 50,
+            "phase": "lift",
+            "severity": "low",
+            "source_position": [
+              0.07449576258659363,
+              -0.0589551143348217,
+              0.05014798045158386
+            ],
+            "duration_steps": 1,
+            "override_action": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 55,
+          "delta_metres": [
+            0.004395999014377594,
+            -0.0007594414055347443,
+            0.02057863026857376
+          ],
+          "horizontal_metres": 0.004461116157472134,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": true
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 38,
+            "phase": "lift"
+          },
+          {
+            "frame": 102,
+            "phase": "alignment"
+          }
+        ],
+        "failure_events": []
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "low",
+      "seed": 30001,
+      "run_directory": "experiments/disturbance-pilot/exploratory/grasp_disruption/low/20261118T113506Z-955b774a45",
+      "initial_physical_sha256": "cf1361b2766647e2ffbcb20a3b981877e7677df1ee10eb0944b634d6c6a45a20",
+      "steps": 96,
+      "success": true,
+      "terminated": true,
+      "truncated": false,
+      "reward": 40.675746992230415,
+      "physics_steps_per_second": 196.64801415188688,
+      "step_latency_ms_p50": 4.760057500000414,
+      "step_latency_ms_p95": 7.963570250000274,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.2418904119999965,
+      "resident_ram_bytes_at_end": 527872000,
+      "system_ram_available_bytes_at_end": 6945169408,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "grasp_disruption",
+          "severity": "low",
+          "seed": 30001,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 50,
+        "disturbances": [
+          {
+            "type": "grasp_disruption",
+            "step_index": 50,
+            "observation_frame": 50,
+            "phase": "lift",
+            "severity": "low",
+            "source_position": [
+              -0.005520375911146402,
+              0.08134651929140091,
+              0.05264244228601456
+            ],
+            "duration_steps": 1,
+            "override_action": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 55,
+          "delta_metres": [
+            0.006010639481246471,
+            -0.0003921687602996826,
+            0.020801104605197906
+          ],
+          "horizontal_metres": 0.006023419555276632,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": true
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 15,
+            "phase": "grasp"
+          },
+          {
+            "frame": 35,
+            "phase": "lift"
+          },
+          {
+            "frame": 84,
+            "phase": "alignment"
+          }
+        ],
+        "failure_events": []
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "low",
+      "seed": 30002,
+      "run_directory": "experiments/disturbance-pilot/exploratory/grasp_disruption/low/20261118T113508Z-4bdee81411",
+      "initial_physical_sha256": "0fc746a7dacbe849fad4838b1e3e721bf69f2a4aee334fd9102e61c0ea6b0f86",
+      "steps": 79,
+      "success": true,
+      "terminated": true,
+      "truncated": false,
+      "reward": 31.202478513121605,
+      "physics_steps_per_second": 199.6600290119796,
+      "step_latency_ms_p50": 4.883038999999201,
+      "step_latency_ms_p95": 7.149733900000399,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.1195921220000002,
+      "resident_ram_bytes_at_end": 527650816,
+      "system_ram_available_bytes_at_end": 6942756864,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "grasp_disruption",
+          "severity": "low",
+          "seed": 30002,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 50,
+        "disturbances": [
+          {
+            "type": "grasp_disruption",
+            "step_index": 50,
+            "observation_frame": 50,
+            "phase": "lift",
+            "severity": "low",
+            "source_position": [
+              -7.447642565239221e-05,
+              0.0379926897585392,
+              0.05313711240887642
+            ],
+            "duration_steps": 1,
+            "override_action": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 55,
+          "delta_metres": [
+            0.009027840569615364,
+            0.0024976730346679688,
+            0.023785654455423355
+          ],
+          "horizontal_metres": 0.009366977959871292,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": true
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 39,
+            "phase": "lift"
+          },
+          {
+            "frame": 66,
+            "phase": "alignment"
+          }
+        ],
+        "failure_events": []
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/exploratory/grasp_disruption/medium/20261118T113510Z-216c455de4",
+      "initial_physical_sha256": "91f1ed480f1d8faf7a79067a0f6ef5d9dae605d732658da3d7ebcf54eeb0a48c",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 22.89454647898674,
+      "physics_steps_per_second": 213.18986780874653,
+      "step_latency_ms_p50": 4.57291849999919,
+      "step_latency_ms_p95": 6.820964050001521,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.8044472599999963,
+      "resident_ram_bytes_at_end": 527499264,
+      "system_ram_available_bytes_at_end": 6943182848,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "grasp_disruption",
+          "severity": "medium",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 50,
+        "disturbances": [
+          {
+            "type": "grasp_disruption",
+            "step_index": 50,
+            "observation_frame": 50,
+            "phase": "lift",
+            "severity": "medium",
+            "source_position": [
+              0.07449576258659363,
+              -0.0589551143348217,
+              0.05014798045158386
+            ],
+            "duration_steps": 2,
+            "override_action": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 55,
+          "delta_metres": [
+            0.006950892508029938,
+            -0.0006181150674819946,
+            -0.030148057267069817
+          ],
+          "horizontal_metres": 0.006978321820497513,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 38,
+            "phase": "lift"
+          },
+          {
+            "frame": 174,
+            "phase": "release"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "object_drop",
+            "onset_frame": 51,
+            "confirmation_frame": 53,
+            "evidence": {
+              "source_height": 0.019999910145998,
+              "floor_frames": 2
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "seed": 30001,
+      "run_directory": "experiments/disturbance-pilot/exploratory/grasp_disruption/medium/20261118T113512Z-f28e755e05",
+      "initial_physical_sha256": "cf1361b2766647e2ffbcb20a3b981877e7677df1ee10eb0944b634d6c6a45a20",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 22.95684689283371,
+      "physics_steps_per_second": 208.73244455253834,
+      "step_latency_ms_p50": 4.5489929999966705,
+      "step_latency_ms_p95": 7.057686300002427,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.8795276269999945,
+      "resident_ram_bytes_at_end": 527626240,
+      "system_ram_available_bytes_at_end": 6946828288,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "grasp_disruption",
+          "severity": "medium",
+          "seed": 30001,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 50,
+        "disturbances": [
+          {
+            "type": "grasp_disruption",
+            "step_index": 50,
+            "observation_frame": 50,
+            "phase": "lift",
+            "severity": "medium",
+            "source_position": [
+              -0.005520375911146402,
+              0.08134651929140091,
+              0.05264244228601456
+            ],
+            "duration_steps": 2,
+            "override_action": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 55,
+          "delta_metres": [
+            0.007562043610960245,
+            0.001111149787902832,
+            -0.03264252096414566
+          ],
+          "horizontal_metres": 0.007643242832273245,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 15,
+            "phase": "grasp"
+          },
+          {
+            "frame": 35,
+            "phase": "lift"
+          },
+          {
+            "frame": 164,
+            "phase": "release"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "object_drop",
+            "onset_frame": 51,
+            "confirmation_frame": 53,
+            "evidence": {
+              "source_height": 0.019999923184514046,
+              "floor_frames": 2
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "seed": 30002,
+      "run_directory": "experiments/disturbance-pilot/exploratory/grasp_disruption/medium/20261118T113515Z-c92ee14672",
+      "initial_physical_sha256": "0fc746a7dacbe849fad4838b1e3e721bf69f2a4aee334fd9102e61c0ea6b0f86",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 22.84569139778614,
+      "physics_steps_per_second": 216.77632358415192,
+      "step_latency_ms_p50": 4.5186484999995,
+      "step_latency_ms_p95": 6.6396839000013586,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.8244886809999983,
+      "resident_ram_bytes_at_end": 527736832,
+      "system_ram_available_bytes_at_end": 6944808960,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "grasp_disruption",
+          "severity": "medium",
+          "seed": 30002,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 50,
+        "disturbances": [
+          {
+            "type": "grasp_disruption",
+            "step_index": 50,
+            "observation_frame": 50,
+            "phase": "lift",
+            "severity": "medium",
+            "source_position": [
+              -7.447642565239221e-05,
+              0.0379926897585392,
+              0.05313711240887642
+            ],
+            "duration_steps": 2,
+            "override_action": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 55,
+          "delta_metres": [
+            0.006722297519445419,
+            0.006356973201036453,
+            -0.033137187361717224
+          ],
+          "horizontal_metres": 0.009252048097550869,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 39,
+            "phase": "lift"
+          },
+          {
+            "frame": 52,
+            "phase": "release"
+          },
+          {
+            "frame": 53,
+            "phase": "lift"
+          },
+          {
+            "frame": 163,
+            "phase": "release"
+          },
+          {
+            "frame": 165,
+            "phase": "lift"
+          },
+          {
+            "frame": 166,
+            "phase": "release"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "object_drop",
+            "onset_frame": 51,
+            "confirmation_frame": 53,
+            "evidence": {
+              "source_height": 0.020000025629997253,
+              "floor_frames": 2
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "high",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/exploratory/grasp_disruption/high/20261118T113518Z-96ed827dc3",
+      "initial_physical_sha256": "91f1ed480f1d8faf7a79067a0f6ef5d9dae605d732658da3d7ebcf54eeb0a48c",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 23.620698481798172,
+      "physics_steps_per_second": 207.30189906357543,
+      "step_latency_ms_p50": 4.535370499997526,
+      "step_latency_ms_p95": 7.274295250002538,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.832568793,
+      "resident_ram_bytes_at_end": 527818752,
+      "system_ram_available_bytes_at_end": 6943285248,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "grasp_disruption",
+          "severity": "high",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 50,
+        "disturbances": [
+          {
+            "type": "grasp_disruption",
+            "step_index": 50,
+            "observation_frame": 50,
+            "phase": "lift",
+            "severity": "high",
+            "source_position": [
+              0.07449576258659363,
+              -0.0589551143348217,
+              0.05014798045158386
+            ],
+            "duration_steps": 3,
+            "override_action": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 55,
+          "delta_metres": [
+            0.006950892508029938,
+            -0.0006181150674819946,
+            -0.030148057267069817
+          ],
+          "horizontal_metres": 0.006978321820497513,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 38,
+            "phase": "lift"
+          },
+          {
+            "frame": 53,
+            "phase": "release"
+          },
+          {
+            "frame": 54,
+            "phase": "lift"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "object_drop",
+            "onset_frame": 51,
+            "confirmation_frame": 53,
+            "evidence": {
+              "source_height": 0.019999910145998,
+              "floor_frames": 2
+            }
+          },
+          {
+            "type": "stalled_execution",
+            "onset_frame": 169,
+            "confirmation_frame": 169,
+            "evidence": {
+              "window_start_frame": 149,
+              "window_steps": 20
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "high",
+      "seed": 30001,
+      "run_directory": "experiments/disturbance-pilot/exploratory/grasp_disruption/high/20261118T113521Z-26c304af52",
+      "initial_physical_sha256": "cf1361b2766647e2ffbcb20a3b981877e7677df1ee10eb0944b634d6c6a45a20",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 23.52327600121498,
+      "physics_steps_per_second": 217.0301357705165,
+      "step_latency_ms_p50": 4.395882499999004,
+      "step_latency_ms_p95": 6.443443699997074,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.8384063429999955,
+      "resident_ram_bytes_at_end": 527974400,
+      "system_ram_available_bytes_at_end": 6944083968,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "grasp_disruption",
+          "severity": "high",
+          "seed": 30001,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 50,
+        "disturbances": [
+          {
+            "type": "grasp_disruption",
+            "step_index": 50,
+            "observation_frame": 50,
+            "phase": "lift",
+            "severity": "high",
+            "source_position": [
+              -0.005520375911146402,
+              0.08134651929140091,
+              0.05264244228601456
+            ],
+            "duration_steps": 3,
+            "override_action": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 55,
+          "delta_metres": [
+            0.007562043610960245,
+            0.001111149787902832,
+            -0.03264252096414566
+          ],
+          "horizontal_metres": 0.007643242832273245,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 15,
+            "phase": "grasp"
+          },
+          {
+            "frame": 35,
+            "phase": "lift"
+          },
+          {
+            "frame": 53,
+            "phase": "release"
+          },
+          {
+            "frame": 54,
+            "phase": "lift"
+          },
+          {
+            "frame": 157,
+            "phase": "release"
+          },
+          {
+            "frame": 159,
+            "phase": "lift"
+          },
+          {
+            "frame": 164,
+            "phase": "release"
+          },
+          {
+            "frame": 169,
+            "phase": "lift"
+          },
+          {
+            "frame": 171,
+            "phase": "release"
+          },
+          {
+            "frame": 178,
+            "phase": "lift"
+          },
+          {
+            "frame": 179,
+            "phase": "release"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "object_drop",
+            "onset_frame": 51,
+            "confirmation_frame": 53,
+            "evidence": {
+              "source_height": 0.019999923184514046,
+              "floor_frames": 2
+            }
+          },
+          {
+            "type": "stalled_execution",
+            "onset_frame": 171,
+            "confirmation_frame": 171,
+            "evidence": {
+              "window_start_frame": 151,
+              "window_steps": 20
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "high",
+      "seed": 30002,
+      "run_directory": "experiments/disturbance-pilot/exploratory/grasp_disruption/high/20261118T113523Z-624b547d6c",
+      "initial_physical_sha256": "0fc746a7dacbe849fad4838b1e3e721bf69f2a4aee334fd9102e61c0ea6b0f86",
+      "steps": 200,
+      "success": false,
+      "terminated": false,
+      "truncated": true,
+      "reward": 23.703262731432915,
+      "physics_steps_per_second": 202.36497572634082,
+      "step_latency_ms_p50": 4.718110500000705,
+      "step_latency_ms_p95": 7.287582749997764,
+      "render_seconds": 0.0,
+      "video_encode_seconds": 0.0,
+      "wall_seconds": 1.878029889000004,
+      "resident_ram_bytes_at_end": 527773696,
+      "system_ram_available_bytes_at_end": 6943375360,
+      "torch_cuda_allocated_bytes_at_end": null,
+      "gpu_memory_at_end": {
+        "total_bytes": 6439305216,
+        "used_bytes": 231735296,
+        "scope": "whole NVIDIA device at episode end, including other processes"
+      },
+      "experiment": {
+        "config": {
+          "family": "grasp_disruption",
+          "severity": "high",
+          "seed": 30002,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 50,
+        "disturbances": [
+          {
+            "type": "grasp_disruption",
+            "step_index": 50,
+            "observation_frame": 50,
+            "phase": "lift",
+            "severity": "high",
+            "source_position": [
+              -7.447642565239221e-05,
+              0.0379926897585392,
+              0.05313711240887642
+            ],
+            "duration_steps": 3,
+            "override_action": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 55,
+          "delta_metres": [
+            0.006722297519445419,
+            0.006356973201036453,
+            -0.033137187361717224
+          ],
+          "horizontal_metres": 0.009252048097550869,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 39,
+            "phase": "lift"
+          },
+          {
+            "frame": 52,
+            "phase": "release"
+          },
+          {
+            "frame": 54,
+            "phase": "lift"
+          },
+          {
+            "frame": 163,
+            "phase": "release"
+          },
+          {
+            "frame": 165,
+            "phase": "lift"
+          },
+          {
+            "frame": 166,
+            "phase": "release"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "object_drop",
+            "onset_frame": 51,
+            "confirmation_frame": 53,
+            "evidence": {
+              "source_height": 0.020000025629997253,
+              "floor_frames": 2
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

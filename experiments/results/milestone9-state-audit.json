@@ -1,0 +1,759 @@
+{
+  "status": "passed",
+  "states": 94,
+  "real_cold_restorations": 188,
+  "records": [
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-grasp_disruption-high-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "99731b0101d3f7de9b8376a9600c04c72dc61dfebc5ebbaf0acc2bff21c45eae",
+      "snapshot_physical_sha256": "ac4ae5d9576cf66f858eca45e2a6e9f406c77000857b421142a4e7d012569935",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-grasp_disruption-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "123651a8f6118739683a8a1681a1d36e5c9b1d81904d166810ac2715f1cd39c3",
+      "snapshot_physical_sha256": "1639ecb0b44865e5f3a393366e7298f0c641d22bb9641e7b3de6874b1e1ba628",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-grasp_disruption-low-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "99731b0101d3f7de9b8376a9600c04c72dc61dfebc5ebbaf0acc2bff21c45eae",
+      "snapshot_physical_sha256": "ac4ae5d9576cf66f858eca45e2a6e9f406c77000857b421142a4e7d012569935",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-grasp_disruption-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "123651a8f6118739683a8a1681a1d36e5c9b1d81904d166810ac2715f1cd39c3",
+      "snapshot_physical_sha256": "1639ecb0b44865e5f3a393366e7298f0c641d22bb9641e7b3de6874b1e1ba628",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-grasp_disruption-medium-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "99731b0101d3f7de9b8376a9600c04c72dc61dfebc5ebbaf0acc2bff21c45eae",
+      "snapshot_physical_sha256": "ac4ae5d9576cf66f858eca45e2a6e9f406c77000857b421142a4e7d012569935",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-grasp_disruption-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "123651a8f6118739683a8a1681a1d36e5c9b1d81904d166810ac2715f1cd39c3",
+      "snapshot_physical_sha256": "1639ecb0b44865e5f3a393366e7298f0c641d22bb9641e7b3de6874b1e1ba628",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "123651a8f6118739683a8a1681a1d36e5c9b1d81904d166810ac2715f1cd39c3",
+      "snapshot_physical_sha256": "1639ecb0b44865e5f3a393366e7298f0c641d22bb9641e7b3de6874b1e1ba628",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-source_impulse-high-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "30466e347b1e6df9423b4e3ae3568da2d64573f3b62c228f7d22c80313cdfdf6",
+      "snapshot_physical_sha256": "2c0ca59fe27ebcb2eafa1e75eb48f3cacd6924654e61192e0a38c56f4d2ab0cd",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-source_impulse-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "123651a8f6118739683a8a1681a1d36e5c9b1d81904d166810ac2715f1cd39c3",
+      "snapshot_physical_sha256": "1639ecb0b44865e5f3a393366e7298f0c641d22bb9641e7b3de6874b1e1ba628",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-source_impulse-low-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "30466e347b1e6df9423b4e3ae3568da2d64573f3b62c228f7d22c80313cdfdf6",
+      "snapshot_physical_sha256": "2c0ca59fe27ebcb2eafa1e75eb48f3cacd6924654e61192e0a38c56f4d2ab0cd",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-source_impulse-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "123651a8f6118739683a8a1681a1d36e5c9b1d81904d166810ac2715f1cd39c3",
+      "snapshot_physical_sha256": "1639ecb0b44865e5f3a393366e7298f0c641d22bb9641e7b3de6874b1e1ba628",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-source_impulse-medium-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "30466e347b1e6df9423b4e3ae3568da2d64573f3b62c228f7d22c80313cdfdf6",
+      "snapshot_physical_sha256": "2c0ca59fe27ebcb2eafa1e75eb48f3cacd6924654e61192e0a38c56f4d2ab0cd",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70000-source_impulse-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "123651a8f6118739683a8a1681a1d36e5c9b1d81904d166810ac2715f1cd39c3",
+      "snapshot_physical_sha256": "1639ecb0b44865e5f3a393366e7298f0c641d22bb9641e7b3de6874b1e1ba628",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-grasp_disruption-high-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "2a4fe1e2dfcd3da0912d97d186ce425e93bd02608d44d4cab4adba7e946a295b",
+      "snapshot_physical_sha256": "f9a9287feb471bb782c051c4a6e619e7b649241e2c74c7631d68f15b772c0f34",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 5.960464477539063e-08
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-grasp_disruption-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "4aab3ea9aad63138b0e123d1f8bd4d8c539ca4ce5eaf652da4fa6668033d586a",
+      "snapshot_physical_sha256": "1dfefdddc05140c170ab9f030f15c1637c1bd2b8c59043d511e117fd7040eee1",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-grasp_disruption-low-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "2a4fe1e2dfcd3da0912d97d186ce425e93bd02608d44d4cab4adba7e946a295b",
+      "snapshot_physical_sha256": "f9a9287feb471bb782c051c4a6e619e7b649241e2c74c7631d68f15b772c0f34",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 5.960464477539063e-08
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-grasp_disruption-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "4aab3ea9aad63138b0e123d1f8bd4d8c539ca4ce5eaf652da4fa6668033d586a",
+      "snapshot_physical_sha256": "1dfefdddc05140c170ab9f030f15c1637c1bd2b8c59043d511e117fd7040eee1",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-grasp_disruption-medium-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "2a4fe1e2dfcd3da0912d97d186ce425e93bd02608d44d4cab4adba7e946a295b",
+      "snapshot_physical_sha256": "f9a9287feb471bb782c051c4a6e619e7b649241e2c74c7631d68f15b772c0f34",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 5.960464477539063e-08
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-grasp_disruption-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "4aab3ea9aad63138b0e123d1f8bd4d8c539ca4ce5eaf652da4fa6668033d586a",
+      "snapshot_physical_sha256": "1dfefdddc05140c170ab9f030f15c1637c1bd2b8c59043d511e117fd7040eee1",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "4aab3ea9aad63138b0e123d1f8bd4d8c539ca4ce5eaf652da4fa6668033d586a",
+      "snapshot_physical_sha256": "1dfefdddc05140c170ab9f030f15c1637c1bd2b8c59043d511e117fd7040eee1",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-source_impulse-high-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "87dacc33fc5a5c132f185c5a99ef14e2136bd3f6f33a98fcfbf228917d818633",
+      "snapshot_physical_sha256": "b0edebf6f68299a23ecc23ab3cc630648b5f90a16e8af0647bf7642237b570ac",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-source_impulse-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "4aab3ea9aad63138b0e123d1f8bd4d8c539ca4ce5eaf652da4fa6668033d586a",
+      "snapshot_physical_sha256": "1dfefdddc05140c170ab9f030f15c1637c1bd2b8c59043d511e117fd7040eee1",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-source_impulse-low-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "87dacc33fc5a5c132f185c5a99ef14e2136bd3f6f33a98fcfbf228917d818633",
+      "snapshot_physical_sha256": "b0edebf6f68299a23ecc23ab3cc630648b5f90a16e8af0647bf7642237b570ac",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-source_impulse-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "4aab3ea9aad63138b0e123d1f8bd4d8c539ca4ce5eaf652da4fa6668033d586a",
+      "snapshot_physical_sha256": "1dfefdddc05140c170ab9f030f15c1637c1bd2b8c59043d511e117fd7040eee1",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-source_impulse-medium-branch.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "87dacc33fc5a5c132f185c5a99ef14e2136bd3f6f33a98fcfbf228917d818633",
+      "snapshot_physical_sha256": "b0edebf6f68299a23ecc23ab3cc630648b5f90a16e8af0647bf7642237b570ac",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70001-source_impulse-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "4aab3ea9aad63138b0e123d1f8bd4d8c539ca4ce5eaf652da4fa6668033d586a",
+      "snapshot_physical_sha256": "1dfefdddc05140c170ab9f030f15c1637c1bd2b8c59043d511e117fd7040eee1",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70002-grasp_disruption-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "d1d1c999baf9e4b66b3e5b3f095e159781a771db908196e316f4d26706d362cd",
+      "snapshot_physical_sha256": "16844b5212a6083818b4dff4e471d9d88f36e5616fa94f4bb059e4f9ba81b456",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70002-grasp_disruption-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "d1d1c999baf9e4b66b3e5b3f095e159781a771db908196e316f4d26706d362cd",
+      "snapshot_physical_sha256": "16844b5212a6083818b4dff4e471d9d88f36e5616fa94f4bb059e4f9ba81b456",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70002-grasp_disruption-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "d1d1c999baf9e4b66b3e5b3f095e159781a771db908196e316f4d26706d362cd",
+      "snapshot_physical_sha256": "16844b5212a6083818b4dff4e471d9d88f36e5616fa94f4bb059e4f9ba81b456",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70002-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "d1d1c999baf9e4b66b3e5b3f095e159781a771db908196e316f4d26706d362cd",
+      "snapshot_physical_sha256": "16844b5212a6083818b4dff4e471d9d88f36e5616fa94f4bb059e4f9ba81b456",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70002-source_impulse-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "d1d1c999baf9e4b66b3e5b3f095e159781a771db908196e316f4d26706d362cd",
+      "snapshot_physical_sha256": "16844b5212a6083818b4dff4e471d9d88f36e5616fa94f4bb059e4f9ba81b456",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70002-source_impulse-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "d1d1c999baf9e4b66b3e5b3f095e159781a771db908196e316f4d26706d362cd",
+      "snapshot_physical_sha256": "16844b5212a6083818b4dff4e471d9d88f36e5616fa94f4bb059e4f9ba81b456",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70002-source_impulse-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "d1d1c999baf9e4b66b3e5b3f095e159781a771db908196e316f4d26706d362cd",
+      "snapshot_physical_sha256": "16844b5212a6083818b4dff4e471d9d88f36e5616fa94f4bb059e4f9ba81b456",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70003-grasp_disruption-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "dfd16cbd2ae6ed6a388ad28cf9a39036c3a15859fc460eaf8ee9ec1a75e2ffb2",
+      "snapshot_physical_sha256": "6604093e34d8c4b9170d4025934ea3b8a3bb4633f96ca8b16e174cf4026a4303",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70003-grasp_disruption-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "dfd16cbd2ae6ed6a388ad28cf9a39036c3a15859fc460eaf8ee9ec1a75e2ffb2",
+      "snapshot_physical_sha256": "6604093e34d8c4b9170d4025934ea3b8a3bb4633f96ca8b16e174cf4026a4303",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70003-grasp_disruption-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "dfd16cbd2ae6ed6a388ad28cf9a39036c3a15859fc460eaf8ee9ec1a75e2ffb2",
+      "snapshot_physical_sha256": "6604093e34d8c4b9170d4025934ea3b8a3bb4633f96ca8b16e174cf4026a4303",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70003-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "dfd16cbd2ae6ed6a388ad28cf9a39036c3a15859fc460eaf8ee9ec1a75e2ffb2",
+      "snapshot_physical_sha256": "6604093e34d8c4b9170d4025934ea3b8a3bb4633f96ca8b16e174cf4026a4303",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70003-source_impulse-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "dfd16cbd2ae6ed6a388ad28cf9a39036c3a15859fc460eaf8ee9ec1a75e2ffb2",
+      "snapshot_physical_sha256": "6604093e34d8c4b9170d4025934ea3b8a3bb4633f96ca8b16e174cf4026a4303",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70003-source_impulse-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "dfd16cbd2ae6ed6a388ad28cf9a39036c3a15859fc460eaf8ee9ec1a75e2ffb2",
+      "snapshot_physical_sha256": "6604093e34d8c4b9170d4025934ea3b8a3bb4633f96ca8b16e174cf4026a4303",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70003-source_impulse-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "dfd16cbd2ae6ed6a388ad28cf9a39036c3a15859fc460eaf8ee9ec1a75e2ffb2",
+      "snapshot_physical_sha256": "6604093e34d8c4b9170d4025934ea3b8a3bb4633f96ca8b16e174cf4026a4303",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70004-grasp_disruption-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "fe8ee9fc69e429ba0a95cdb007457aaf215263db3c4bc2eab6ce8caa6dda1036",
+      "snapshot_physical_sha256": "a3d3060a667befa21b891af1d039c821cdd9c67c7b3b4b80ba3429f81b93e11d",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70004-grasp_disruption-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "fe8ee9fc69e429ba0a95cdb007457aaf215263db3c4bc2eab6ce8caa6dda1036",
+      "snapshot_physical_sha256": "a3d3060a667befa21b891af1d039c821cdd9c67c7b3b4b80ba3429f81b93e11d",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70004-grasp_disruption-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "fe8ee9fc69e429ba0a95cdb007457aaf215263db3c4bc2eab6ce8caa6dda1036",
+      "snapshot_physical_sha256": "a3d3060a667befa21b891af1d039c821cdd9c67c7b3b4b80ba3429f81b93e11d",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70004-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "fe8ee9fc69e429ba0a95cdb007457aaf215263db3c4bc2eab6ce8caa6dda1036",
+      "snapshot_physical_sha256": "a3d3060a667befa21b891af1d039c821cdd9c67c7b3b4b80ba3429f81b93e11d",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70004-source_impulse-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "fe8ee9fc69e429ba0a95cdb007457aaf215263db3c4bc2eab6ce8caa6dda1036",
+      "snapshot_physical_sha256": "a3d3060a667befa21b891af1d039c821cdd9c67c7b3b4b80ba3429f81b93e11d",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70004-source_impulse-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "fe8ee9fc69e429ba0a95cdb007457aaf215263db3c4bc2eab6ce8caa6dda1036",
+      "snapshot_physical_sha256": "a3d3060a667befa21b891af1d039c821cdd9c67c7b3b4b80ba3429f81b93e11d",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70004-source_impulse-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "fe8ee9fc69e429ba0a95cdb007457aaf215263db3c4bc2eab6ce8caa6dda1036",
+      "snapshot_physical_sha256": "a3d3060a667befa21b891af1d039c821cdd9c67c7b3b4b80ba3429f81b93e11d",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70005-grasp_disruption-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "91d9f92cd6dce9a35fe7d78a60eacb0ffb37412ff147a9f7691ac207606b5ce5",
+      "snapshot_physical_sha256": "2c2731741136a6013cd33c112f40d4caf58fe3e3b77cd03a0ac92eb7d8a174fb",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70005-grasp_disruption-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "91d9f92cd6dce9a35fe7d78a60eacb0ffb37412ff147a9f7691ac207606b5ce5",
+      "snapshot_physical_sha256": "2c2731741136a6013cd33c112f40d4caf58fe3e3b77cd03a0ac92eb7d8a174fb",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70005-grasp_disruption-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "91d9f92cd6dce9a35fe7d78a60eacb0ffb37412ff147a9f7691ac207606b5ce5",
+      "snapshot_physical_sha256": "2c2731741136a6013cd33c112f40d4caf58fe3e3b77cd03a0ac92eb7d8a174fb",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70005-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "91d9f92cd6dce9a35fe7d78a60eacb0ffb37412ff147a9f7691ac207606b5ce5",
+      "snapshot_physical_sha256": "2c2731741136a6013cd33c112f40d4caf58fe3e3b77cd03a0ac92eb7d8a174fb",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70005-source_impulse-high-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "91d9f92cd6dce9a35fe7d78a60eacb0ffb37412ff147a9f7691ac207606b5ce5",
+      "snapshot_physical_sha256": "2c2731741136a6013cd33c112f40d4caf58fe3e3b77cd03a0ac92eb7d8a174fb",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70005-source_impulse-low-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "91d9f92cd6dce9a35fe7d78a60eacb0ffb37412ff147a9f7691ac207606b5ce5",
+      "snapshot_physical_sha256": "2c2731741136a6013cd33c112f40d4caf58fe3e3b77cd03a0ac92eb7d8a174fb",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/core-70005-source_impulse-medium-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "91d9f92cd6dce9a35fe7d78a60eacb0ffb37412ff147a9f7691ac207606b5ce5",
+      "snapshot_physical_sha256": "2c2731741136a6013cd33c112f40d4caf58fe3e3b77cd03a0ac92eb7d8a174fb",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/geometry-86003-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "a1d4201654e067e6b40f1b9b940bcd947b7111eb166223eb40e499a639c1d0a4",
+      "snapshot_physical_sha256": "2cb5bd09d230b6736b08e08c3a30c5c4b34bfd52a9199c3c2ad706078c5be8a0",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/geometry-86034-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "0dacb0a4acc66e0bb77764e6fa9623960e3df3e390ce56abc6ec0f29e78d5081",
+      "snapshot_physical_sha256": "0a2910a66533b728bdb8efe44996196f2a8607a411bad43b402a99b094ed7547",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/geometry-86071-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "9d917740cd1ba7da3ed773158421d4be8f9c1cd3bf083d118614e9acfdc28cdf",
+      "snapshot_physical_sha256": "d7d889be41fb26ce3ee0a4c31c89b2f54709380eb7baab3c9245c3a2009ef1d0",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/geometry-86087-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "384598e2289096392945d545033acb5d7a6133514c0511845130aba677ecdd8f",
+      "snapshot_physical_sha256": "4ad092b60987d194772ab35c13e247c255582f56a17cfb6aa83baea2b3394894",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/geometry-86116-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "16c488db5a905f46dc5470a90c4282ce99f133d6f9e975ca5d088f0a0cc25284",
+      "snapshot_physical_sha256": "6702dbb61fc7d51e19795d26de5929d96810e8caf5e79c01be15954b5aa1e8a7",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/geometry-86138-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "b58e99e54007cbbaa51a5fccf5f50747eeb26a185a51573f25e30b4caa860a30",
+      "snapshot_physical_sha256": "6bd82e3b16d4ee4b74e8cb43fe91a6685dd5bb1497214d09fedcc15bf3b88ef7",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/geometry-86154-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "de2da6947d5d72c87c2b4555e4f68ed7a9dbe018c04e5d61044ceae09a7e115d",
+      "snapshot_physical_sha256": "908901ceaf3d24ea25c21789de45ece4446c9db1387d1b9fb2333b88bcfe0841",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/geometry-86165-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "fcb17f8ccf8b7a01ca1eb86823d58ec86333e11a9f6836f6a12ea209b9b4bf3b",
+      "snapshot_physical_sha256": "985426ce9d81bc7afa8f5f3540684927704eca75bc5f7e043f11c1d1f25a693a",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/geometry-86177-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "4a32e6da0da347d7a3bc9ffe04425e5afc9d9eed82722a2ab1f11d468febdcd6",
+      "snapshot_physical_sha256": "55d447c32b1f02d7299217f46512c1668345f7c8d12edf834a50df51681cbb74",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/geometry-86182-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "fd0028c71530607d40c7f9a91e22b2f5e7648bde94c682502701a6530ab720b3",
+      "snapshot_physical_sha256": "765ed94ec2f17d97a25968f85bc3d16789b44c33500441955203399dd66375df",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83000-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "3db3c1b6cce3ff02086e137787a90d3543159783b57e1947860d507493b8930b",
+      "snapshot_physical_sha256": "114748d316d6dbb62c24fa680e6c7e65619cbd001389733da4d5d498402cc888",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83001-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "c339e18b6099ddb1611d678e8217dd869e125bf4a0762366f3f65a108bd8a6c9",
+      "snapshot_physical_sha256": "d96b4ed5d83adce276f632ec7441dd16ea0fd6807f2b818c4c45fdd20ee22f57",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83002-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "f2030ad8acf8487a8c92ca3268e438b1ea62e6be250367fc2edec70a15e46389",
+      "snapshot_physical_sha256": "c85a4aae3bc764e8e525b6b4d46ab59815f86c83bb2a2dc8bef172bca6b7fb60",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83003-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "c422d04b862b54e50116ed582bb9aa281b71e7164656f3c73385061d9062a119",
+      "snapshot_physical_sha256": "f467a55f875686bf607d095342a60cb5951d5db77cfcd17ddd21be80bac586c9",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83004-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "267f055f9baa5e812250080c09cf5a49c8ace1a02b69edb6582c77d61cb823c5",
+      "snapshot_physical_sha256": "b5c35f760723d80dfab09fd844110378837036d799373ab640e9d3631551eb65",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83005-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "d0a946b18e9f2307b464dd58b7574196ac052c5aa04602edc2f8f16fda1bb2e5",
+      "snapshot_physical_sha256": "5a0ff42c53501d6eee8dc118a512d9497724e754e47119b30b03ce8a73fe2b06",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83006-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "8d1e4029b4dab3f0c01979b09f59fd64ccbb7745213f8b3f5856d1c5cfd37dda",
+      "snapshot_physical_sha256": "ac7e0274a2e90e571e787494fd7f10660316b3e6b7c263ed9563d728eb2f4578",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83007-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "b5401760b0c7fbc3d15140fb1735799400141f85a15459ea7eefa46c4a6702d0",
+      "snapshot_physical_sha256": "b6b796e95c8e86efaa9e84d1dc3836b6071e3ba102da4437c799dbdb8c1f1781",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83008-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "b73899e444545eb3b6d399163f83ebeac35610f02adf2b863edb504786a768f0",
+      "snapshot_physical_sha256": "ec57dec10bb892363813d007b34b007c9350e1b60fb51a571ca426f7fadc8ffa",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83009-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "05f98c06a9d1a7a78f4f463d3eb8617c3bd2e3df31faa60dfdcb46178c56c73e",
+      "snapshot_physical_sha256": "41e761667b51e60cab43a76dd60cb053463d7f0d78d072ab536ff58bfc0096df",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83010-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "1e7191248d20634435ae0f624fc6a4238cff8a871d649f54ad57feb610aa60cd",
+      "snapshot_physical_sha256": "dc0cc6c1b4eef49485d9051f710884f263e8d581dca5934a9653e1a883647274",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83011-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "7ee20a5870f540c7278227ececffeb283af222807df3c69e166c5585d2b52d5d",
+      "snapshot_physical_sha256": "26f65638e9c98fdaf820c64332ea51c0800f962836e3beb5e08e726e2e2c7d87",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83012-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "8acad232590a0d3bb14977c483d496f4e4e20349049530fec03a894d5d95763c",
+      "snapshot_physical_sha256": "1fea12b507ebb76bbcd615232c5ee07c2a6420a1830a292273e0b3f2a6e2fd2a",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83013-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "1344a1072755bcea43f272ae21b4c08cb86a2dfd869abe6723c818a18328dc91",
+      "snapshot_physical_sha256": "7532b265d1d164f7c0ebc4404ab444e5543ce42278c5a5d71d7891ce30ec9bae",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83014-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "fa30f43a559527830b5f5b733e07cf969fe41308aa7fde47b31d73610ec11627",
+      "snapshot_physical_sha256": "7f5777a6ebf5f2f0073f1bc5453a6d5e9107f80b0a94b2b36c8d07e0ce6d5baa",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83015-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "6732f0613ea5002e68535d27a44795cb271b6f538fdce72b4b70a0b2bee039db",
+      "snapshot_physical_sha256": "0a992da91e0ceee7f1f0934b79a1b49515beacd46107ef1455783b20825e9c73",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83016-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "5e29a5864fa2ffac68f4aef88218b29c36a4ec0f33947ab2667a804b7da0afbe",
+      "snapshot_physical_sha256": "dd68d9096a19beb4b20513729b0da82beedb5cf5a646208c9cb135bc450d4539",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83017-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "97a659c99e286f3a800d1155945da118ab4e966ac84482350b606c74f4e2763a",
+      "snapshot_physical_sha256": "891dfad736b9f39e4160820ca7593d145498bf3d6898a258fc87770818591bb4",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83018-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "28b1cd4db6b825eba6aef2e0d1c058225032d46b2348747284de441d27612b9b",
+      "snapshot_physical_sha256": "50f56a1f2b6bab8d76bcf417c6c930d8cb17a3c56bdc4194f9f640e324c7fe8c",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83019-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "50203f94047c5fc32339d9c87dc05c134a56eea28e5289a19b363720f2bb8eb9",
+      "snapshot_physical_sha256": "2eb4e0634def3236f853bf2e80d151a4391df313f2a0c86d127c240e10ae1323",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83020-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "21255a3b3625c32c26fb569ced6387a520aa31743b51461b1c3774d768713a7b",
+      "snapshot_physical_sha256": "7bf726496416fdd77f5a281b9c6a8d393d7bdd69f0fc534d8125967772e0e7be",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83021-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "0fca0608d5b63a4d25be92dc55ddea6a28e1ab809dc5b8a4aee3697f81e19e16",
+      "snapshot_physical_sha256": "d30c0b3b289c244f5c8a1d92ed7f24ccb5316161293bf9ae7700d0e20b845d35",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83022-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "eece5fc13e3fda9e3d1d98376327fea24187ca38b1490f006776d47769a652fa",
+      "snapshot_physical_sha256": "fe43585906b90f3517eb0d79e34c519329020c6f4038622bc80a655d9ddd4a54",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83023-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "9e03dca1f49f3b0b0a787b13e068a9568ba266c71b02ea01ab663332c15012df",
+      "snapshot_physical_sha256": "198b5e1ac27263864567c037cdfb127748d5440c1623e5ed9f0c4bef06c392d1",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83024-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "dd1e874edc02b36072ca8eaa0d27b2ed383233ae7e5ead69ce5da3bce3e405fa",
+      "snapshot_physical_sha256": "4430f970e3d562b97cde1f1fbc074c24146bada24dd1f7f443f9202eea06fbd0",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83025-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "8538803ee2a921495c185fcc6930aa8cfd42de8c212a5252d1c96879c62773d5",
+      "snapshot_physical_sha256": "1bd9bd2102d550f3fcfbc3bfe8850436fe2e97e7d02e95ca4540fb90bded77ab",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83026-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "76815a684fdc9def58ae45ef70c084abeb6d123f55a5d207d429f3c063183ec4",
+      "snapshot_physical_sha256": "c9857b3c629d43f9a0123846117efab6f26740b875c1ab0481b827c61a057f40",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83027-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "ea81cbd242f8d86f339034402c7aa7bf677b1ec5237ea45dc468922a31a9fe66",
+      "snapshot_physical_sha256": "d39ea8647c19693fdcce7d67def38c4b2cfa23d446556755e3fdfb037796203c",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83028-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "ca1afcaf9c5f74f63e5445c1314cd402767a0154a13c3863a45ec7e20317d7f6",
+      "snapshot_physical_sha256": "d982f69d08a6a2053df09af3f852cbe556d463b5e4bf31381fd960c54732d54d",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    },
+    {
+      "state": "experiments/evaluation/m9-v1/states/nominal-83029-none-none-initial.pt",
+      "cold_restorations_match_exactly": true,
+      "actual_physical_sha256": "835c119061ef445ac500c02dcfa8c05ffcf91e9cc5653ff56e9f3ba2b5dad145",
+      "snapshot_physical_sha256": "ef264160dceb3e8aa55944ef1be02e1398e203685df1271f8db2328f86fd1e35",
+      "max_physical_restore_difference": 1.4901161193847656e-08,
+      "observation_recomputation_difference": 0.0
+    }
+  ]
+}

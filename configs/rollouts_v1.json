@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "dataset": "stackcube-rollouts-v1",
+  "checkpoint": "data/checkpoints/stackcube-bc-v1/policy.pt",
+  "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+  "protocol": "configs/disturbances/protocol_v1.json",
+  "policy_seed": 0,
+  "partitions": {
+    "train": {"start_seed": 40000, "seed_count": 60, "severities": ["low", "medium"], "clean": true},
+    "validation": {"start_seed": 50000, "seed_count": 12, "severities": ["low", "medium"], "clean": true},
+    "calibration": {"start_seed": 60000, "seed_count": 80, "severities": [], "clean": true},
+    "test": {"start_seed": 70000, "seed_count": 18, "severities": ["low", "medium", "high"], "clean": true}
+  },
+  "reserved_configuration_severities": ["high"],
+  "excluded_seed_ranges_inclusive": [[0, 999], [10000, 10009], [20000, 20029], [30000, 30009]],
+  "calibration_reference_rule": "Unperturbed, successful, without confirmed physical or stall events; retain all other calibration-pool episodes separately",
+  "label_horizons": [10, 15, 25],
+  "primary_horizon": 15,
+  "history_steps": 10,
+  "primary_events": ["grasp_failure", "object_drop", "placement_failure"],
+  "secondary_events": ["stalled_execution"],
+  "timeout_is_separate_outcome": true,
+  "censoring": "Exclude incomplete H-step windows, times at/after first target onset, and windows containing unresolved candidate onsets; confirmed positives also require complete H-step windows",
+  "monitor_input_fields": ["observations_before_action", "base_actions"],
+  "audit_failure_videos": 24
+}

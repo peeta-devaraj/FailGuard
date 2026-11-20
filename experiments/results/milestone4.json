@@ -1,0 +1,627 @@
+{
+  "milestone": 4,
+  "status": "verified",
+  "dataset": "stackcube-rollouts-v1",
+  "dataset_manifest": "data\\processed\\stackcube-rollouts-v1\\manifest.json",
+  "dataset_manifest_sha256": "b4a1139b77d5ac6cc227a6beb8be3ac4393cca115c806fdbb8e22e2f9c7994f7",
+  "dataset_sha256": "f799cd903a2181a58dffa483364be4025cdc6ad7a2158c969e7ba66fcebae6c5",
+  "dataset_bytes": 63048832,
+  "collection_id": "8f3c088dc363eff99fee94ba6c0c1a77c3456db8bb199bbf9b6f861493580cf8",
+  "partition_audit": {
+    "episodes": 566,
+    "partitions": {
+      "train": 300,
+      "validation": 60,
+      "calibration": 80,
+      "test": 126
+    },
+    "unique_environment_seeds": 170,
+    "seed_overlap": false,
+    "prior_seed_overlap": false,
+    "held_out_high_severity": true
+  },
+  "matched_initial_physical_states": true,
+  "statistics": {
+    "train": {
+      "episodes": 300,
+      "successes": 186,
+      "controls": 40861,
+      "failure_events": {
+        "grasp_failure": 30,
+        "timeout": 114,
+        "stalled_execution": 60,
+        "object_drop": 69,
+        "placement_failure": 3
+      },
+      "requested_disturbances": 240,
+      "reached_disturbances": 232,
+      "calibration_reference_eligible": 0,
+      "labels": {
+        "physical/h10": {
+          "positive": 1019,
+          "negative": 24087,
+          "censored": 15755,
+          "history_samples": 22406,
+          "history_positive": 1019
+        },
+        "physical/h15": {
+          "positive": 1524,
+          "negative": 22587,
+          "censored": 16750,
+          "history_samples": 21411,
+          "history_positive": 1524
+        },
+        "physical/h25": {
+          "positive": 2529,
+          "negative": 19587,
+          "censored": 18745,
+          "history_samples": 19416,
+          "history_positive": 2523
+        },
+        "stall/h10": {
+          "positive": 590,
+          "negative": 35528,
+          "censored": 4743,
+          "history_samples": 33418,
+          "history_positive": 590
+        },
+        "stall/h15": {
+          "positive": 871,
+          "negative": 34028,
+          "censored": 5962,
+          "history_samples": 32199,
+          "history_positive": 871
+        },
+        "stall/h25": {
+          "positive": 1376,
+          "negative": 31028,
+          "censored": 8457,
+          "history_samples": 29704,
+          "history_positive": 1376
+        }
+      },
+      "episodes_with_physical_events": 102,
+      "successful_episodes_with_physical_events": 0,
+      "first_physical_event_types": {
+        "grasp_failure": 30,
+        "object_drop": 69,
+        "placement_failure": 3
+      }
+    },
+    "validation": {
+      "episodes": 60,
+      "successes": 45,
+      "controls": 7415,
+      "failure_events": {
+        "object_drop": 12,
+        "timeout": 15,
+        "grasp_failure": 3,
+        "stalled_execution": 3,
+        "placement_failure": 1
+      },
+      "requested_disturbances": 48,
+      "reached_disturbances": 48,
+      "calibration_reference_eligible": 0,
+      "labels": {
+        "physical/h10": {
+          "positive": 160,
+          "negative": 4614,
+          "censored": 2641,
+          "history_samples": 4234,
+          "history_positive": 160
+        },
+        "physical/h15": {
+          "positive": 240,
+          "negative": 4314,
+          "censored": 2861,
+          "history_samples": 4014,
+          "history_positive": 240
+        },
+        "physical/h25": {
+          "positive": 393,
+          "negative": 3714,
+          "censored": 3308,
+          "history_samples": 3567,
+          "history_positive": 393
+        },
+        "stall/h10": {
+          "positive": 30,
+          "negative": 6753,
+          "censored": 632,
+          "history_samples": 6243,
+          "history_positive": 30
+        },
+        "stall/h15": {
+          "positive": 45,
+          "negative": 6453,
+          "censored": 917,
+          "history_samples": 5958,
+          "history_positive": 45
+        },
+        "stall/h25": {
+          "positive": 75,
+          "negative": 5853,
+          "censored": 1487,
+          "history_samples": 5388,
+          "history_positive": 75
+        }
+      },
+      "episodes_with_physical_events": 16,
+      "successful_episodes_with_physical_events": 1,
+      "first_physical_event_types": {
+        "object_drop": 12,
+        "grasp_failure": 3,
+        "placement_failure": 1
+      }
+    },
+    "calibration": {
+      "episodes": 80,
+      "successes": 74,
+      "controls": 7811,
+      "failure_events": {
+        "object_drop": 2,
+        "timeout": 6,
+        "stalled_execution": 2,
+        "grasp_failure": 3
+      },
+      "requested_disturbances": 0,
+      "reached_disturbances": 0,
+      "calibration_reference_eligible": 74,
+      "labels": {
+        "physical/h10": {
+          "positive": 50,
+          "negative": 6525,
+          "censored": 1236,
+          "history_samples": 5855,
+          "history_positive": 50
+        },
+        "physical/h15": {
+          "positive": 75,
+          "negative": 6125,
+          "censored": 1611,
+          "history_samples": 5480,
+          "history_positive": 75
+        },
+        "physical/h25": {
+          "positive": 117,
+          "negative": 5325,
+          "censored": 2369,
+          "history_samples": 4722,
+          "history_positive": 117
+        },
+        "stall/h10": {
+          "positive": 20,
+          "negative": 6848,
+          "censored": 943,
+          "history_samples": 6148,
+          "history_positive": 20
+        },
+        "stall/h15": {
+          "positive": 30,
+          "negative": 6448,
+          "censored": 1333,
+          "history_samples": 5758,
+          "history_positive": 30
+        },
+        "stall/h25": {
+          "positive": 50,
+          "negative": 5648,
+          "censored": 2113,
+          "history_samples": 4978,
+          "history_positive": 50
+        }
+      },
+      "episodes_with_physical_events": 5,
+      "successful_episodes_with_physical_events": 0,
+      "first_physical_event_types": {
+        "object_drop": 2,
+        "grasp_failure": 3
+      }
+    },
+    "test": {
+      "episodes": 126,
+      "successes": 66,
+      "controls": 18414,
+      "failure_events": {
+        "grasp_failure": 26,
+        "timeout": 60,
+        "object_drop": 36,
+        "stalled_execution": 18
+      },
+      "requested_disturbances": 108,
+      "reached_disturbances": 108,
+      "calibration_reference_eligible": 0,
+      "labels": {
+        "physical/h10": {
+          "positive": 620,
+          "negative": 7830,
+          "censored": 9964,
+          "history_samples": 7316,
+          "history_positive": 620
+        },
+        "physical/h15": {
+          "positive": 930,
+          "negative": 7200,
+          "censored": 10284,
+          "history_samples": 6996,
+          "history_positive": 930
+        },
+        "physical/h25": {
+          "positive": 1550,
+          "negative": 5940,
+          "censored": 10924,
+          "history_samples": 6356,
+          "history_positive": 1541
+        },
+        "stall/h10": {
+          "positive": 177,
+          "negative": 16466,
+          "censored": 1771,
+          "history_samples": 15509,
+          "history_positive": 177
+        },
+        "stall/h15": {
+          "positive": 262,
+          "negative": 15836,
+          "censored": 2316,
+          "history_samples": 14964,
+          "history_positive": 262
+        },
+        "stall/h25": {
+          "positive": 426,
+          "negative": 14576,
+          "censored": 3412,
+          "history_samples": 13868,
+          "history_positive": 426
+        }
+      },
+      "episodes_with_physical_events": 62,
+      "successful_episodes_with_physical_events": 2,
+      "first_physical_event_types": {
+        "grasp_failure": 26,
+        "object_drop": 36
+      }
+    }
+  },
+  "cells": [
+    {
+      "partition": "calibration",
+      "family": "none",
+      "severity": "low",
+      "episodes": 80,
+      "successes": 74,
+      "trigger_reached": 0,
+      "failure_event_counts": {
+        "object_drop": 2,
+        "timeout": 6,
+        "stalled_execution": 2,
+        "grasp_failure": 3
+      }
+    },
+    {
+      "partition": "test",
+      "family": "grasp_disruption",
+      "severity": "high",
+      "episodes": 18,
+      "successes": 0,
+      "trigger_reached": 18,
+      "failure_event_counts": {
+        "object_drop": 18,
+        "timeout": 18,
+        "stalled_execution": 3
+      }
+    },
+    {
+      "partition": "test",
+      "family": "grasp_disruption",
+      "severity": "low",
+      "episodes": 18,
+      "successes": 18,
+      "trigger_reached": 18,
+      "failure_event_counts": {}
+    },
+    {
+      "partition": "test",
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "episodes": 18,
+      "successes": 0,
+      "trigger_reached": 18,
+      "failure_event_counts": {
+        "object_drop": 18,
+        "timeout": 18,
+        "stalled_execution": 1
+      }
+    },
+    {
+      "partition": "test",
+      "family": "none",
+      "severity": "low",
+      "episodes": 18,
+      "successes": 18,
+      "trigger_reached": 0,
+      "failure_event_counts": {}
+    },
+    {
+      "partition": "test",
+      "family": "source_impulse",
+      "severity": "high",
+      "episodes": 18,
+      "successes": 2,
+      "trigger_reached": 18,
+      "failure_event_counts": {
+        "grasp_failure": 17,
+        "timeout": 16,
+        "stalled_execution": 9
+      }
+    },
+    {
+      "partition": "test",
+      "family": "source_impulse",
+      "severity": "low",
+      "episodes": 18,
+      "successes": 18,
+      "trigger_reached": 18,
+      "failure_event_counts": {}
+    },
+    {
+      "partition": "test",
+      "family": "source_impulse",
+      "severity": "medium",
+      "episodes": 18,
+      "successes": 10,
+      "trigger_reached": 18,
+      "failure_event_counts": {
+        "grasp_failure": 9,
+        "timeout": 8,
+        "stalled_execution": 5
+      }
+    },
+    {
+      "partition": "train",
+      "family": "grasp_disruption",
+      "severity": "low",
+      "episodes": 60,
+      "successes": 48,
+      "trigger_reached": 57,
+      "failure_event_counts": {
+        "object_drop": 7,
+        "stalled_execution": 9,
+        "timeout": 12,
+        "grasp_failure": 2
+      }
+    },
+    {
+      "partition": "train",
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "episodes": 60,
+      "successes": 0,
+      "trigger_reached": 57,
+      "failure_event_counts": {
+        "object_drop": 57,
+        "timeout": 60,
+        "stalled_execution": 25,
+        "grasp_failure": 2
+      }
+    },
+    {
+      "partition": "train",
+      "family": "none",
+      "severity": "low",
+      "episodes": 60,
+      "successes": 51,
+      "trigger_reached": 0,
+      "failure_event_counts": {
+        "stalled_execution": 7,
+        "timeout": 9,
+        "placement_failure": 3,
+        "object_drop": 2,
+        "grasp_failure": 2
+      }
+    },
+    {
+      "partition": "train",
+      "family": "source_impulse",
+      "severity": "low",
+      "episodes": 60,
+      "successes": 53,
+      "trigger_reached": 59,
+      "failure_event_counts": {
+        "grasp_failure": 2,
+        "timeout": 7,
+        "stalled_execution": 4,
+        "object_drop": 2
+      }
+    },
+    {
+      "partition": "train",
+      "family": "source_impulse",
+      "severity": "medium",
+      "episodes": 60,
+      "successes": 34,
+      "trigger_reached": 59,
+      "failure_event_counts": {
+        "grasp_failure": 22,
+        "stalled_execution": 15,
+        "timeout": 26,
+        "object_drop": 1
+      }
+    },
+    {
+      "partition": "validation",
+      "family": "grasp_disruption",
+      "severity": "low",
+      "episodes": 12,
+      "successes": 12,
+      "trigger_reached": 12,
+      "failure_event_counts": {}
+    },
+    {
+      "partition": "validation",
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "episodes": 12,
+      "successes": 0,
+      "trigger_reached": 12,
+      "failure_event_counts": {
+        "object_drop": 12,
+        "timeout": 12,
+        "stalled_execution": 2
+      }
+    },
+    {
+      "partition": "validation",
+      "family": "none",
+      "severity": "low",
+      "episodes": 12,
+      "successes": 12,
+      "trigger_reached": 0,
+      "failure_event_counts": {}
+    },
+    {
+      "partition": "validation",
+      "family": "source_impulse",
+      "severity": "low",
+      "episodes": 12,
+      "successes": 12,
+      "trigger_reached": 12,
+      "failure_event_counts": {}
+    },
+    {
+      "partition": "validation",
+      "family": "source_impulse",
+      "severity": "medium",
+      "episodes": 12,
+      "successes": 9,
+      "trigger_reached": 12,
+      "failure_event_counts": {
+        "grasp_failure": 3,
+        "stalled_execution": 1,
+        "timeout": 3,
+        "placement_failure": 1
+      }
+    }
+  ],
+  "loader_checks": [
+    {
+      "partition": "train",
+      "shape": [
+        21411,
+        10,
+        52
+      ],
+      "positives": 1524,
+      "positive_fraction": 0.07117836626033347,
+      "features_finite": true,
+      "input_fields": [
+        "past/current state observation",
+        "past/current base command"
+      ]
+    },
+    {
+      "partition": "validation",
+      "shape": [
+        4014,
+        10,
+        52
+      ],
+      "positives": 240,
+      "positive_fraction": 0.059790732436472344,
+      "features_finite": true,
+      "input_fields": [
+        "past/current state observation",
+        "past/current base command"
+      ]
+    },
+    {
+      "partition": "calibration",
+      "shape": [
+        5480,
+        10,
+        52
+      ],
+      "positives": 75,
+      "positive_fraction": 0.013686131386861315,
+      "features_finite": true,
+      "input_fields": [
+        "past/current state observation",
+        "past/current base command"
+      ]
+    },
+    {
+      "partition": "test",
+      "shape": [
+        6996,
+        10,
+        52
+      ],
+      "positives": 930,
+      "positive_fraction": 0.13293310463121785,
+      "features_finite": true,
+      "input_fields": [
+        "past/current state observation",
+        "past/current base command"
+      ]
+    }
+  ],
+  "video_audit": {
+    "status": "visually_audited",
+    "reviewer": "Codex agent visual inspection",
+    "method": "Reviewed six boundary/terminal frames from each decoded video, alongside full-trace native-grasp, timing, label and observation checks. No human review is claimed.",
+    "audited_failure_episodes": 24,
+    "distinct_failure_seeds": 24,
+    "reviewed_event_types": {
+      "placement_failure": 3,
+      "grasp_failure": 10,
+      "object_drop": 10,
+      "stalled_execution": 1
+    },
+    "decoded_frames": 4800,
+    "visually_inspected_frames": 144,
+    "systematic_label_boundary_error_found": false,
+    "review_notes_sha256": "a19e96b9285c287014f2505714d2150303ba10228bbd3eed704354bb2aacd52f",
+    "limits": [
+      "Placement failures include inability to release after an opening command",
+      "Native contact flags can be transient; stable grasp requires two frames",
+      "Visual review uses selected boundary frames with complete numerical trace checks"
+    ]
+  },
+  "labels": {
+    "horizons": [
+      10,
+      15,
+      25
+    ],
+    "primary": 15,
+    "target": [
+      "grasp_failure",
+      "object_drop",
+      "placement_failure"
+    ],
+    "stall_target_separate": true,
+    "timeout_outcome_separate": true,
+    "complete_future_windows_only": true,
+    "post_onset_prediction_excluded": true,
+    "pending_candidates_censored": true
+  },
+  "tests": {
+    "timestamp": "2026-11-18T17:55:22.034789+05:30",
+    "command": ".venv/Scripts/python.exe -m pytest -q --junitxml=experiments/results/milestone4-tests.xml",
+    "report": "experiments/results/milestone4-tests.xml",
+    "tests": 57,
+    "status": "passed",
+    "skipped": 0,
+    "seconds": 47.648,
+    "failures": 0,
+    "errors": 0
+  },
+  "limits": [
+    "Only three training placement failures; subtype estimates will have substantial uncertainty",
+    "No test placement failures were observed; held-out placement-specific metrics are undefined",
+    "High severity is a declared held-out configuration shift; lower severities use independent test seeds",
+    "Calibration reference eligibility is conditioned on success and no confirmed event; all 80 pool episodes remain recorded",
+    "Adjacent temporal windows and paired conditions sharing a seed are dependent; analyze uncertainty by episode/seed",
+    "Boundary frame inspection with complete numerical checks does not replace a future independent human audit"
+  ]
+}

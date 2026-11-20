@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "mode": "component_completion_after_checker_fix",
+  "full_script_runs": 1,
+  "full_script_succeeded": false,
+  "initial_full_script_receipt": "experiments/results/milestone6-verification-initial.json",
+  "tests": {
+    "skipped": 0,
+    "count": 101,
+    "errors": 0,
+    "seconds": 49.808,
+    "failures": 0
+  },
+  "detector_artifacts": "passed",
+  "detector_physics": "passed",
+  "scoring": "passed",
+  "monitor_artifacts": "passed",
+  "learned_policy_physics_smoke": "passed",
+  "passive_monitor_physics_smoke": "passed",
+  "checker_correction": "Set one PyTorch CPU thread; default six-thread GRU max delta 1.1920928955078125e-7, one-thread exact",
+  "targeted_completion": [
+    "scripts/check_detection.py",
+    "scripts/verify_replay_matrix.py --quick",
+    "scripts/check_monitors.py --physics",
+    "scripts/check_detector_physics.py"
+  ]
+}

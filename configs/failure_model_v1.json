@@ -1,0 +1,22 @@
+{
+  "registry": "configs/monitor_data_v2.json",
+  "statistics": "data/monitors/m5-v1/statistics.json",
+  "training_seeds": [0, 1, 2],
+  "primary_training_seed": 0,
+  "pilot_updates": 100,
+  "final_update_cap": 500,
+  "batch_size": 256,
+  "validation_interval": 50,
+  "device": "cpu",
+  "torch_threads": 1,
+  "hidden_size": 64,
+  "history_steps": 10,
+  "input_size": 52,
+  "horizon": 15,
+  "target": "physical",
+  "learning_rate": 0.001,
+  "gradient_clip": 10.0,
+  "checkpoint_selection": "Within each seed: validation AUPRC, then unweighted BCE. Seed 0 is the predeclared primary model.",
+  "extension_basis": "Seed-0 pilot completed 100 updates with finite gradients. Validation AUROC 0.842426 and AUPRC 0.160102 versus prevalence 0.034316. Training/validation loop 4.280351 seconds excluding startup and data loading.",
+  "stopping_rule": "No training beyond 500 updates per seed in M5. No test-informed model, seed, hyperparameter or budget selection."
+}

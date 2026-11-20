@@ -1,0 +1,42 @@
+// Run with the documented CUA tab binding. No separate browser driver is used.
+export async function checkBrowser(tab) {
+  const results=[];
+  const check=(name,condition,details)=>{if(!condition)throw Error(name+': '+JSON.stringify(details));results.push({name,status:'passed',details});};
+  const media=()=>tab.playwright.evaluate(()=>Array.from(document.querySelectorAll('.video-grid video')).map(v=>({time:v.currentTime,duration:v.duration,paused:v.paused,ready:v.readyState})));
+  await tab.playwright.getByRole('combobox',{name:/RECORDED SCENARIO/}).selectOption('core-70000-source_impulse-high');
+  await tab.playwright.getByLabel('Right comparison method',{exact:true}).selectOption('fixed_retry');
+  check('Default comparison leads with a fixed-retry success',await tab.playwright.getByText('Recorded outcome · 147 controls',{exact:true}).isVisible());
+  await tab.playwright.getByRole('button',{name:'Play paired recordings',exact:true}).click();
+  await tab.playwright.getByRole('status').filter({hasText:/1\.\d{2}s/}).waitFor({state:'visible',timeoutMs:12000});
+  await tab.playwright.getByRole('button',{name:'Pause paired recordings',exact:true}).click();
+  let videos=await media();
+  check('Paired videos advance and pause within one 20 Hz frame',videos.every(v=>v.paused&&v.time>=.8)&&Math.abs(videos[0].time-videos[1].time)<=.05,videos);
+  const slider=tab.playwright.getByRole('slider',{name:'Shared playback time',exact:true});
+  await slider.press('End');
+  videos=await media();
+  check('Unequal-length recordings hold real final frames',Math.abs(videos[0].time-9.95)<.02&&Math.abs(videos[1].time-7.30)<.02,videos);
+  await tab.playwright.getByLabel('Right comparison method',{exact:true}).selectOption('dqn_seed_1');
+  check('DQN completion proxy is distinct from native task success',await tab.playwright.getByText('2/2',{exact:true}).isVisible());
+  await tab.playwright.getByRole('button',{name:'Play paired recordings',exact:true}).click();
+  await tab.playwright.getByRole('button',{name:'Pause paired recordings',exact:true}).click();
+  await tab.playwright.getByLabel('DISTURBANCE',{exact:true}).selectOption('grasp_disruption');
+  await tab.playwright.getByRole('heading',{name:'Recovering after a dropped grasp',exact:true}).waitFor({state:'visible'});
+  check('Family filter selects the genuine second scenario',await tab.playwright.getByText('Recorded outcome · 159 controls',{exact:true}).isVisible());
+  await tab.playwright.getByLabel('SEVERITY',{exact:true}).selectOption('high');
+  check('Incompatible filters show an honest empty state',await tab.playwright.getByRole('button',{name:'Reset filters',exact:true}).isVisible());
+  await tab.playwright.getByRole('button',{name:'Reset filters',exact:true}).click();
+  await tab.playwright.getByRole('combobox',{name:/RECORDED SCENARIO/}).selectOption('core-70000-source_impulse-high');
+  await tab.playwright.getByRole('heading',{name:'A retry finishes the stack',exact:true}).waitFor({state:'visible'});
+  await tab.playwright.getByText('Inspect recorded events',{exact:false}).click();
+  check('Event list exposes retrospective evaluator labels',await tab.playwright.getByRole('button',{name:/Grasp failure onset/}).isVisible());
+  await tab.playwright.getByRole('button',{name:/Grasp failure onset/}).click();
+  videos=await media();
+  check('Evaluator frame 41 seeks both source videos to 2.00s',videos.every(v=>Math.abs(v.time-2)<.02),videos);
+  await tab.playwright.getByRole('button',{name:'Watch the 60s demo',exact:true}).click();
+  await tab.playwright.getByRole('dialog').waitFor({state:'visible'});
+  check('Demo has accessible captions and transcript',await tab.playwright.getByRole('link',{name:'Read the transcript',exact:true}).isVisible()&&await tab.playwright.locator('dialog track[kind="captions"]').count()===1);
+  await tab.playwright.getByRole('button',{name:'Close demo',exact:true}).click();
+  const overflow=await tab.playwright.evaluate(()=>({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,language:document.documentElement.lang,labels:Array.from(document.querySelectorAll('select,input')).every(e=>e.labels.length>0)}));
+  check('Controls have labels and the desktop layout fits its viewport',overflow.scroll<=overflow.width&&overflow.labels&&overflow.language==='en',overflow);
+  return {status:'passed',checks:results};
+}

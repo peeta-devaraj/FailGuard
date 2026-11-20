@@ -1,0 +1,234 @@
+{
+  "selection": "First controlled attempt for each primitive/task outcome when available, first failed unprotected episode, and first incomplete primitive attempt",
+  "recordings": [
+    {
+      "source": "experiments/recovery/m7-development-v2/confirmed_failure-realign-source_impulse-40000",
+      "recording": "experiments/recovery/m7-recordings-v1/0/rollout.mp4",
+      "success": true,
+      "primitive": "realign",
+      "frames": 178,
+      "trace_exact": true,
+      "primitive_outcomes": [
+        {
+          "name": "realign",
+          "start_step": 59,
+          "trigger": "confirmed_failure",
+          "duration": 16,
+          "stage": "realign",
+          "stage_controls": 16,
+          "height": 0.1774981901049614,
+          "start_tcp": [
+            0.05883733928203583,
+            0.11903166025876999,
+            0.0774981901049614
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 58
+            }
+          },
+          "index": 0,
+          "intervention_index": 1,
+          "end_step": 75,
+          "primitive_completed": true,
+          "reason": "retracted_open",
+          "return_to_policy": true,
+          "cost": 0.066,
+          "evaluator_grasped_at_end": false,
+          "evaluator_task_success_at_end": false
+        }
+      ]
+    },
+    {
+      "source": "experiments/recovery/m7-development-v2/confirmed_failure-realign-grasp_disruption-40029",
+      "recording": "experiments/recovery/m7-recordings-v1/1/rollout.mp4",
+      "success": false,
+      "primitive": "realign",
+      "frames": 200,
+      "trace_exact": true,
+      "primitive_outcomes": [
+        {
+          "name": "realign",
+          "start_step": 58,
+          "trigger": "confirmed_failure",
+          "duration": 16,
+          "stage": "realign",
+          "stage_controls": 16,
+          "height": 0.18485724776983262,
+          "start_tcp": [
+            0.09475059062242508,
+            -0.033179059624671936,
+            0.08485724776983261
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 58
+            }
+          },
+          "index": 0,
+          "intervention_index": 1,
+          "end_step": 74,
+          "primitive_completed": true,
+          "reason": "retracted_open",
+          "return_to_policy": true,
+          "cost": 0.066,
+          "evaluator_grasped_at_end": false,
+          "evaluator_task_success_at_end": false
+        }
+      ]
+    },
+    {
+      "source": "experiments/recovery/m7-development-v2/confirmed_failure-regrasp-source_impulse-40000",
+      "recording": "experiments/recovery/m7-recordings-v1/2/rollout.mp4",
+      "success": true,
+      "primitive": "regrasp",
+      "frames": 163,
+      "trace_exact": true,
+      "primitive_outcomes": [
+        {
+          "name": "regrasp",
+          "start_step": 59,
+          "trigger": "confirmed_failure",
+          "duration": 58,
+          "stage": "lift",
+          "stage_controls": 10,
+          "height": 0.1774981901049614,
+          "start_tcp": [
+            0.05883733928203583,
+            0.11903166025876999,
+            0.0774981901049614
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 58
+            }
+          },
+          "index": 0,
+          "intervention_index": 1,
+          "end_step": 117,
+          "primitive_completed": true,
+          "reason": "observed_lift_proxy",
+          "return_to_policy": true,
+          "cost": 0.10800000000000001,
+          "evaluator_grasped_at_end": true,
+          "evaluator_task_success_at_end": false
+        }
+      ]
+    },
+    {
+      "source": "experiments/recovery/m7-development-v2/confirmed_failure-no_recovery-source_impulse-40000",
+      "recording": "experiments/recovery/m7-recordings-v1/3/rollout.mp4",
+      "success": false,
+      "primitive": null,
+      "frames": 200,
+      "trace_exact": true,
+      "primitive_outcomes": []
+    },
+    {
+      "source": "experiments/recovery/m7-development-v2/confirmed_failure-regrasp-grasp_disruption-40029",
+      "recording": "experiments/recovery/m7-recordings-v1/4/rollout.mp4",
+      "success": true,
+      "primitive": "regrasp",
+      "frames": 141,
+      "trace_exact": true,
+      "primitive_outcomes": [
+        {
+          "name": "regrasp",
+          "start_step": 58,
+          "trigger": "confirmed_failure",
+          "duration": 40,
+          "stage": "descend",
+          "stage_controls": 12,
+          "height": 0.18485724776983262,
+          "start_tcp": [
+            0.09475059062242508,
+            -0.033179059624671936,
+            0.08485724776983261
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 58
+            }
+          },
+          "index": 0,
+          "intervention_index": 1,
+          "end_step": 98,
+          "primitive_completed": false,
+          "reason": "stage_failed_descend",
+          "return_to_policy": true,
+          "cost": 0.09,
+          "evaluator_grasped_at_end": false,
+          "evaluator_task_success_at_end": false
+        }
+      ]
+    }
+  ]
+}

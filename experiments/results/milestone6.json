@@ -1,0 +1,2256 @@
+{
+  "status": "implemented_and_verified",
+  "scope": "FG-032 through FG-035 only",
+  "detector": {
+    "detector": "experiments/detection/m6-v1-calibration/detector.json",
+    "sha256": "39a0f1cdc3996f33b0147f5895fbdb6c2ba8b45bfef4f3ce5505ce16e90c5c1f",
+    "evaluation": "experiments/detection/m6-v1-test"
+  },
+  "calibration": {
+    "validation_episodes": 175,
+    "pool_episodes": 100,
+    "reference_episodes": 93,
+    "scales": {
+      "ensemble_score": 0.01976594739148011,
+      "volatility_score": 2.351535429685388,
+      "failure_classifier_score": 0.7889022827148438
+    },
+    "thresholds": {
+      "ensemble_score": 1.9143045213227383,
+      "volatility_score": 1.4308566165453613,
+      "failure_classifier_score": 1.208319557338762,
+      "combined": 1.9143045213227383
+    },
+    "reference_exceedance_episodes": {
+      "ensemble_score": 3,
+      "volatility_score": 3,
+      "failure_classifier_score": 3,
+      "combined": 3
+    }
+  },
+  "evaluation": {
+    "detector_sha256": "39a0f1cdc3996f33b0147f5895fbdb6c2ba8b45bfef4f3ce5505ce16e90c5c1f",
+    "detector_identity": "f19679ae822b255685ecf2b3a0a597d5c96fde85636892a5399f0885219a647a",
+    "populations": {
+      "core_v1": {
+        "episodes": 126,
+        "controls": 18414,
+        "detectors": {
+          "ensemble_score": {
+            "ranking": {
+              "auroc": 0.606721227784691,
+              "auprc": 0.2717121989908119,
+              "decisions": 6996,
+              "positive_decisions": 930,
+              "prevalence": 0.13293310463121785,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 18,
+                "defined": {
+                  "auroc": 200,
+                  "auprc": 200
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.563532054138784,
+                    0.662141431911623
+                  ],
+                  "auprc": [
+                    0.2081094721475474,
+                    0.3500778601140166
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 126,
+              "physical_episodes": 62,
+              "detected_episodes": 26,
+              "missed_episodes": 36,
+              "episode_sensitivity": 0.41935483870967744,
+              "timely_episode_sensitivity_h15": 0.4032258064516129,
+              "positive_decisions": 930,
+              "decision_sensitivity": 0.15376344086021507,
+              "clean_reference_episodes": 18,
+              "clean_reference_false_alarms": 9,
+              "clean_episode_false_alarm_rate": 0.5,
+              "all_clean_episodes": 18,
+              "all_clean_alert_rate": 0.5,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                2,
+                8,
+                15,
+                1,
+                2,
+                1,
+                1,
+                6,
+                11,
+                5,
+                2,
+                5,
+                18,
+                8,
+                14,
+                9,
+                1,
+                2,
+                4,
+                14,
+                5,
+                5,
+                8,
+                14,
+                6,
+                12
+              ],
+              "median_lead_steps": 5.5,
+              "median_lead_seconds": 0.275,
+              "post_onset_alerts": 419,
+              "pre_disturbance_alerts": 27,
+              "seed_cluster_bootstrap": {
+                "groups": 18,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 1000,
+                  "timely_episode_sensitivity_h15": 1000,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 1000
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.3684210526315789,
+                    0.4626865671641791
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.34545454545454546,
+                    0.44619402985074624
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.2777777777777778,
+                    0.7222222222222222
+                  ],
+                  "median_lead_steps": [
+                    2.0,
+                    8.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 126,
+              "physical_episodes": 62,
+              "detected_episodes": 19,
+              "missed_episodes": 43,
+              "episode_sensitivity": 0.3064516129032258,
+              "timely_episode_sensitivity_h15": 0.3064516129032258,
+              "positive_decisions": 930,
+              "decision_sensitivity": 0.0978494623655914,
+              "clean_reference_episodes": 18,
+              "clean_reference_false_alarms": 5,
+              "clean_episode_false_alarm_rate": 0.2777777777777778,
+              "all_clean_episodes": 18,
+              "all_clean_alert_rate": 0.2777777777777778,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                8,
+                5,
+                1,
+                2,
+                1,
+                6,
+                11,
+                2,
+                5,
+                6,
+                2,
+                9,
+                2,
+                2,
+                5,
+                8,
+                5,
+                6,
+                12
+              ],
+              "median_lead_steps": 5.0,
+              "median_lead_seconds": 0.25,
+              "post_onset_alerts": 378,
+              "pre_disturbance_alerts": 15,
+              "seed_cluster_bootstrap": {
+                "groups": 18,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 1000,
+                  "timely_episode_sensitivity_h15": 1000,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 1000
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.23330357142857144,
+                    0.3750452898550724
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.23330357142857144,
+                    0.3750452898550724
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.10972222222222229,
+                    0.5
+                  ],
+                  "median_lead_steps": [
+                    2.0,
+                    6.0
+                  ]
+                }
+              }
+            }
+          },
+          "volatility_score": {
+            "ranking": {
+              "auroc": 0.7764702076442289,
+              "auprc": 0.3578750099983007,
+              "decisions": 6996,
+              "positive_decisions": 930,
+              "prevalence": 0.13293310463121785,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 18,
+                "defined": {
+                  "auroc": 200,
+                  "auprc": 200
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.759016690788836,
+                    0.7917972437823982
+                  ],
+                  "auprc": [
+                    0.31860731373442674,
+                    0.3968672522700446
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 126,
+              "physical_episodes": 62,
+              "detected_episodes": 17,
+              "missed_episodes": 45,
+              "episode_sensitivity": 0.27419354838709675,
+              "timely_episode_sensitivity_h15": 0.25806451612903225,
+              "positive_decisions": 930,
+              "decision_sensitivity": 0.14731182795698924,
+              "clean_reference_episodes": 18,
+              "clean_reference_false_alarms": 9,
+              "clean_episode_false_alarm_rate": 0.5,
+              "all_clean_episodes": 18,
+              "all_clean_alert_rate": 0.5,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                9,
+                5,
+                9,
+                1,
+                9,
+                7,
+                13,
+                5,
+                4,
+                2,
+                1,
+                1,
+                12,
+                1,
+                13,
+                17,
+                6
+              ],
+              "median_lead_steps": 6.0,
+              "median_lead_seconds": 0.30000000000000004,
+              "post_onset_alerts": 115,
+              "pre_disturbance_alerts": 15,
+              "seed_cluster_bootstrap": {
+                "groups": 18,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 1000,
+                  "timely_episode_sensitivity_h15": 1000,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 1000
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.1864406779661017,
+                    0.3484848484848485
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.16666666666666666,
+                    0.3387096774193548
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.2777777777777778,
+                    0.7222222222222222
+                  ],
+                  "median_lead_steps": [
+                    2.9875000000000007,
+                    9.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 126,
+              "physical_episodes": 62,
+              "detected_episodes": 7,
+              "missed_episodes": 55,
+              "episode_sensitivity": 0.11290322580645161,
+              "timely_episode_sensitivity_h15": 0.0967741935483871,
+              "positive_decisions": 930,
+              "decision_sensitivity": 0.035483870967741936,
+              "clean_reference_episodes": 18,
+              "clean_reference_false_alarms": 0,
+              "clean_episode_false_alarm_rate": 0.0,
+              "all_clean_episodes": 18,
+              "all_clean_alert_rate": 0.0,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                3,
+                7,
+                13,
+                12,
+                1,
+                13,
+                17
+              ],
+              "median_lead_steps": 12.0,
+              "median_lead_seconds": 0.6000000000000001,
+              "post_onset_alerts": 83,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 18,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 1000,
+                  "timely_episode_sensitivity_h15": 1000,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 1000
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.04458264234383638,
+                    0.1875
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.03173363095238095,
+                    0.17245127436281857
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.0,
+                    0.0
+                  ],
+                  "median_lead_steps": [
+                    3.0,
+                    15.0
+                  ]
+                }
+              }
+            }
+          },
+          "failure_classifier_score": {
+            "ranking": {
+              "auroc": 0.8528672062509528,
+              "auprc": 0.4765778212244954,
+              "decisions": 6996,
+              "positive_decisions": 930,
+              "prevalence": 0.13293310463121785,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 18,
+                "defined": {
+                  "auroc": 200,
+                  "auprc": 200
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.8363973228134816,
+                    0.8707924091383173
+                  ],
+                  "auprc": [
+                    0.4056413713589885,
+                    0.5472020291604772
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 126,
+              "physical_episodes": 62,
+              "detected_episodes": 17,
+              "missed_episodes": 45,
+              "episode_sensitivity": 0.27419354838709675,
+              "timely_episode_sensitivity_h15": 0.20967741935483872,
+              "positive_decisions": 930,
+              "decision_sensitivity": 0.3021505376344086,
+              "clean_reference_episodes": 18,
+              "clean_reference_false_alarms": 9,
+              "clean_episode_false_alarm_rate": 0.5,
+              "all_clean_episodes": 18,
+              "all_clean_alert_rate": 0.5,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                12,
+                9,
+                9,
+                18,
+                5,
+                12,
+                13,
+                18,
+                13,
+                18,
+                11,
+                9,
+                1,
+                14,
+                11,
+                9,
+                17
+              ],
+              "median_lead_steps": 12.0,
+              "median_lead_seconds": 0.6000000000000001,
+              "post_onset_alerts": 159,
+              "pre_disturbance_alerts": 27,
+              "seed_cluster_bootstrap": {
+                "groups": 18,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 1000,
+                  "timely_episode_sensitivity_h15": 1000,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 1000
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.18025515600211528,
+                    0.36507936507936506
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.11475409836065574,
+                    0.31252332089552237
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.2777777777777778,
+                    0.7222222222222222
+                  ],
+                  "median_lead_steps": [
+                    9.0,
+                    14.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 126,
+              "physical_episodes": 62,
+              "detected_episodes": 9,
+              "missed_episodes": 53,
+              "episode_sensitivity": 0.14516129032258066,
+              "timely_episode_sensitivity_h15": 0.14516129032258066,
+              "positive_decisions": 930,
+              "decision_sensitivity": 0.04086021505376344,
+              "clean_reference_episodes": 18,
+              "clean_reference_false_alarms": 0,
+              "clean_episode_false_alarm_rate": 0.0,
+              "all_clean_episodes": 18,
+              "all_clean_alert_rate": 0.0,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                4,
+                13,
+                9,
+                13,
+                10,
+                6,
+                10,
+                9,
+                5
+              ],
+              "median_lead_steps": 9.0,
+              "median_lead_seconds": 0.45,
+              "post_onset_alerts": 0,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 18,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 1000,
+                  "timely_episode_sensitivity_h15": 1000,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 1000
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.0634672619047619,
+                    0.2318840579710145
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0634672619047619,
+                    0.2318840579710145
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.0,
+                    0.0
+                  ],
+                  "median_lead_steps": [
+                    5.0,
+                    11.5
+                  ]
+                }
+              }
+            }
+          },
+          "combined": {
+            "ranking": {
+              "auroc": 0.836589806040366,
+              "auprc": 0.4595803276320283,
+              "decisions": 6996,
+              "positive_decisions": 930,
+              "prevalence": 0.13293310463121785,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 18,
+                "defined": {
+                  "auroc": 200,
+                  "auprc": 200
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.8149702306123966,
+                    0.8583660745504106
+                  ],
+                  "auprc": [
+                    0.3825273763113815,
+                    0.5388029407319005
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 126,
+              "physical_episodes": 62,
+              "detected_episodes": 26,
+              "missed_episodes": 36,
+              "episode_sensitivity": 0.41935483870967744,
+              "timely_episode_sensitivity_h15": 0.3225806451612903,
+              "positive_decisions": 930,
+              "decision_sensitivity": 0.45376344086021503,
+              "clean_reference_episodes": 18,
+              "clean_reference_false_alarms": 15,
+              "clean_episode_false_alarm_rate": 0.8333333333333334,
+              "all_clean_episodes": 18,
+              "all_clean_alert_rate": 0.8333333333333334,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                9,
+                12,
+                15,
+                9,
+                2,
+                9,
+                1,
+                9,
+                18,
+                5,
+                7,
+                13,
+                18,
+                18,
+                14,
+                18,
+                1,
+                2,
+                12,
+                14,
+                13,
+                5,
+                17,
+                14,
+                9,
+                17
+              ],
+              "median_lead_steps": 12.0,
+              "median_lead_seconds": 0.6000000000000001,
+              "post_onset_alerts": 420,
+              "pre_disturbance_alerts": 45,
+              "seed_cluster_bootstrap": {
+                "groups": 18,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 1000,
+                  "timely_episode_sensitivity_h15": 1000,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 1000
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.3684210526315789,
+                    0.4626865671641791
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.23726502311248074,
+                    0.390625
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.6666666666666666,
+                    1.0
+                  ],
+                  "median_lead_steps": [
+                    9.0,
+                    14.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 126,
+              "physical_episodes": 62,
+              "detected_episodes": 20,
+              "missed_episodes": 42,
+              "episode_sensitivity": 0.3225806451612903,
+              "timely_episode_sensitivity_h15": 0.3225806451612903,
+              "positive_decisions": 930,
+              "decision_sensitivity": 0.0989247311827957,
+              "clean_reference_episodes": 18,
+              "clean_reference_false_alarms": 5,
+              "clean_episode_false_alarm_rate": 0.2777777777777778,
+              "all_clean_episodes": 18,
+              "all_clean_alert_rate": 0.2777777777777778,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                8,
+                5,
+                1,
+                2,
+                1,
+                6,
+                11,
+                2,
+                5,
+                6,
+                2,
+                9,
+                2,
+                6,
+                2,
+                5,
+                8,
+                5,
+                6,
+                12
+              ],
+              "median_lead_steps": 5.0,
+              "median_lead_seconds": 0.25,
+              "post_onset_alerts": 378,
+              "pre_disturbance_alerts": 15,
+              "seed_cluster_bootstrap": {
+                "groups": 18,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 1000,
+                  "timely_episode_sensitivity_h15": 1000,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 1000
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.24989754098360656,
+                    0.3968312324929972
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.24989754098360656,
+                    0.3968312324929972
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.10972222222222229,
+                    0.5
+                  ],
+                  "median_lead_steps": [
+                    2.0,
+                    6.0
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "nominal_supplement": {
+        "episodes": 100,
+        "controls": 9397,
+        "detectors": {
+          "ensemble_score": {
+            "ranking": {
+              "auroc": 0.7585009325066787,
+              "auprc": 0.3526222857924828,
+              "decisions": 6673,
+              "positive_decisions": 60,
+              "prevalence": 0.008991458114790948,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 100,
+                "defined": {
+                  "auroc": 197,
+                  "auprc": 197
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.5190987739339051,
+                    0.9891287572902646
+                  ],
+                  "auprc": [
+                    0.14945163243921003,
+                    0.8634777994599191
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 100,
+              "physical_episodes": 4,
+              "detected_episodes": 4,
+              "missed_episodes": 0,
+              "episode_sensitivity": 1.0,
+              "timely_episode_sensitivity_h15": 1.0,
+              "positive_decisions": 60,
+              "decision_sensitivity": 0.48333333333333334,
+              "clean_reference_episodes": 96,
+              "clean_reference_false_alarms": 40,
+              "clean_episode_false_alarm_rate": 0.4166666666666667,
+              "all_clean_episodes": 100,
+              "all_clean_alert_rate": 0.44,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                23,
+                57,
+                122,
+                34
+              ],
+              "median_lead_steps": 45.5,
+              "median_lead_seconds": 2.275,
+              "post_onset_alerts": 23,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 100,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 980,
+                  "timely_episode_sensitivity_h15": 980,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 980
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    1.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    1.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.3157894736842105,
+                    0.5151593252108716
+                  ],
+                  "median_lead_steps": [
+                    23.0,
+                    122.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 100,
+              "physical_episodes": 4,
+              "detected_episodes": 4,
+              "missed_episodes": 0,
+              "episode_sensitivity": 1.0,
+              "timely_episode_sensitivity_h15": 1.0,
+              "positive_decisions": 60,
+              "decision_sensitivity": 0.36666666666666664,
+              "clean_reference_episodes": 96,
+              "clean_reference_false_alarms": 1,
+              "clean_episode_false_alarm_rate": 0.010416666666666666,
+              "all_clean_episodes": 100,
+              "all_clean_alert_rate": 0.05,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                21,
+                49,
+                43,
+                32
+              ],
+              "median_lead_steps": 37.5,
+              "median_lead_seconds": 1.875,
+              "post_onset_alerts": 21,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 100,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 980,
+                  "timely_episode_sensitivity_h15": 980,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 980
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    1.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    1.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.0,
+                    0.0328035792709704
+                  ],
+                  "median_lead_steps": [
+                    21.0,
+                    49.0
+                  ]
+                }
+              }
+            }
+          },
+          "volatility_score": {
+            "ranking": {
+              "auroc": 0.7416805282524321,
+              "auprc": 0.2552621189273343,
+              "decisions": 6673,
+              "positive_decisions": 60,
+              "prevalence": 0.008991458114790948,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 100,
+                "defined": {
+                  "auroc": 197,
+                  "auprc": 197
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.575194342607862,
+                    0.9654000680137499
+                  ],
+                  "auprc": [
+                    0.005430738963029248,
+                    0.7917150880798969
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 100,
+              "physical_episodes": 4,
+              "detected_episodes": 2,
+              "missed_episodes": 2,
+              "episode_sensitivity": 0.5,
+              "timely_episode_sensitivity_h15": 0.25,
+              "positive_decisions": 60,
+              "decision_sensitivity": 0.26666666666666666,
+              "clean_reference_episodes": 96,
+              "clean_reference_false_alarms": 36,
+              "clean_episode_false_alarm_rate": 0.375,
+              "all_clean_episodes": 100,
+              "all_clean_alert_rate": 0.4,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                1,
+                56
+              ],
+              "median_lead_steps": 28.5,
+              "median_lead_seconds": 1.425,
+              "post_onset_alerts": 19,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 100,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 980,
+                  "timely_episode_sensitivity_h15": 980,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 856
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.28257472826086955,
+                    0.46938775510204084
+                  ],
+                  "median_lead_steps": [
+                    1.0,
+                    56.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 100,
+              "physical_episodes": 4,
+              "detected_episodes": 1,
+              "missed_episodes": 3,
+              "episode_sensitivity": 0.25,
+              "timely_episode_sensitivity_h15": 0.25,
+              "positive_decisions": 60,
+              "decision_sensitivity": 0.25,
+              "clean_reference_episodes": 96,
+              "clean_reference_false_alarms": 4,
+              "clean_episode_false_alarm_rate": 0.041666666666666664,
+              "all_clean_episodes": 100,
+              "all_clean_alert_rate": 0.08,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                48
+              ],
+              "median_lead_steps": 48.0,
+              "median_lead_seconds": 2.4000000000000004,
+              "post_onset_alerts": 14,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 100,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 980,
+                  "timely_episode_sensitivity_h15": 980,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 619
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.01020408163265306,
+                    0.09183673469387756
+                  ],
+                  "median_lead_steps": [
+                    48.0,
+                    48.0
+                  ]
+                }
+              }
+            }
+          },
+          "failure_classifier_score": {
+            "ranking": {
+              "auroc": 0.6734563234033973,
+              "auprc": 0.07346221055771016,
+              "decisions": 6673,
+              "positive_decisions": 60,
+              "prevalence": 0.008991458114790948,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 100,
+                "defined": {
+                  "auroc": 197,
+                  "auprc": 197
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.43601452077109,
+                    0.9296850643985333
+                  ],
+                  "auprc": [
+                    0.003424315876421221,
+                    0.5154854414077686
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 100,
+              "physical_episodes": 4,
+              "detected_episodes": 2,
+              "missed_episodes": 2,
+              "episode_sensitivity": 0.5,
+              "timely_episode_sensitivity_h15": 0.5,
+              "positive_decisions": 60,
+              "decision_sensitivity": 0.26666666666666666,
+              "clean_reference_episodes": 96,
+              "clean_reference_false_alarms": 39,
+              "clean_episode_false_alarm_rate": 0.40625,
+              "all_clean_episodes": 100,
+              "all_clean_alert_rate": 0.42,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                14,
+                2
+              ],
+              "median_lead_steps": 8.0,
+              "median_lead_seconds": 0.4,
+              "post_onset_alerts": 10,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 100,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 980,
+                  "timely_episode_sensitivity_h15": 980,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 872
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.31176421682740274,
+                    0.4948479641778611
+                  ],
+                  "median_lead_steps": [
+                    2.0,
+                    14.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 100,
+              "physical_episodes": 4,
+              "detected_episodes": 1,
+              "missed_episodes": 3,
+              "episode_sensitivity": 0.25,
+              "timely_episode_sensitivity_h15": 0.25,
+              "positive_decisions": 60,
+              "decision_sensitivity": 0.06666666666666667,
+              "clean_reference_episodes": 96,
+              "clean_reference_false_alarms": 2,
+              "clean_episode_false_alarm_rate": 0.020833333333333332,
+              "all_clean_episodes": 100,
+              "all_clean_alert_rate": 0.03,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                8
+              ],
+              "median_lead_steps": 8.0,
+              "median_lead_seconds": 0.4,
+              "post_onset_alerts": 0,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 100,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 980,
+                  "timely_episode_sensitivity_h15": 980,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 619
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.0,
+                    0.05263157894736842
+                  ],
+                  "median_lead_steps": [
+                    8.0,
+                    8.0
+                  ]
+                }
+              }
+            }
+          },
+          "combined": {
+            "ranking": {
+              "auroc": 0.7968294772922022,
+              "auprc": 0.3456937944739482,
+              "decisions": 6673,
+              "positive_decisions": 60,
+              "prevalence": 0.008991458114790948,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 100,
+                "defined": {
+                  "auroc": 197,
+                  "auprc": 197
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.6592760847860516,
+                    0.9682045760430684
+                  ],
+                  "auprc": [
+                    0.14513437815697752,
+                    0.8577206399686815
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 100,
+              "physical_episodes": 4,
+              "detected_episodes": 4,
+              "missed_episodes": 0,
+              "episode_sensitivity": 1.0,
+              "timely_episode_sensitivity_h15": 0.75,
+              "positive_decisions": 60,
+              "decision_sensitivity": 0.5166666666666667,
+              "clean_reference_episodes": 96,
+              "clean_reference_false_alarms": 74,
+              "clean_episode_false_alarm_rate": 0.7708333333333334,
+              "all_clean_episodes": 100,
+              "all_clean_alert_rate": 0.78,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                23,
+                57,
+                122,
+                34
+              ],
+              "median_lead_steps": 45.5,
+              "median_lead_seconds": 2.275,
+              "post_onset_alerts": 23,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 100,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 980,
+                  "timely_episode_sensitivity_h15": 980,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 980
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    1.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.6808510638297872,
+                    0.8511030235162373
+                  ],
+                  "median_lead_steps": [
+                    23.0,
+                    122.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 100,
+              "physical_episodes": 4,
+              "detected_episodes": 4,
+              "missed_episodes": 0,
+              "episode_sensitivity": 1.0,
+              "timely_episode_sensitivity_h15": 1.0,
+              "positive_decisions": 60,
+              "decision_sensitivity": 0.36666666666666664,
+              "clean_reference_episodes": 96,
+              "clean_reference_false_alarms": 1,
+              "clean_episode_false_alarm_rate": 0.010416666666666666,
+              "all_clean_episodes": 100,
+              "all_clean_alert_rate": 0.05,
+              "timeout_only_episodes": 0,
+              "timeout_only_alert_rate": null,
+              "placement_episodes": 0,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                21,
+                49,
+                43,
+                32
+              ],
+              "median_lead_steps": 37.5,
+              "median_lead_seconds": 1.875,
+              "post_onset_alerts": 21,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 100,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 980,
+                  "timely_episode_sensitivity_h15": 980,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 980
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    1.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    1.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.0,
+                    0.0328035792709704
+                  ],
+                  "median_lead_steps": [
+                    21.0,
+                    49.0
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "geometry_stress": {
+        "episodes": 20,
+        "controls": 2303,
+        "detectors": {
+          "ensemble_score": {
+            "ranking": {
+              "auroc": 0.5453876319758674,
+              "auprc": 0.07419707209324808,
+              "decisions": 1180,
+              "positive_decisions": 75,
+              "prevalence": 0.0635593220338983,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 20,
+                "defined": {
+                  "auroc": 200,
+                  "auprc": 200
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.34826825586210297,
+                    0.8059688484925663
+                  ],
+                  "auprc": [
+                    0.01661284740575542,
+                    0.6569648740897348
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 20,
+              "physical_episodes": 5,
+              "detected_episodes": 5,
+              "missed_episodes": 0,
+              "episode_sensitivity": 1.0,
+              "timely_episode_sensitivity_h15": 1.0,
+              "positive_decisions": 75,
+              "decision_sensitivity": 0.3333333333333333,
+              "clean_reference_episodes": 14,
+              "clean_reference_false_alarms": 9,
+              "clean_episode_false_alarm_rate": 0.6428571428571429,
+              "all_clean_episodes": 20,
+              "all_clean_alert_rate": 0.75,
+              "timeout_only_episodes": 1,
+              "timeout_only_alert_rate": 1.0,
+              "placement_episodes": 1,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                48,
+                10,
+                3,
+                49,
+                3
+              ],
+              "median_lead_steps": 10.0,
+              "median_lead_seconds": 0.5,
+              "post_onset_alerts": 29,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 20,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 996,
+                  "timely_episode_sensitivity_h15": 996,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 996
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    1.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    1.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.38461538461538464,
+                    0.9166666666666666
+                  ],
+                  "median_lead_steps": [
+                    3.0,
+                    49.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 20,
+              "physical_episodes": 5,
+              "detected_episodes": 2,
+              "missed_episodes": 3,
+              "episode_sensitivity": 0.4,
+              "timely_episode_sensitivity_h15": 0.4,
+              "positive_decisions": 75,
+              "decision_sensitivity": 0.2,
+              "clean_reference_episodes": 14,
+              "clean_reference_false_alarms": 1,
+              "clean_episode_false_alarm_rate": 0.07142857142857142,
+              "all_clean_episodes": 20,
+              "all_clean_alert_rate": 0.35,
+              "timeout_only_episodes": 1,
+              "timeout_only_alert_rate": 1.0,
+              "placement_episodes": 1,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                13,
+                10
+              ],
+              "median_lead_steps": 11.5,
+              "median_lead_seconds": 0.5750000000000001,
+              "post_onset_alerts": 29,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 20,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 996,
+                  "timely_episode_sensitivity_h15": 996,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 883
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.0,
+                    0.23566176470588202
+                  ],
+                  "median_lead_steps": [
+                    10.0,
+                    13.0
+                  ]
+                }
+              }
+            }
+          },
+          "volatility_score": {
+            "ranking": {
+              "auroc": 0.6699366515837104,
+              "auprc": 0.10611471086338932,
+              "decisions": 1180,
+              "positive_decisions": 75,
+              "prevalence": 0.0635593220338983,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 20,
+                "defined": {
+                  "auroc": 200,
+                  "auprc": 200
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.5257841618991163,
+                    0.774495252605175
+                  ],
+                  "auprc": [
+                    0.03277792585529008,
+                    0.21390841941173439
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 20,
+              "physical_episodes": 5,
+              "detected_episodes": 1,
+              "missed_episodes": 4,
+              "episode_sensitivity": 0.2,
+              "timely_episode_sensitivity_h15": 0.2,
+              "positive_decisions": 75,
+              "decision_sensitivity": 0.06666666666666667,
+              "clean_reference_episodes": 14,
+              "clean_reference_false_alarms": 7,
+              "clean_episode_false_alarm_rate": 0.5,
+              "all_clean_episodes": 20,
+              "all_clean_alert_rate": 0.55,
+              "timeout_only_episodes": 1,
+              "timeout_only_alert_rate": 0.0,
+              "placement_episodes": 1,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                6
+              ],
+              "median_lead_steps": 6.0,
+              "median_lead_seconds": 0.30000000000000004,
+              "post_onset_alerts": 12,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 20,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 996,
+                  "timely_episode_sensitivity_h15": 996,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 625
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.0,
+                    0.6666666666666666
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0,
+                    0.6666666666666666
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.2303571428571429,
+                    0.7777777777777778
+                  ],
+                  "median_lead_steps": [
+                    6.0,
+                    6.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 20,
+              "physical_episodes": 5,
+              "detected_episodes": 0,
+              "missed_episodes": 5,
+              "episode_sensitivity": 0.0,
+              "timely_episode_sensitivity_h15": 0.0,
+              "positive_decisions": 75,
+              "decision_sensitivity": 0.0,
+              "clean_reference_episodes": 14,
+              "clean_reference_false_alarms": 0,
+              "clean_episode_false_alarm_rate": 0.0,
+              "all_clean_episodes": 20,
+              "all_clean_alert_rate": 0.2,
+              "timeout_only_episodes": 1,
+              "timeout_only_alert_rate": 0.0,
+              "placement_episodes": 1,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [],
+              "median_lead_steps": null,
+              "median_lead_seconds": null,
+              "post_onset_alerts": 13,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 20,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 996,
+                  "timely_episode_sensitivity_h15": 996,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 0
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.0,
+                    0.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0,
+                    0.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.0,
+                    0.0
+                  ],
+                  "median_lead_steps": null
+                }
+              }
+            }
+          },
+          "failure_classifier_score": {
+            "ranking": {
+              "auroc": 0.5808868778280543,
+              "auprc": 0.07798280875040628,
+              "decisions": 1180,
+              "positive_decisions": 75,
+              "prevalence": 0.0635593220338983,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 20,
+                "defined": {
+                  "auroc": 200,
+                  "auprc": 200
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.4365861573151671,
+                    0.7555264520747353
+                  ],
+                  "auprc": [
+                    0.025862595003272305,
+                    0.24572470721686138
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 20,
+              "physical_episodes": 5,
+              "detected_episodes": 4,
+              "missed_episodes": 1,
+              "episode_sensitivity": 0.8,
+              "timely_episode_sensitivity_h15": 0.6,
+              "positive_decisions": 75,
+              "decision_sensitivity": 0.08,
+              "clean_reference_episodes": 14,
+              "clean_reference_false_alarms": 7,
+              "clean_episode_false_alarm_rate": 0.5,
+              "all_clean_episodes": 20,
+              "all_clean_alert_rate": 0.65,
+              "timeout_only_episodes": 1,
+              "timeout_only_alert_rate": 1.0,
+              "placement_episodes": 1,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                48,
+                3,
+                1,
+                2
+              ],
+              "median_lead_steps": 2.5,
+              "median_lead_seconds": 0.125,
+              "post_onset_alerts": 11,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 20,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 996,
+                  "timely_episode_sensitivity_h15": 996,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 989
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.3333333333333333,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.25,
+                    0.7694444444444443
+                  ],
+                  "median_lead_steps": [
+                    1.0,
+                    48.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 20,
+              "physical_episodes": 5,
+              "detected_episodes": 0,
+              "missed_episodes": 5,
+              "episode_sensitivity": 0.0,
+              "timely_episode_sensitivity_h15": 0.0,
+              "positive_decisions": 75,
+              "decision_sensitivity": 0.0,
+              "clean_reference_episodes": 14,
+              "clean_reference_false_alarms": 1,
+              "clean_episode_false_alarm_rate": 0.07142857142857142,
+              "all_clean_episodes": 20,
+              "all_clean_alert_rate": 0.1,
+              "timeout_only_episodes": 1,
+              "timeout_only_alert_rate": 0.0,
+              "placement_episodes": 1,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [],
+              "median_lead_steps": null,
+              "median_lead_seconds": null,
+              "post_onset_alerts": 1,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 20,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 996,
+                  "timely_episode_sensitivity_h15": 996,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 0
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.0,
+                    0.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0,
+                    0.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.0,
+                    0.23076923076923078
+                  ],
+                  "median_lead_steps": null
+                }
+              }
+            }
+          },
+          "combined": {
+            "ranking": {
+              "auroc": 0.5991312217194571,
+              "auprc": 0.07951697449759915,
+              "decisions": 1180,
+              "positive_decisions": 75,
+              "prevalence": 0.0635593220338983,
+              "seed_cluster_bootstrap": {
+                "requested": 200,
+                "groups": 20,
+                "defined": {
+                  "auroc": 200,
+                  "auprc": 200
+                },
+                "percentile_95": {
+                  "auroc": [
+                    0.3797589631499793,
+                    0.808971779192787
+                  ],
+                  "auprc": [
+                    0.019334115873197374,
+                    0.6454317030823453
+                  ]
+                }
+              }
+            },
+            "fixed": {
+              "episodes": 20,
+              "physical_episodes": 5,
+              "detected_episodes": 5,
+              "missed_episodes": 0,
+              "episode_sensitivity": 1.0,
+              "timely_episode_sensitivity_h15": 1.0,
+              "positive_decisions": 75,
+              "decision_sensitivity": 0.4266666666666667,
+              "clean_reference_episodes": 14,
+              "clean_reference_false_alarms": 14,
+              "clean_episode_false_alarm_rate": 1.0,
+              "all_clean_episodes": 20,
+              "all_clean_alert_rate": 1.0,
+              "timeout_only_episodes": 1,
+              "timeout_only_alert_rate": 1.0,
+              "placement_episodes": 1,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                48,
+                10,
+                3,
+                3,
+                3
+              ],
+              "median_lead_steps": 3.0,
+              "median_lead_seconds": 0.15000000000000002,
+              "post_onset_alerts": 30,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 20,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 996,
+                  "timely_episode_sensitivity_h15": 996,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 996
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    1.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    1.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    1.0,
+                    1.0
+                  ],
+                  "median_lead_steps": [
+                    3.0,
+                    48.0
+                  ]
+                }
+              }
+            },
+            "calibrated": {
+              "episodes": 20,
+              "physical_episodes": 5,
+              "detected_episodes": 2,
+              "missed_episodes": 3,
+              "episode_sensitivity": 0.4,
+              "timely_episode_sensitivity_h15": 0.4,
+              "positive_decisions": 75,
+              "decision_sensitivity": 0.2,
+              "clean_reference_episodes": 14,
+              "clean_reference_false_alarms": 1,
+              "clean_episode_false_alarm_rate": 0.07142857142857142,
+              "all_clean_episodes": 20,
+              "all_clean_alert_rate": 0.35,
+              "timeout_only_episodes": 1,
+              "timeout_only_alert_rate": 1.0,
+              "placement_episodes": 1,
+              "unreached_disturbance_episodes": 0,
+              "lead_steps_detected_only": [
+                13,
+                10
+              ],
+              "median_lead_steps": 11.5,
+              "median_lead_seconds": 0.5750000000000001,
+              "post_onset_alerts": 29,
+              "pre_disturbance_alerts": 0,
+              "seed_cluster_bootstrap": {
+                "groups": 20,
+                "requested": 1000,
+                "defined": {
+                  "episode_sensitivity": 996,
+                  "timely_episode_sensitivity_h15": 996,
+                  "clean_episode_false_alarm_rate": 1000,
+                  "median_lead_steps": 883
+                },
+                "percentile_95": {
+                  "episode_sensitivity": [
+                    0.0,
+                    1.0
+                  ],
+                  "timely_episode_sensitivity_h15": [
+                    0.0,
+                    1.0
+                  ],
+                  "clean_episode_false_alarm_rate": [
+                    0.0,
+                    0.23566176470588202
+                  ],
+                  "median_lead_steps": [
+                    10.0,
+                    13.0
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "partition": "test",
+    "definitions": {
+      "ranking": "Common valid H15 rows at t>=9, AP is average precision",
+      "episode_sensitivity": "At least one emitted alert after disturbance onset and strictly before first physical event; all physical episodes in denominator",
+      "timely": "Emitted alert also within 15 controls before first onset",
+      "decision_sensitivity": "Positive H15 rows exceeding threshold, before cooldown suppression",
+      "false_alarm": "Any emitted alert over full successful event-free no-disturbance episode",
+      "all_clean_alert_rate": "Includes clean physical failures and timeout-only outcomes; not a false-alarm estimate",
+      "lead": "First post-disturbance pre-onset emitted alert; misses retained separately; seconds = controls*0.05",
+      "uncertainty": "Resample whole environment seeds with matched conditions and overlapping windows retained; undefined draws counted"
+    },
+    "limits": [
+      "No physical recovery or causal-effect claim",
+      "Operational placement deadlines can precede eventual success",
+      "Calibration reference selection conditions on success and event absence",
+      "Nominal/geometry positives and placement coverage are sparse; no shift guarantee",
+      "Percentile intervals can degenerate at zero observed events; do not imply zero population risk"
+    ],
+    "status": "passed",
+    "scores_sha256": "3dcd91f09453608045a801393f965f8ee454226dbf79d5df34ad01f911fddeeb",
+    "episode_records_sha256": "f655781ca61742b09897bb6b91e777e2d227d14891726ea24a080df6ef0179ba"
+  },
+  "verification": {
+    "status": "passed",
+    "mode": "component_completion_after_checker_fix",
+    "full_script_runs": 1,
+    "full_script_succeeded": false,
+    "initial_full_script_receipt": "experiments/results/milestone6-verification-initial.json",
+    "tests": {
+      "skipped": 0,
+      "count": 101,
+      "errors": 0,
+      "seconds": 49.808,
+      "failures": 0
+    },
+    "detector_artifacts": "passed",
+    "detector_physics": "passed",
+    "scoring": "passed",
+    "monitor_artifacts": "passed",
+    "learned_policy_physics_smoke": "passed",
+    "passive_monitor_physics_smoke": "passed",
+    "checker_correction": "Set one PyTorch CPU thread; default six-thread GRU max delta 1.1920928955078125e-7, one-thread exact",
+    "targeted_completion": [
+      "scripts/check_detection.py",
+      "scripts/verify_replay_matrix.py --quick",
+      "scripts/check_monitors.py --physics",
+      "scripts/check_detector_physics.py"
+    ]
+  },
+  "metric_reproduction": {
+    "status": "passed",
+    "reference_episodes": 93,
+    "test_episodes": 246,
+    "episode_detector_records": 1968,
+    "recomputed": {
+      "core_v1": {
+        "ensemble_score": {
+          "fixed": {
+            "detected": 26,
+            "failures": 62,
+            "false_alarms": 9,
+            "clean": 18
+          },
+          "calibrated": {
+            "detected": 19,
+            "failures": 62,
+            "false_alarms": 5,
+            "clean": 18
+          }
+        },
+        "volatility_score": {
+          "fixed": {
+            "detected": 17,
+            "failures": 62,
+            "false_alarms": 9,
+            "clean": 18
+          },
+          "calibrated": {
+            "detected": 7,
+            "failures": 62,
+            "false_alarms": 0,
+            "clean": 18
+          }
+        },
+        "failure_classifier_score": {
+          "fixed": {
+            "detected": 17,
+            "failures": 62,
+            "false_alarms": 9,
+            "clean": 18
+          },
+          "calibrated": {
+            "detected": 9,
+            "failures": 62,
+            "false_alarms": 0,
+            "clean": 18
+          }
+        },
+        "combined": {
+          "fixed": {
+            "detected": 26,
+            "failures": 62,
+            "false_alarms": 15,
+            "clean": 18
+          },
+          "calibrated": {
+            "detected": 20,
+            "failures": 62,
+            "false_alarms": 5,
+            "clean": 18
+          }
+        }
+      },
+      "nominal_supplement": {
+        "ensemble_score": {
+          "fixed": {
+            "detected": 4,
+            "failures": 4,
+            "false_alarms": 40,
+            "clean": 96
+          },
+          "calibrated": {
+            "detected": 4,
+            "failures": 4,
+            "false_alarms": 1,
+            "clean": 96
+          }
+        },
+        "volatility_score": {
+          "fixed": {
+            "detected": 2,
+            "failures": 4,
+            "false_alarms": 36,
+            "clean": 96
+          },
+          "calibrated": {
+            "detected": 1,
+            "failures": 4,
+            "false_alarms": 4,
+            "clean": 96
+          }
+        },
+        "failure_classifier_score": {
+          "fixed": {
+            "detected": 2,
+            "failures": 4,
+            "false_alarms": 39,
+            "clean": 96
+          },
+          "calibrated": {
+            "detected": 1,
+            "failures": 4,
+            "false_alarms": 2,
+            "clean": 96
+          }
+        },
+        "combined": {
+          "fixed": {
+            "detected": 4,
+            "failures": 4,
+            "false_alarms": 74,
+            "clean": 96
+          },
+          "calibrated": {
+            "detected": 4,
+            "failures": 4,
+            "false_alarms": 1,
+            "clean": 96
+          }
+        }
+      },
+      "geometry_stress": {
+        "ensemble_score": {
+          "fixed": {
+            "detected": 5,
+            "failures": 5,
+            "false_alarms": 9,
+            "clean": 14
+          },
+          "calibrated": {
+            "detected": 2,
+            "failures": 5,
+            "false_alarms": 1,
+            "clean": 14
+          }
+        },
+        "volatility_score": {
+          "fixed": {
+            "detected": 1,
+            "failures": 5,
+            "false_alarms": 7,
+            "clean": 14
+          },
+          "calibrated": {
+            "detected": 0,
+            "failures": 5,
+            "false_alarms": 0,
+            "clean": 14
+          }
+        },
+        "failure_classifier_score": {
+          "fixed": {
+            "detected": 4,
+            "failures": 5,
+            "false_alarms": 7,
+            "clean": 14
+          },
+          "calibrated": {
+            "detected": 0,
+            "failures": 5,
+            "false_alarms": 1,
+            "clean": 14
+          }
+        },
+        "combined": {
+          "fixed": {
+            "detected": 5,
+            "failures": 5,
+            "false_alarms": 14,
+            "clean": 14
+          },
+          "calibrated": {
+            "detected": 2,
+            "failures": 5,
+            "false_alarms": 1,
+            "clean": 14
+          }
+        }
+      }
+    }
+  },
+  "physics": {
+    "status": "passed",
+    "cases": [
+      {
+        "seed": 40000,
+        "family": "none",
+        "controls": 103,
+        "passive_identical": true,
+        "offline_online_exact": true,
+        "restored_detector_state_exact": true
+      },
+      {
+        "seed": 40016,
+        "family": "grasp_disruption",
+        "controls": 200,
+        "passive_identical": true,
+        "offline_online_exact": true,
+        "restored_detector_state_exact": true
+      }
+    ]
+  },
+  "false_alarm_inspection": [
+    {
+      "dataset": "core_v1",
+      "case_id": "d0656ea80a8007e0e2930176",
+      "environment_seed": 70007,
+      "first_alert_step": 51,
+      "phase": "grasp",
+      "normalized_components": {
+        "ensemble_score": 1.9150963957308784,
+        "volatility_score": 0.2832778143697114,
+        "failure_classifier_score": 0.990599961437289
+      },
+      "largest_component": "ensemble_score",
+      "within_final_h15": false,
+      "supervised_label_valid": true,
+      "alerts": [
+        51
+      ]
+    },
+    {
+      "dataset": "core_v1",
+      "case_id": "66dc06ebe53d32381a52c40c",
+      "environment_seed": 70008,
+      "first_alert_step": 37,
+      "phase": "grasp",
+      "normalized_components": {
+        "ensemble_score": 2.0775924291664145,
+        "volatility_score": 0.51780385914808,
+        "failure_classifier_score": 0.9046314843379786
+      },
+      "largest_component": "ensemble_score",
+      "within_final_h15": false,
+      "supervised_label_valid": true,
+      "alerts": [
+        37
+      ]
+    },
+    {
+      "dataset": "core_v1",
+      "case_id": "d10ac6d69ed7cdd79723decd",
+      "environment_seed": 70014,
+      "first_alert_step": 37,
+      "phase": "grasp",
+      "normalized_components": {
+        "ensemble_score": 2.16784863915743,
+        "volatility_score": 0.4998421055689357,
+        "failure_classifier_score": 0.7506500657621152
+      },
+      "largest_component": "ensemble_score",
+      "within_final_h15": false,
+      "supervised_label_valid": true,
+      "alerts": [
+        37
+      ]
+    },
+    {
+      "dataset": "core_v1",
+      "case_id": "a9f57f8c7b8bbf287ea1af50",
+      "environment_seed": 70015,
+      "first_alert_step": 37,
+      "phase": "grasp",
+      "normalized_components": {
+        "ensemble_score": 2.3095864257256005,
+        "volatility_score": 0.4923557508578798,
+        "failure_classifier_score": 0.9955252446737523
+      },
+      "largest_component": "ensemble_score",
+      "within_final_h15": false,
+      "supervised_label_valid": true,
+      "alerts": [
+        37
+      ]
+    },
+    {
+      "dataset": "core_v1",
+      "case_id": "dfe0252459b264e10f4c90b4",
+      "environment_seed": 70017,
+      "first_alert_step": 47,
+      "phase": "grasp",
+      "normalized_components": {
+        "ensemble_score": 2.3475176783315566,
+        "volatility_score": 0.48893033193813623,
+        "failure_classifier_score": 0.5419958046429988
+      },
+      "largest_component": "ensemble_score",
+      "within_final_h15": false,
+      "supervised_label_valid": true,
+      "alerts": [
+        47
+      ]
+    },
+    {
+      "dataset": "nominal_supplement_v1",
+      "case_id": "f4b6e0035f4405ebfb911cc3",
+      "environment_seed": 83081,
+      "first_alert_step": 53,
+      "phase": "lift",
+      "normalized_components": {
+        "ensemble_score": 2.2650374761856957,
+        "volatility_score": 0.09075742990465409,
+        "failure_classifier_score": 0.04590778729521871
+      },
+      "largest_component": "ensemble_score",
+      "within_final_h15": false,
+      "supervised_label_valid": true,
+      "alerts": [
+        53
+      ]
+    },
+    {
+      "dataset": "geometry_stress_v1",
+      "case_id": "eba95ca9fae1e32e90f88f8a",
+      "environment_seed": 86154,
+      "first_alert_step": 58,
+      "phase": "lift",
+      "normalized_components": {
+        "ensemble_score": 2.0720006295519457,
+        "volatility_score": 0.09303464843212417,
+        "failure_classifier_score": 0.7209045705878939
+      },
+      "largest_component": "ensemble_score",
+      "within_final_h15": false,
+      "supervised_label_valid": true,
+      "alerts": [
+        58
+      ]
+    }
+  ],
+  "m5_sources_and_configs_unchanged": {
+    "src/failguard/bc.py": true,
+    "src/failguard/monitors.py": true,
+    "src/failguard/failure_model.py": true,
+    "src/failguard/runtime.py": true,
+    "src/failguard/snapshot.py": true,
+    "src/failguard/verification.py": true,
+    "configs/monitor_ensemble_v1.json": true,
+    "configs/monitors_v1.json": true,
+    "configs/failure_model_v1.json": true
+  },
+  "source_sha256": {
+    "src/failguard/detection.py": "b39c1b485acbea862037a41ef712ebcd5f59d8339eaed1bdf8563135534d4c22",
+    "src/failguard/detection_evaluation.py": "8c7250bb1ec1ec838e3606973e646036230dd8c5234a3ff39d7a4fc45064e120",
+    "src/failguard/detector_runtime.py": "a4b583ef6de9b7caa038df42d52c842a3313fc673aea4dc5bf0b772542273187",
+    "scripts/check_detection.py": "6813ef1e5ba10384b1cc4c0c7f12cdfadfd07fb818f15a2542f441ef52eefbc7",
+    "scripts/check_detector_physics.py": "ee68bf3dd9275b3f4a6ca2ec23478f9e05f3543efc26533bc00a26f24725e114",
+    "scripts/evaluate_detection.py": "dc2213b6ad290ec06ad9dbe5510642efbcfc8bbffdddf2d85f0cbff41c08724a",
+    "scripts/calibrate_monitor.py": "a6a76573d5572462eb1dd97d65dababccba0b433cd3827de953e54cde7a6ac54",
+    "scripts/summarize_milestone6.py": "0c671cb3e531711e84e3b7ff2d1902071c2d80a9dc5ba3837195ac48b5c4f957",
+    "tests/test_detection.py": "5f0d1c2509f2fdba87cbc38923fb3423532578e15aeb9a396446d80d8894c2f8",
+    "configs/detector_protocol_v1.json": "5bdc5cefd66eb261c28db24b891e070b13b18db747bb290f8fdd986e5ddf0a87",
+    "configs/detector_v1.json": "643c617a59e5cd2272d752625d44bf32251383db2b4548f00947e200d1adae22"
+  },
+  "limitations": [
+    "Core combined false alarms 5/18 exceed the 5% calibration target; no held-out retuning",
+    "Only four nominal and five geometry positive episodes; percentile bootstrap at 4/4 can degenerate to [1,1]",
+    "Only one held-out placement case; operational deadline labels do not imply irreversible failure",
+    "Lead-time medians exclude misses; full miss counts and timely H15 sensitivity are also reported",
+    "First pre-onset alerts beyond H15 are counted only in unrestricted sensitivity, not H15 timely sensitivity",
+    "Calibration is success/event-free reference conditioned; evaluation clean references exclude physical failures but may include prior stall events",
+    "No claim of exchangeability under geometry shift, probability calibration, recovery benefit, or hard realtime behavior"
+  ],
+  "completed_full_verification_gate": {
+    "completed_utc": "2026-11-19T02:17:49.5318652Z",
+    "passive_monitor_physics_smoke": "passed",
+    "scoring": "passed",
+    "detector_artifacts": "passed",
+    "tests": {
+      "seconds": 65.496,
+      "count": 101,
+      "skipped": 0,
+      "errors": 0,
+      "failures": 0
+    },
+    "started_utc": "2026-11-19T02:15:16.9161298Z",
+    "monitor_artifacts": "passed",
+    "unit_only": false,
+    "learned_policy_physics_smoke": "passed",
+    "status": "passed",
+    "detector_physics": "passed"
+  }
+}

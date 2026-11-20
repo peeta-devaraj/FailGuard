@@ -1,0 +1,51 @@
+{
+  "protocol": "stackcube-disturbances-v1",
+  "task": "StackCube-v1",
+  "controller": "pd_ee_delta_pos",
+  "development_seeds": [30000, 30001, 30002, 30003, 30004, 30005, 30006, 30007, 30008, 30009],
+  "frozen_checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+  "control_hz": 20,
+  "physics_hz": 100,
+  "episode_control_steps": 200,
+  "source_impulse": {
+    "nominal_slide_metres": [0.01, 0.02, 0.03],
+    "duration_physics_steps": 1,
+    "delta_v_formula": "sqrt(2 * 0.5 * 9.81 * nominal_slide_metres) + 0.5 * 9.81 / physics_hz",
+    "force_formula": "mass_kg * delta_v * physics_hz",
+    "direction": "Horizontal tangent to robot-root-to-source radius, signed away from target; seeded random sign only for an exact projection tie",
+    "trigger": "First frame with no prior observed hold, source z <= 0.03, tcp z > 0.035, finger width > 0.065 and tcp-source distance < 0.07",
+    "measurement_control_steps": 5,
+    "nominal_distance_is_not_measured_displacement": true
+  },
+  "grasp_disruption": {
+    "durations_control_steps": [1, 2, 3],
+    "durations_seconds": [0.05, 0.1, 0.15],
+    "executed_action": [0, 0, 0, 1],
+    "trigger": "First frame with two consecutive observable hold-proxy frames, source z > 0.05 and phase lift",
+    "base_policy_advances_during_override": true
+  },
+  "phase_inputs": "StackCube state: finger joints 7:9, tcp xyz 18:21, cubeA xyz 25:28, cubeB xyz 32:35; previous base command for release intent",
+  "hold_proxy": "finger width < 0.07 and tcp-source distance < 0.045 for two consecutive frames",
+  "phases": {
+    "approach": "Default before reaching the source",
+    "grasp": "tcp-source distance < 0.065 before observed lifting",
+    "lift": "Prior observed hold and source z > 0.03, before alignment",
+    "alignment": "Prior observed lift above z=0.05 and source-target xy distance < 0.045",
+    "release": "Prior lift and positive base gripper command while on target, or observed finger width > 0.07",
+    "complete": "Previous phase release/complete, on-target geometry, finger width > 0.041 and source position change < 0.0005 since previous observation",
+    "on_target_geometry": "xy distance < 0.03 and abs(source_z-target_z-0.04) < 0.008",
+    "proxy_may_disagree_with_evaluator_success": true
+  },
+  "failure_event_evaluator_inputs": ["is_cubeA_grasped", "success", "truncated", "declared state geometry", "base commands"],
+  "failure_events": {
+    "grasp_failure": "Close command below -0.5 within 0.065 m of source, followed by 15 controls without two consecutive native grasp flags; onset first qualifying close attempt",
+    "object_drop": "After two native grasp frames, loss outside intended placement release followed by two frames at source z <= 0.028; onset first grasp-loss frame, confirmation second floor frame",
+    "placement_failure": "Positive base gripper command after stable grasp within xy 0.045 m and z 0.035 m of intended placement, followed by 15 unsuccessful controls; onset release command",
+    "stalled_execution": "A 20-control interval with whole-window tcp extent norm < 0.01 m and source extent norm < 0.005 m, without success; onset window end",
+    "timeout": "Unsuccessful truncation at the 200-control cap; separate from physical failure",
+    "recording": "First event of each type per episode; onset and confirmation retained separately; pending unconfirmed events censored at episode end; an earlier physical event remains recorded if the policy later succeeds"
+  },
+  "timing": "step_index=t logs observation frame t, pre-step force/override, action t, and following observation frame t+1. Events confirmed after that action use frame t+1.",
+  "workspace_audit": "Flag source abs(x)>0.35, abs(y)>0.4 or z<0; all requested/unreached cases retained",
+  "recovery_feasibility_scope": "Selected oracle geometry-assisted physical open/retract continuations after confirmed physical failure, plus frozen-policy resumption; experimental state restoration only precedes the two branches. This is development feasibility evidence."
+}

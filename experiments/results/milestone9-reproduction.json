@@ -1,0 +1,950 @@
+{
+  "status": "passed",
+  "selection": "Fixed scenario prefixes and methods, declared in the reproduction script",
+  "records": [
+    {
+      "job_id": "core-70000-source_impulse-medium--full--no_recovery",
+      "labels": [
+        "fixed_prefix_reproduction"
+      ],
+      "trace_exact": true,
+      "success": true,
+      "controls": 119,
+      "primitive_outcomes": []
+    },
+    {
+      "job_id": "core-70000-source_impulse-medium--full--fixed_retry",
+      "labels": [
+        "fixed_prefix_reproduction"
+      ],
+      "trace_exact": true,
+      "success": true,
+      "controls": 119,
+      "primitive_outcomes": [
+        {
+          "name": "continue",
+          "start_step": 72,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.21824146658182145,
+          "start_tcp": [
+            0.0013307547196745872,
+            -0.2116556018590927,
+            0.11824146658182144
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 0,
+          "intervention_index": null,
+          "end_step": 82,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 82,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.2081724688410759,
+          "start_tcp": [
+            0.04150639846920967,
+            -0.169923797249794,
+            0.1081724688410759
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 1,
+          "intervention_index": null,
+          "end_step": 92,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 92,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.20034284740686417,
+          "start_tcp": [
+            0.08935503661632538,
+            -0.12008944153785706,
+            0.10034284740686417
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 2,
+          "intervention_index": null,
+          "end_step": 102,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 102,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.18832712471485138,
+          "start_tcp": [
+            0.132932648062706,
+            -0.0717635229229927,
+            0.08832712471485138
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 3,
+          "intervention_index": null,
+          "end_step": 112,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 112,
+          "trigger": "detector_smdp",
+          "duration": 7,
+          "stage": "continue",
+          "stage_controls": 7,
+          "height": 0.18675898611545563,
+          "start_tcp": [
+            0.14374400675296783,
+            -0.05429563671350479,
+            0.08675898611545563
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 4,
+          "intervention_index": null,
+          "end_step": 119,
+          "primitive_completed": false,
+          "reason": "episode_ended",
+          "return_to_policy": false,
+          "cost": 0.007
+        }
+      ]
+    },
+    {
+      "job_id": "core-70000-source_impulse-medium--full--dqn_seed_1",
+      "labels": [
+        "fixed_prefix_reproduction"
+      ],
+      "trace_exact": true,
+      "success": true,
+      "controls": 119,
+      "primitive_outcomes": [
+        {
+          "name": "continue",
+          "start_step": 72,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.21824146658182145,
+          "start_tcp": [
+            0.0013307547196745872,
+            -0.2116556018590927,
+            0.11824146658182144
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 0,
+          "intervention_index": null,
+          "end_step": 82,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 82,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.2081724688410759,
+          "start_tcp": [
+            0.04150639846920967,
+            -0.169923797249794,
+            0.1081724688410759
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 1,
+          "intervention_index": null,
+          "end_step": 92,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 92,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.20034284740686417,
+          "start_tcp": [
+            0.08935503661632538,
+            -0.12008944153785706,
+            0.10034284740686417
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 2,
+          "intervention_index": null,
+          "end_step": 102,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 102,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.18832712471485138,
+          "start_tcp": [
+            0.132932648062706,
+            -0.0717635229229927,
+            0.08832712471485138
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 3,
+          "intervention_index": null,
+          "end_step": 112,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 112,
+          "trigger": "detector_smdp",
+          "duration": 7,
+          "stage": "continue",
+          "stage_controls": 7,
+          "height": 0.18675898611545563,
+          "start_tcp": [
+            0.14374400675296783,
+            -0.05429563671350479,
+            0.08675898611545563
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 4,
+          "intervention_index": null,
+          "end_step": 119,
+          "primitive_completed": false,
+          "reason": "episode_ended",
+          "return_to_policy": false,
+          "cost": 0.007
+        }
+      ]
+    },
+    {
+      "job_id": "core-70000-source_impulse-medium--strict--no_recovery",
+      "labels": [
+        "fixed_prefix_reproduction"
+      ],
+      "trace_exact": true,
+      "success": true,
+      "controls": 119,
+      "primitive_outcomes": []
+    },
+    {
+      "job_id": "core-70000-source_impulse-medium--strict--fixed_retry",
+      "labels": [
+        "fixed_prefix_reproduction"
+      ],
+      "trace_exact": true,
+      "success": true,
+      "controls": 119,
+      "primitive_outcomes": [
+        {
+          "name": "continue",
+          "start_step": 72,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.21824129521846772,
+          "start_tcp": [
+            0.0013323789462447166,
+            -0.21165785193443298,
+            0.11824129521846771
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 0,
+          "intervention_index": null,
+          "end_step": 82,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 82,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.20817215591669083,
+          "start_tcp": [
+            0.0415104515850544,
+            -0.1699266880750656,
+            0.10817215591669083
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 1,
+          "intervention_index": null,
+          "end_step": 92,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 92,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.20034201294183732,
+          "start_tcp": [
+            0.089360311627388,
+            -0.12009305506944656,
+            0.10034201294183731
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 2,
+          "intervention_index": null,
+          "end_step": 102,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 102,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.1883277878165245,
+          "start_tcp": [
+            0.13293464481830597,
+            -0.07176654040813446,
+            0.0883277878165245
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 3,
+          "intervention_index": null,
+          "end_step": 112,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 112,
+          "trigger": "detector_smdp",
+          "duration": 7,
+          "stage": "continue",
+          "stage_controls": 7,
+          "height": 0.18675841987133027,
+          "start_tcp": [
+            0.14374896883964539,
+            -0.05429203435778618,
+            0.08675841987133026
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 4,
+          "intervention_index": null,
+          "end_step": 119,
+          "primitive_completed": false,
+          "reason": "episode_ended",
+          "return_to_policy": false,
+          "cost": 0.007
+        }
+      ]
+    },
+    {
+      "job_id": "core-70000-source_impulse-medium--strict--dqn_seed_1",
+      "labels": [
+        "fixed_prefix_reproduction"
+      ],
+      "trace_exact": true,
+      "success": true,
+      "controls": 119,
+      "primitive_outcomes": [
+        {
+          "name": "continue",
+          "start_step": 72,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.21824129521846772,
+          "start_tcp": [
+            0.0013323789462447166,
+            -0.21165785193443298,
+            0.11824129521846771
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 0,
+          "intervention_index": null,
+          "end_step": 82,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 82,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.20817215591669083,
+          "start_tcp": [
+            0.0415104515850544,
+            -0.1699266880750656,
+            0.10817215591669083
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 1,
+          "intervention_index": null,
+          "end_step": 92,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 92,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.20034201294183732,
+          "start_tcp": [
+            0.089360311627388,
+            -0.12009305506944656,
+            0.10034201294183731
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 2,
+          "intervention_index": null,
+          "end_step": 102,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 102,
+          "trigger": "detector_smdp",
+          "duration": 10,
+          "stage": "continue",
+          "stage_controls": 10,
+          "height": 0.1883277878165245,
+          "start_tcp": [
+            0.13293464481830597,
+            -0.07176654040813446,
+            0.0883277878165245
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 3,
+          "intervention_index": null,
+          "end_step": 112,
+          "primitive_completed": true,
+          "reason": "continue_interval",
+          "return_to_policy": false,
+          "cost": 0.01
+        },
+        {
+          "name": "continue",
+          "start_step": 112,
+          "trigger": "detector_smdp",
+          "duration": 7,
+          "stage": "continue",
+          "stage_controls": 7,
+          "height": 0.18675841987133027,
+          "start_tcp": [
+            0.14374896883964539,
+            -0.05429203435778618,
+            0.08675841987133026
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": false,
+              "reason": "source_not_grounded",
+              "reserved_controls": 58
+            }
+          },
+          "index": 4,
+          "intervention_index": null,
+          "end_step": 119,
+          "primitive_completed": false,
+          "reason": "episode_ended",
+          "return_to_policy": false,
+          "cost": 0.007
+        }
+      ]
+    },
+    {
+      "job_id": "nominal-83000-none-none--full--dqn_seed_1",
+      "labels": [
+        "fixed_prefix_reproduction"
+      ],
+      "trace_exact": true,
+      "success": true,
+      "controls": 118,
+      "primitive_outcomes": []
+    },
+    {
+      "job_id": "geometry-86003-none-none--full--dqn_seed_1",
+      "labels": [
+        "fixed_prefix_reproduction"
+      ],
+      "trace_exact": true,
+      "success": true,
+      "controls": 75,
+      "primitive_outcomes": []
+    }
+  ]
+}

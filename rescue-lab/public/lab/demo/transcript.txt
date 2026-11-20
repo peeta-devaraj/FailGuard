@@ -1,0 +1,20 @@
+Rescue Lab: a silent, captioned 60-second demonstration.
+All motion is genuine M9 footage at its original 20 Hz. Shorter clips hold their final frame. The final scene holds recorded end states.
+
+00–10s: Start with a real rescue.
+Fixed retry finishes this high source-impulse case. The unprotected policy times out.
+
+10–20s: A completed action is not a completed task.
+Replay of the same case: the DQN completes two realign actions but does not finish stacking.
+
+20–30s: A dropped grasp. A physical retry.
+After the medium grasp disruption, fixed retry regrasps and finishes in 159 controls.
+
+30–40s: The frozen DQN also succeeds here.
+Replay from source time 2.00s: the DQN realigns, resumes the base policy, and completes the task in 199 controls.
+
+40–50s: Detection can arrive after failure onset.
+Replay: baseline failure onset is observation frame 41. The first alert is decision 42, too late for advance detection.
+
+50–60s: Read the full held-out comparison.
+36 disturbed core cases: fixed retry 36 successes, DQN 19, no recovery 16. Six seed groups limit inference.

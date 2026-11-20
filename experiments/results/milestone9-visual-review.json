@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "at_utc": "2026-11-19T04:15:58.806584+00:00",
+  "scope": "Visual inspection of all six event-frame strips; full clips decoded for frame count and exact physical/action trace reproduction",
+  "recordings": 6,
+  "findings": [
+    {
+      "case_id": "core-70002-grasp_disruption-medium",
+      "observation": "Source returns to the table at event frames 60 through 62. No recovery remains unstacked at control 200. Fixed retry shows a grasped lift at frame 119 and stacked native success at 159. DQN opens/retracts, resumes the base policy, and stacks at 199."
+    },
+    {
+      "case_id": "core-70000-source_impulse-high",
+      "observation": "The source is displaced and early grasp failure is recorded at onset 41, confirmation 56. Baseline later grasps the source but remains unstacked at 200. Fixed retry grasps/lifts and stacks by 147. DQN completes open retractions but leaves the source on the table at 200. Primitive completion is not task success."
+    },
+    {
+      "metric": "missed_detection",
+      "observation": "The high source-impulse baseline has no eligible post-disturbance alert strictly before the first physical onset. A later alert is not advance detection. The operational grasp-failure label does not imply that a later grasp is impossible."
+    }
+  ],
+  "limitations": [
+    "Selected frame inspection does not establish collision safety or validate every evaluator label in the population",
+    "Outcome categories identify inspection examples and do not estimate their frequency"
+  ]
+}

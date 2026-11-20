@@ -1,0 +1,134 @@
+{
+  "date": "2026-11-20",
+  "parent_zip_sha256": "10bb1c9c4536d7877cc0dde183696594e1eb76c431bde2ec51d9a2bf69f31eac",
+  "historical_publication_manifest_unchanged": true,
+  "original_evidence_archives": "private and unchanged",
+  "changes": [
+    {
+      "path": "experiments/results/hardening-tests.xml",
+      "change": "Redacted hostname attribute only; XML outcomes and other metadata match exactly.",
+      "initial_M11_copy_sha256": "f92743dfb02b4ecc731838ee5993d3881faad586958e4b912b5e5473c7a382fb",
+      "qualified_copy_sha256": "3714213cc36d6f316be4495af0f1b3dc4039a917e12b06ac4c2d7b94a69e9c88"
+    },
+    {
+      "path": "experiments/results/milestone10-tests.xml",
+      "change": "Redacted hostname attribute only; XML outcomes and other metadata match exactly.",
+      "initial_M11_copy_sha256": "fba5d14610680f1e563c0f7f4cb77307b06d9752762a74b1cd2cc1b4d44ddb00",
+      "qualified_copy_sha256": "87fab016d57ea08d78818b1e38223c30c388b8e56974ae9ccff1cc985f0714ed"
+    },
+    {
+      "path": "experiments/results/milestone3-disturbance-tests.xml",
+      "change": "Redacted hostname attribute only; XML outcomes and other metadata match exactly.",
+      "initial_M11_copy_sha256": "f1d68c521a5faf9a7c470234a102dde4d3463f7cb8d14aa076ae952045539163",
+      "qualified_copy_sha256": "b840e682fbba76977f5e75c63dacb2939546d33d6ecb6ef31e3c0b602bdaa7de"
+    },
+    {
+      "path": "experiments/results/milestone3-tests.xml",
+      "change": "Redacted hostname attribute only; XML outcomes and other metadata match exactly.",
+      "initial_M11_copy_sha256": "753d1a5a3cb012e3ea8a17ab2f2c69ded159c6de46e14488e2287f10c8770f3e",
+      "qualified_copy_sha256": "d7562a7bc195982fff537a7d6dd57c460df67e5811b93a01e306911d7614ccf8"
+    },
+    {
+      "path": "experiments/results/milestone4-tests.xml",
+      "change": "Redacted hostname attribute only; XML outcomes and other metadata match exactly.",
+      "initial_M11_copy_sha256": "c6431846de434f7cf8df22b12c8a4418c2cf2213cc4ee0cf880b6566771483a4",
+      "qualified_copy_sha256": "9806fe1344b7fff2a7db147511891cdd7c2bc0971c2ad2f1fb20e01079678004"
+    },
+    {
+      "path": "experiments/results/milestone5-focused-tests.xml",
+      "change": "Redacted hostname attribute only; XML outcomes and other metadata match exactly.",
+      "initial_M11_copy_sha256": "8f7af997a77784a18413f1a75b305f101a7728a1df0f37ea9b697ab46a76dd55",
+      "qualified_copy_sha256": "0dffe93d7767994e8edf66a1861304747cc13d47f2ae8568674837573e047b6d"
+    },
+    {
+      "path": "experiments/results/milestone5-tests.xml",
+      "change": "Redacted hostname attribute only; XML outcomes and other metadata match exactly.",
+      "initial_M11_copy_sha256": "f1bd57367a919f53fa7d57793124a87d128c70e1dd8bb137b54cb75593c11149",
+      "qualified_copy_sha256": "1600fe3cbda834e340644a46c30cb28c505acaf6806b8683fcc35b5b8de41af4"
+    },
+    {
+      "path": "experiments/results/milestone6-tests.xml",
+      "change": "Redacted hostname attribute only; XML outcomes and other metadata match exactly.",
+      "initial_M11_copy_sha256": "382893b01eefef54d6a5c87065b0a842cec903ba66c84eb51f8b9db6e80ef088",
+      "qualified_copy_sha256": "1f1e3429cf6acea936641ba416671aa11d4f4e27056cb621cf2f0f2c56530c6a"
+    },
+    {
+      "path": "experiments/results/milestone7-tests.xml",
+      "change": "Redacted hostname attribute only; XML outcomes and other metadata match exactly.",
+      "initial_M11_copy_sha256": "c92186a1ef8d86fa003dcd523df7d525366f22c05d7538ceaf9ff7a1e2efc362",
+      "qualified_copy_sha256": "2b64dca385e4017c75ea52aba754bc99fecf827aa4cfaaf37a2f1f518aeb7a43"
+    },
+    {
+      "path": "experiments/results/milestone8-tests.xml",
+      "change": "Redacted hostname attribute only; XML outcomes and other metadata match exactly.",
+      "initial_M11_copy_sha256": "4ff0c98cf99f723595f10a1f7fe8c4d4e5c1cc4b30cc90f3633f7be21697ff94",
+      "qualified_copy_sha256": "a083983fe92378a3653f5fc333b7cfc7280788bc97fff13f565bf763c7bf6250"
+    },
+    {
+      "path": "experiments/results/milestone9-tests.xml",
+      "change": "Redacted hostname attribute only; XML outcomes and other metadata match exactly.",
+      "initial_M11_copy_sha256": "99faeb832710e498f261a61ea36029d64a78bfd05583a9d2c1af4ea2c4b805ce",
+      "qualified_copy_sha256": "880e3674e41abd5aecfb2fd1f7babdd784612c64945660c91d40113eeeec4709"
+    },
+    {
+      "path": "README.md",
+      "change": "Current qualification documentation or complete advisory facts. No historical manifest replaced.",
+      "initial_M11_copy_sha256": "66ef6f11f88f62c0bcbca9e0c5226707f29d78e2cc2e5b4eb1f42a5f4630dfca",
+      "qualified_copy_sha256": "e4aabddd3b6b4d5b26bc760c56a24907457af6583db9f626e8de66e9e4990210"
+    },
+    {
+      "path": "docs/release.md",
+      "change": "Current qualification documentation or complete advisory facts. No historical manifest replaced.",
+      "initial_M11_copy_sha256": "969194f549c07660f5e729b95ed1951c3e2773ecc10ed4f54881ddff546e7f09",
+      "qualified_copy_sha256": "993c8fbe6ffacc135b027447006de6376f9b689841fce513620c3c24f9ab094f"
+    },
+    {
+      "path": "docs/release_blockers.md",
+      "change": "Current qualification documentation or complete advisory facts. No historical manifest replaced.",
+      "initial_M11_copy_sha256": "2d73903089ca6550ca3d29b902c5884acb7366bc5faac7f14d530cc75269cf92",
+      "qualified_copy_sha256": "753dd31ec72d04227f6ed8ac966d8944671cdb5a6e3b0caaceec1914dd914d0a"
+    },
+    {
+      "path": "docs/release_qualification.md",
+      "change": "Current qualification documentation or complete advisory facts. No historical manifest replaced.",
+      "initial_M11_copy_sha256": null,
+      "qualified_copy_sha256": "46208430a78615793f4240b49c8e33fe5a412445e3093d9d12a169f5dafe0363"
+    },
+    {
+      "path": "docs/advisory_triage.csv",
+      "change": "Current qualification documentation or complete advisory facts. No historical manifest replaced.",
+      "initial_M11_copy_sha256": null,
+      "qualified_copy_sha256": "5d9bf1bdcda316842903f09e784ae2c36c23c9749075a19006e93f81bdb946fe"
+    },
+    {
+      "path": "scripts/qualify_release_m11.py",
+      "change": "New read-only qualification/reproduction tool.",
+      "initial_M11_copy_sha256": null,
+      "qualified_copy_sha256": "4ea17172df74ad4495de9c18755d009bb167e97fe14e3e63cc8e2c21c251eb95"
+    },
+    {
+      "path": "scripts/triage_release_advisories.py",
+      "change": "New read-only qualification/reproduction tool.",
+      "initial_M11_copy_sha256": null,
+      "qualified_copy_sha256": "4e9a6d282a89d5450b3e89c2fcfc2a73599a2874fe3053bd59ca110d2709c6d5"
+    },
+    {
+      "path": "scripts/qualify_static_m11.mjs",
+      "change": "New read-only qualification/reproduction tool.",
+      "initial_M11_copy_sha256": null,
+      "qualified_copy_sha256": "741360b09eda5d1440c2e1945edff4ac2c3a32b0a80c65f3aea0ea7388724fbb"
+    },
+    {
+      "path": "scripts/finalize_release_qualification.py",
+      "change": "New read-only qualification/reproduction tool.",
+      "initial_M11_copy_sha256": null,
+      "qualified_copy_sha256": "6dfe4f0552a046975de2ff81b12626c2f39a1f158dee9b8878c9558abb6c8eb3"
+    },
+    {
+      "path": "tests/test_release_qualification.py",
+      "change": "New focused qualification checks.",
+      "initial_M11_copy_sha256": null,
+      "qualified_copy_sha256": "c2d24fc88dd2ca87a8f7ebb93635f28cc055158ee144fec9d4d6d9047de21fa6"
+    }
+  ]
+}

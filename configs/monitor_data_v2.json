@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "datasets": {
+    "core_v1": "data/processed/stackcube-rollouts-v1",
+    "nominal_supplement_v1": "data/processed/stackcube-nominal-supplement-v1",
+    "geometry_stress_v1": "data/processed/stackcube-geometry-stress-v1"
+  },
+  "sources": {
+    "train": ["core_v1", "nominal_supplement_v1", "geometry_stress_v1"],
+    "validation": ["core_v1", "nominal_supplement_v1", "geometry_stress_v1"],
+    "calibration": ["core_v1", "nominal_supplement_v1"]
+  },
+  "evaluation_groups": {
+    "core_v1": ["core_v1"],
+    "nominal_supplement": ["nominal_supplement_v1"],
+    "geometry_stress": ["geometry_stress_v1"]
+  },
+  "evaluation_rule": "Report populations separately; no pooled benchmark claim",
+  "normalization_and_class_weights": "Fit only on the union of declared train partitions"
+}

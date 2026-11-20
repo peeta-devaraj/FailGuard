@@ -1,0 +1,23 @@
+{
+  "started_utc": "2026-11-19T02:57:18.0050461Z",
+  "passive_monitor_physics_smoke": "passed",
+  "unit_only": false,
+  "selector_artifacts": "passed",
+  "status": "passed",
+  "monitor_artifacts": "passed",
+  "tests": {
+    "count": 117,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 45.883,
+    "failures": 0
+  },
+  "recovery_physics": "passed",
+  "completed_utc": "2026-11-19T03:00:06.8829111Z",
+  "detector_physics": "passed",
+  "selector_physics": "passed",
+  "scoring": "passed",
+  "detector_artifacts": "passed",
+  "learned_policy_physics_smoke": "passed",
+  "recovery_artifacts": "passed"
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "monitor_config": "configs/monitors_v1.json",
+  "registry": "configs/monitor_data_v2.json",
+  "alpha": 0.05,
+  "cooldown_controls": 20,
+  "fusion": "maximum of individual scores divided by median validation episode maxima; all three ready",
+  "fixed_normalized_threshold": 1.0,
+  "threshold_rule": "ceil((n+1)*(1-alpha)) order statistic of clean reference episode maxima; strict greater-than",
+  "reference_rule": "existing calibration_reference_eligible; all calibration episodes retained in trace",
+  "horizon": 15,
+  "control_seconds": 0.05,
+  "bootstrap_repetitions": 1000,
+  "bootstrap_seed": 20261118,
+  "selection_rule": "No learned fusion, test-based selection, or retuning. Report all four detectors and both thresholds."
+}

@@ -1,0 +1,23 @@
+{
+  "planned_completed_jobs": 828,
+  "total_execution_attempts": 829,
+  "technical_attempts_retained_separately": [
+    {
+      "job_id": "core-70001-grasp_disruption-low--strict--no_recovery",
+      "failed_validation_record": "experiments/evaluation/m9-v1/attempts/core-70001-grasp_disruption-low--strict--no_recovery-1795060441652010626-failed.json.gz",
+      "recorded_controls": 110,
+      "native_task_success": true,
+      "terminal_observed": true,
+      "repeat_task_success": true,
+      "repeat_controls": 110,
+      "outcome_and_duration_agree": true
+    }
+  ],
+  "primary_denominator": "One completed result for each frozen job; technical duplicate attempts retained separately to avoid duplicate scenario weight",
+  "cold_restored_initial_seed_groups": 46,
+  "initial_states_match_across_conditions": true,
+  "strict_and_full_baseline_outcome_duration_agreement": {
+    "agree": 12,
+    "comparisons": 12
+  }
+}

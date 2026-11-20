@@ -1,0 +1,443 @@
+{
+  "status": "passed",
+  "episodes": [
+    {
+      "seed": 40000,
+      "family": "source_impulse",
+      "method": "no_recovery",
+      "trigger": "confirmed_failure",
+      "controlled_action": "realign",
+      "success": true,
+      "steps": 178,
+      "aborted": false,
+      "interventions": 1,
+      "recovery_controls": 16,
+      "primitive_outcomes": [
+        {
+          "name": "realign",
+          "start_step": 59,
+          "trigger": "confirmed_failure",
+          "duration": 16,
+          "stage": "realign",
+          "stage_controls": 16,
+          "height": 0.1774981901049614,
+          "start_tcp": [
+            0.05883733928203583,
+            0.11903166025876999,
+            0.0774981901049614
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 58
+            }
+          },
+          "index": 0,
+          "intervention_index": 1,
+          "end_step": 75,
+          "primitive_completed": true,
+          "reason": "retracted_open",
+          "return_to_policy": true,
+          "cost": 0.066,
+          "evaluator_grasped_at_end": false,
+          "evaluator_task_success_at_end": false
+        }
+      ],
+      "decisions": [
+        {
+          "step": 59,
+          "trigger": "confirmed_failure",
+          "requested": "realign",
+          "accepted": true,
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 58
+            }
+          },
+          "oracle_event": {
+            "type": "grasp_failure",
+            "onset_frame": 44,
+            "confirmation_frame": 59,
+            "evidence": {
+              "unconfirmed_grasp_steps": 15
+            }
+          }
+        }
+      ],
+      "policy_resumptions": 1,
+      "intervention_cost": 0.05,
+      "control_cost": 0.178,
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "medium",
+          "seed": 40000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1"
+        },
+        "trigger_reached": true,
+        "onset_step": 20,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 20,
+            "observation_frame": 20,
+            "phase": "approach",
+            "severity": "medium",
+            "source_position": [
+              0.06705883145332336,
+              0.08816844969987869,
+              0.020000001415610313
+            ],
+            "force_newtons": [
+              -0.40367623290443405,
+              3.122783043565943,
+              0.0
+            ],
+            "nominal_slide_metres": 0.02,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.0040367623290443405,
+              0.03122783043565943,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 25,
+          "delta_metres": [
+            -0.004955660551786423,
+            0.03836040943861008,
+            -1.6763806343078613e-08
+          ],
+          "horizontal_metres": 0.03867918998003006,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 26,
+            "phase": "grasp"
+          },
+          {
+            "frame": 60,
+            "phase": "approach"
+          },
+          {
+            "frame": 95,
+            "phase": "grasp"
+          },
+          {
+            "frame": 121,
+            "phase": "lift"
+          },
+          {
+            "frame": 163,
+            "phase": "alignment"
+          },
+          {
+            "frame": 176,
+            "phase": "release"
+          },
+          {
+            "frame": 178,
+            "phase": "complete"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "grasp_failure",
+            "onset_frame": 44,
+            "confirmation_frame": 59,
+            "evidence": {
+              "unconfirmed_grasp_steps": 15
+            }
+          }
+        ],
+        "unconfirmed_at_end": {}
+      },
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "detector_identity": "3c8541a772b0577a7ac596127cdb00aa2ef06acf052d722fc790c15bc61ea21e",
+      "recovery_identity": "cb7189b705243d36a63b89673f00e9e0af454d383b34ad88fa9be136fddb9ad7",
+      "initial_physical_sha256": "20cb66cd83bb00de18c332ee5d55f4bb642a06f41decb3e1cb7aa9578fa2a5a1",
+      "max_palm_net_contact_force_newtons": 0.0,
+      "output": "experiments/recovery/verify-realign-12d9d013d5",
+      "wall_seconds": 0.8140331649999979,
+      "scope": "controlled/oracle-assisted primitive feasibility",
+      "initial_session_snapshot_restored": true,
+      "active_snapshot_two_cold_branches_exact": true
+    },
+    {
+      "seed": 40000,
+      "family": "source_impulse",
+      "method": "no_recovery",
+      "trigger": "confirmed_failure",
+      "controlled_action": "regrasp",
+      "success": true,
+      "steps": 163,
+      "aborted": false,
+      "interventions": 1,
+      "recovery_controls": 58,
+      "primitive_outcomes": [
+        {
+          "name": "regrasp",
+          "start_step": 59,
+          "trigger": "confirmed_failure",
+          "duration": 58,
+          "stage": "lift",
+          "stage_controls": 10,
+          "height": 0.1774981901049614,
+          "start_tcp": [
+            0.05883733928203583,
+            0.11903166025876999,
+            0.0774981901049614
+          ],
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 58
+            }
+          },
+          "index": 0,
+          "intervention_index": 1,
+          "end_step": 117,
+          "primitive_completed": true,
+          "reason": "observed_lift_proxy",
+          "return_to_policy": true,
+          "cost": 0.10800000000000001,
+          "evaluator_grasped_at_end": true,
+          "evaluator_task_success_at_end": false
+        }
+      ],
+      "decisions": [
+        {
+          "step": 59,
+          "trigger": "confirmed_failure",
+          "requested": "regrasp",
+          "accepted": true,
+          "eligibility": {
+            "continue": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 10
+            },
+            "abort": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 1
+            },
+            "realign": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 16
+            },
+            "regrasp": {
+              "eligible": true,
+              "reason": null,
+              "reserved_controls": 58
+            }
+          },
+          "oracle_event": {
+            "type": "grasp_failure",
+            "onset_frame": 44,
+            "confirmation_frame": 59,
+            "evidence": {
+              "unconfirmed_grasp_steps": 15
+            }
+          }
+        }
+      ],
+      "policy_resumptions": 1,
+      "intervention_cost": 0.05,
+      "control_cost": 0.163,
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "medium",
+          "seed": 40000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1"
+        },
+        "trigger_reached": true,
+        "onset_step": 20,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 20,
+            "observation_frame": 20,
+            "phase": "approach",
+            "severity": "medium",
+            "source_position": [
+              0.06705883145332336,
+              0.08816844969987869,
+              0.020000001415610313
+            ],
+            "force_newtons": [
+              -0.40367623290443405,
+              3.122783043565943,
+              0.0
+            ],
+            "nominal_slide_metres": 0.02,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.0040367623290443405,
+              0.03122783043565943,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 25,
+          "delta_metres": [
+            -0.004955660551786423,
+            0.03836040943861008,
+            -1.6763806343078613e-08
+          ],
+          "horizontal_metres": 0.03867918998003006,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 26,
+            "phase": "grasp"
+          },
+          {
+            "frame": 64,
+            "phase": "approach"
+          },
+          {
+            "frame": 93,
+            "phase": "grasp"
+          },
+          {
+            "frame": 109,
+            "phase": "lift"
+          },
+          {
+            "frame": 148,
+            "phase": "alignment"
+          },
+          {
+            "frame": 157,
+            "phase": "release"
+          },
+          {
+            "frame": 158,
+            "phase": "alignment"
+          },
+          {
+            "frame": 161,
+            "phase": "release"
+          },
+          {
+            "frame": 163,
+            "phase": "complete"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "grasp_failure",
+            "onset_frame": 44,
+            "confirmation_frame": 59,
+            "evidence": {
+              "unconfirmed_grasp_steps": 15
+            }
+          }
+        ],
+        "unconfirmed_at_end": {}
+      },
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "detector_identity": "3c8541a772b0577a7ac596127cdb00aa2ef06acf052d722fc790c15bc61ea21e",
+      "recovery_identity": "cb7189b705243d36a63b89673f00e9e0af454d383b34ad88fa9be136fddb9ad7",
+      "initial_physical_sha256": "20cb66cd83bb00de18c332ee5d55f4bb642a06f41decb3e1cb7aa9578fa2a5a1",
+      "max_palm_net_contact_force_newtons": 0.0,
+      "output": "experiments/recovery/verify-regrasp-0f2ed9079a",
+      "wall_seconds": 0.8113609460000077,
+      "scope": "controlled/oracle-assisted primitive feasibility",
+      "initial_session_snapshot_restored": true,
+      "active_snapshot_two_cold_branches_exact": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "protected_files_checked": 4703,
+  "changed_files": [],
+  "m9_shared_source_files_checked": 12,
+  "baseline": ".setup/m10-work/protected.json"
+}

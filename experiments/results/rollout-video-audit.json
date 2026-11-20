@@ -1,0 +1,1592 @@
+{
+  "status": "visually_audited",
+  "collection_id": "8f3c088dc363eff99fee94ba6c0c1a77c3456db8bb199bbf9b6f861493580cf8",
+  "selection": {
+    "training_prefix_seeds": 40,
+    "failed_episodes": 24,
+    "rule": "Round-robin event/family/severity strata, distinct failing seeds, plus up to two successful episodes with earlier physical events"
+  },
+  "selected_cases": [
+    "f8efdc2e2a8f399637feb74b",
+    "b9d09c947f9569b83467330c",
+    "1b5c015df92bbf9f7bd55612",
+    "69448df679b7da3ea122b502",
+    "96dc5d81fc4337efe2a87b0f",
+    "9e4d746771296f33423e75a1",
+    "ae52565a0dd65bcc05a8b272",
+    "aac62351814aeabe7a1a2630",
+    "bf8ea45eaf5e6f18d39ab04b",
+    "500296c8f42e2cba74820356",
+    "b8977dbe1b4ebfbedba2f410",
+    "06c25962ac19b9488a3d97e7",
+    "9ccfd6ae28ef92cdd404b54c",
+    "6e120dce56d9166b6d962be0",
+    "9756361f986f56cc895627a2",
+    "446dc1767f686969d4216fcc",
+    "dd04995ba35179151f2942f5",
+    "73d9f492c264e12cfc5e25af",
+    "8bdcced14dba4e4aa98e6f50",
+    "6a67082d599811ff8893ee3b",
+    "6c3392fdbd0f906910bcb23b",
+    "ff99619ba0be2f7283d12471",
+    "c71035cef6badb86502be73d",
+    "ab5bb89632fe1955e11ef24b"
+  ],
+  "recordings": [
+    {
+      "case_id": "f8efdc2e2a8f399637feb74b",
+      "environment_seed": 40016,
+      "source_steps_sha256": "024321d086192bd651eee7cbdc70add3903aea6ec31f4c69134d388d6d4cd974",
+      "run_directory": "audit/runs/f8efdc2e2a8f399637feb74b/20261118T121444Z-1a54e73576",
+      "video": "audit/runs/f8efdc2e2a8f399637feb74b/20261118T121444Z-1a54e73576/rollout.mp4",
+      "video_sha256": "6c6f6b6f44507ba1d22e54a564844ca6702e80907d5d666c558b7b464ae2c6ac",
+      "frames": 200,
+      "success": false,
+      "family": "none",
+      "severity": "low",
+      "events": [
+        {
+          "type": "placement_failure",
+          "onset_frame": 80,
+          "confirmation_frame": 95,
+          "evidence": {
+            "unsuccessful_steps_after_release": 15
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 169,
+          "confirmation_frame": 169,
+          "evidence": {
+            "window_start_frame": 149,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "placement_failure",
+        "onset_frame": 80,
+        "confirmation_frame": 95,
+        "evidence": {
+          "unsuccessful_steps_after_release": 15
+        }
+      },
+      "review_frames": [
+        75,
+        79,
+        80,
+        95,
+        100,
+        200
+      ],
+      "frame_strip": "audit/f8efdc2e2a8f399637feb74b.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "Opening begins above the target at frame 80; the source is on the table beside the target by confirmation frame 95 and remains unstacked at 200. Placement-command onset and delayed confirmation match the declared rule."
+      },
+      "trigger_reached": false,
+      "disturbance_onset_step": null,
+      "frame_strip_sha256": "a951d4d2f5f9501de659454d0737b2a880a581b88ba08bfd2da2c6fdf8442914"
+    },
+    {
+      "case_id": "b9d09c947f9569b83467330c",
+      "environment_seed": 40028,
+      "source_steps_sha256": "a61086daee029074a82ebfae3e7b651801289d311e6a25bdfb00c112bee939e0",
+      "run_directory": "audit/runs/b9d09c947f9569b83467330c/20261118T121459Z-aed456cd53",
+      "video": "audit/runs/b9d09c947f9569b83467330c/20261118T121459Z-aed456cd53/rollout.mp4",
+      "video_sha256": "39806db262e5bdeb102eeb00f66da3db75776397bf9ad836b66a31916ff2143d",
+      "frames": 200,
+      "success": false,
+      "family": "grasp_disruption",
+      "severity": "low",
+      "events": [
+        {
+          "type": "grasp_failure",
+          "onset_frame": 33,
+          "confirmation_frame": 48,
+          "evidence": {
+            "unconfirmed_grasp_steps": 15
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 148,
+          "confirmation_frame": 148,
+          "evidence": {
+            "window_start_frame": 128,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "grasp_failure",
+        "onset_frame": 33,
+        "confirmation_frame": 48,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "review_frames": [
+        28,
+        32,
+        33,
+        48,
+        53,
+        200
+      ],
+      "frame_strip": "audit/b9d09c947f9569b83467330c.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "Fingers close beside the source at frame 33; the source stays on the table through frame 48 and 200. This is a natural missed grasp; the requested lifting disturbance never becomes eligible."
+      },
+      "trigger_reached": false,
+      "disturbance_onset_step": null,
+      "frame_strip_sha256": "ecc99468c96e6298b1187730208c2f2cbe0e3cbefd6a037fe22b94f5dfc5e149"
+    },
+    {
+      "case_id": "1b5c015df92bbf9f7bd55612",
+      "environment_seed": 40000,
+      "source_steps_sha256": "91c890f7b10faf88e723e1dc80cf7656efa7bfad651c4e04529edafb89d10ee5",
+      "run_directory": "audit/runs/1b5c015df92bbf9f7bd55612/20261118T121515Z-35bdef1f11",
+      "video": "audit/runs/1b5c015df92bbf9f7bd55612/20261118T121515Z-35bdef1f11/rollout.mp4",
+      "video_sha256": "c484382ded206b71c0cbaf18fd2bd9343e03a46ef85cda78b0c438a87078cfb3",
+      "frames": 200,
+      "success": false,
+      "family": "source_impulse",
+      "severity": "low",
+      "events": [
+        {
+          "type": "grasp_failure",
+          "onset_frame": 41,
+          "confirmation_frame": 56,
+          "evidence": {
+            "unconfirmed_grasp_steps": 15
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "grasp_failure",
+        "onset_frame": 41,
+        "confirmation_frame": 56,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "review_frames": [
+        36,
+        40,
+        41,
+        56,
+        61,
+        200
+      ],
+      "frame_strip": "audit/1b5c015df92bbf9f7bd55612.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The closing attempt at 41 briefly shows one native grasp flag while the source remains on the table. By 56 the gripper is empty and the source never lifted; the two-consecutive-frame stable-grasp rule correctly rejects the transient contact."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 20,
+      "frame_strip_sha256": "86488f4faafe4fa64a40fac8f809bec179e7366d468d827c0957a2ce48f1fa54"
+    },
+    {
+      "case_id": "69448df679b7da3ea122b502",
+      "environment_seed": 40002,
+      "source_steps_sha256": "b4b035c828f29d2adf1ee60c9f43094e9b42bfe83a9f374cfb0bc6687429ec60",
+      "run_directory": "audit/runs/69448df679b7da3ea122b502/20261118T121529Z-56d90ca7ce",
+      "video": "audit/runs/69448df679b7da3ea122b502/20261118T121529Z-56d90ca7ce/rollout.mp4",
+      "video_sha256": "67776b05e2b42f85491ce67167fca03ecd97d29ab16156e1a93234ce715eb99a",
+      "frames": 200,
+      "success": false,
+      "family": "source_impulse",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "grasp_failure",
+          "onset_frame": 57,
+          "confirmation_frame": 72,
+          "evidence": {
+            "unconfirmed_grasp_steps": 15
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 172,
+          "confirmation_frame": 172,
+          "evidence": {
+            "window_start_frame": 152,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "grasp_failure",
+        "onset_frame": 57,
+        "confirmation_frame": 72,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "review_frames": [
+        52,
+        56,
+        57,
+        72,
+        77,
+        200
+      ],
+      "frame_strip": "audit/69448df679b7da3ea122b502.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "At closing frame 57 the fingers miss the displaced table-height cube. At confirmation 72 they close empty, with no lift through 200; the 15-control confirmation is consistent."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 35,
+      "frame_strip_sha256": "a5791bbce70164d8e923eca3c24c1a53d71fdbabd5b20fa5160635052885a450"
+    },
+    {
+      "case_id": "96dc5d81fc4337efe2a87b0f",
+      "environment_seed": 40004,
+      "source_steps_sha256": "cae37efaaa5a7c0ab9e7aa8b0fd43dfd5bf0e4a886c1b09ffd837201b27eab6f",
+      "run_directory": "audit/runs/96dc5d81fc4337efe2a87b0f/20261118T121543Z-4d82780a7e",
+      "video": "audit/runs/96dc5d81fc4337efe2a87b0f/20261118T121543Z-4d82780a7e/rollout.mp4",
+      "video_sha256": "672058c9579b735ccc93050e998e23da6e89fb9027d39de0632ec88a205df769",
+      "frames": 200,
+      "success": false,
+      "family": "grasp_disruption",
+      "severity": "low",
+      "events": [
+        {
+          "type": "object_drop",
+          "onset_frame": 136,
+          "confirmation_frame": 141,
+          "evidence": {
+            "source_height": 0.019999925047159195,
+            "floor_frames": 2
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 171,
+          "confirmation_frame": 171,
+          "evidence": {
+            "window_start_frame": 151,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "object_drop",
+        "onset_frame": 136,
+        "confirmation_frame": 141,
+        "evidence": {
+          "source_height": 0.019999925047159195,
+          "floor_frames": 2
+        }
+      },
+      "review_frames": [
+        131,
+        135,
+        136,
+        141,
+        146,
+        200
+      ],
+      "frame_strip": "audit/96dc5d81fc4337efe2a87b0f.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The source is held high at frames 131/135, loses grasp at 136, and lands on the table by 141. The final source remains far from the target; drop onset and floor confirmation are consistent."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 52,
+      "frame_strip_sha256": "4330c5d880ad4a1b238dd1d7dec41c91ef5071455f808aa12fe77b028e838751"
+    },
+    {
+      "case_id": "9e4d746771296f33423e75a1",
+      "environment_seed": 40001,
+      "source_steps_sha256": "249c640b00fd593675386c39b968bed7827542dd75b2a16b072ed42be6a0fc23",
+      "run_directory": "audit/runs/9e4d746771296f33423e75a1/20261118T121559Z-9b68ee53be",
+      "video": "audit/runs/9e4d746771296f33423e75a1/20261118T121559Z-9b68ee53be/rollout.mp4",
+      "video_sha256": "7b26f3e222b2d59cbcb88011a31c667221831f969df9be6f3a870c9dd2ca82cf",
+      "frames": 200,
+      "success": false,
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "object_drop",
+          "onset_frame": 44,
+          "confirmation_frame": 46,
+          "evidence": {
+            "source_height": 0.019999947398900986,
+            "floor_frames": 2
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 161,
+          "confirmation_frame": 161,
+          "evidence": {
+            "window_start_frame": 141,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "object_drop",
+        "onset_frame": 44,
+        "confirmation_frame": 46,
+        "evidence": {
+          "source_height": 0.019999947398900986,
+          "floor_frames": 2
+        }
+      },
+      "review_frames": [
+        39,
+        43,
+        44,
+        46,
+        51,
+        200
+      ],
+      "frame_strip": "audit/9e4d746771296f33423e75a1.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The cube is grasped and lifted at frame 43, loses contact at 44 during the opening disruption, and is on the table at confirmation 46. It remains unstacked at 200."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 43,
+      "frame_strip_sha256": "3ca7b1454dcbeb5c51f85e48400245305c696ac7d4adaa98f0b2081255bf2e2a"
+    },
+    {
+      "case_id": "ae52565a0dd65bcc05a8b272",
+      "environment_seed": 40023,
+      "source_steps_sha256": "5b010c37b4135c4b91d9bd05c8c33e92a523b3a510ea379cac018e62fa2db1fb",
+      "run_directory": "audit/runs/ae52565a0dd65bcc05a8b272/20261118T121615Z-214d19fd8b",
+      "video": "audit/runs/ae52565a0dd65bcc05a8b272/20261118T121615Z-214d19fd8b/rollout.mp4",
+      "video_sha256": "5f14851118626713bcdc89895381e5b67ab897a82854bc26351f05bf2878fee5",
+      "frames": 200,
+      "success": false,
+      "family": "none",
+      "severity": "low",
+      "events": [
+        {
+          "type": "object_drop",
+          "onset_frame": 152,
+          "confirmation_frame": 158,
+          "evidence": {
+            "source_height": 0.019999997690320015,
+            "floor_frames": 2
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 182,
+          "confirmation_frame": 182,
+          "evidence": {
+            "window_start_frame": 162,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "object_drop",
+        "onset_frame": 152,
+        "confirmation_frame": 158,
+        "evidence": {
+          "source_height": 0.019999997690320015,
+          "floor_frames": 2
+        }
+      },
+      "review_frames": [
+        147,
+        151,
+        152,
+        158,
+        163,
+        200
+      ],
+      "frame_strip": "audit/ae52565a0dd65bcc05a8b272.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "This clean episode has a real late drop: the source is visibly held above the table at 147/151, falls at 152, and lies on the table by 158. Native flags and height agree with the visual boundary."
+      },
+      "trigger_reached": false,
+      "disturbance_onset_step": null,
+      "frame_strip_sha256": "4ee61d98f14d0a6580022920207fa9f34a02b22227e97726e8a377012a379e18"
+    },
+    {
+      "case_id": "aac62351814aeabe7a1a2630",
+      "environment_seed": 40013,
+      "source_steps_sha256": "0e585463af3e3661494561ad598fe24c4e1954c025056d7c85f825376cfa54c7",
+      "run_directory": "audit/runs/aac62351814aeabe7a1a2630/20261118T121632Z-9f40e6809a",
+      "video": "audit/runs/aac62351814aeabe7a1a2630/20261118T121632Z-9f40e6809a/rollout.mp4",
+      "video_sha256": "543f86636dc6fc3e11a942e43fb09bb3520a5a7630606ed67860b27a94de8e3d",
+      "frames": 200,
+      "success": false,
+      "family": "grasp_disruption",
+      "severity": "low",
+      "events": [
+        {
+          "type": "stalled_execution",
+          "onset_frame": 100,
+          "confirmation_frame": 100,
+          "evidence": {
+            "window_start_frame": 80,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "stalled_execution",
+        "onset_frame": 100,
+        "confirmation_frame": 100,
+        "evidence": {
+          "window_start_frame": 80,
+          "window_steps": 20
+        }
+      },
+      "review_frames": [
+        80,
+        99,
+        100,
+        100,
+        105,
+        200
+      ],
+      "frame_strip": "audit/aac62351814aeabe7a1a2630.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The source and TCP show little progress across frames 80 to 100 and remain unstacked at 200. The event is a 20-step stall, not a confirmed grasp failure; the lifting disturbance is unreached."
+      },
+      "trigger_reached": false,
+      "disturbance_onset_step": null,
+      "frame_strip_sha256": "bbf94a5fb30a9e64cbdd774e1ee8bdf70ea8efc6989d34b2f3ec86ba2eaf1189"
+    },
+    {
+      "case_id": "bf8ea45eaf5e6f18d39ab04b",
+      "environment_seed": 40022,
+      "source_steps_sha256": "79794774b941ac2e664576ea58577df9a002b2d979b534e08e93dcc158f2d021",
+      "run_directory": "audit/runs/bf8ea45eaf5e6f18d39ab04b/20261118T121648Z-825e453f99",
+      "video": "audit/runs/bf8ea45eaf5e6f18d39ab04b/20261118T121648Z-825e453f99/rollout.mp4",
+      "video_sha256": "3826e52c34a198c18bd87de63ee71bf4748db92e70732cf8c59deaf41d0951b8",
+      "frames": 200,
+      "success": false,
+      "family": "none",
+      "severity": "low",
+      "events": [
+        {
+          "type": "placement_failure",
+          "onset_frame": 71,
+          "confirmation_frame": 86,
+          "evidence": {
+            "unsuccessful_steps_after_release": 15
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 195,
+          "confirmation_frame": 195,
+          "evidence": {
+            "window_start_frame": 175,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "placement_failure",
+        "onset_frame": 71,
+        "confirmation_frame": 86,
+        "evidence": {
+          "unsuccessful_steps_after_release": 15
+        }
+      },
+      "review_frames": [
+        66,
+        70,
+        71,
+        86,
+        91,
+        200
+      ],
+      "frame_strip": "audit/bf8ea45eaf5e6f18d39ab04b.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "Opening starts near the target at frame 71. The source slips to the table beside the target by confirmation 86 and stays unstacked through 200; the delayed placement-failure label is supported."
+      },
+      "trigger_reached": false,
+      "disturbance_onset_step": null,
+      "frame_strip_sha256": "2868bb4f91faf704f6aaa5ea76ee6ca220b550c9ce26bc02ee8ee7c7484329fd"
+    },
+    {
+      "case_id": "500296c8f42e2cba74820356",
+      "environment_seed": 40005,
+      "source_steps_sha256": "690e724fc9802c3b40c7b266b5851f588b91be51ee4e8c46224b9469b23d8dbe",
+      "run_directory": "audit/runs/500296c8f42e2cba74820356/20261118T121702Z-176b92588f",
+      "video": "audit/runs/500296c8f42e2cba74820356/20261118T121702Z-176b92588f/rollout.mp4",
+      "video_sha256": "ea487f367aa9c3db2e9a5631d567dc9bbffdc39b235e58932bab16e4ae86ebf8",
+      "frames": 200,
+      "success": false,
+      "family": "source_impulse",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "grasp_failure",
+          "onset_frame": 49,
+          "confirmation_frame": 64,
+          "evidence": {
+            "unconfirmed_grasp_steps": 15
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 152,
+          "confirmation_frame": 152,
+          "evidence": {
+            "window_start_frame": 132,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "grasp_failure",
+        "onset_frame": 49,
+        "confirmation_frame": 64,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "review_frames": [
+        44,
+        48,
+        49,
+        64,
+        69,
+        200
+      ],
+      "frame_strip": "audit/500296c8f42e2cba74820356.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The gripper closes on the displaced source's edge at frame 49 and is fully closed empty at 64. The source remains on the table through 200; no sustained grasp is visible."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 28,
+      "frame_strip_sha256": "4f4cf9bbafc3214ef82650aad0fadb18e9771d87463486971faba3910e6a85ee"
+    },
+    {
+      "case_id": "b8977dbe1b4ebfbedba2f410",
+      "environment_seed": 40014,
+      "source_steps_sha256": "d68ae37977ce6c3c025adb6171c026c92651923051bf608b7f4006da04fc32f6",
+      "run_directory": "audit/runs/b8977dbe1b4ebfbedba2f410/20261118T121715Z-4d313ef593",
+      "video": "audit/runs/b8977dbe1b4ebfbedba2f410/20261118T121715Z-4d313ef593/rollout.mp4",
+      "video_sha256": "b11e45647f3f23063a2fd80814b51889b4693009e89328065e6b49fd61bc0c6f",
+      "frames": 200,
+      "success": false,
+      "family": "grasp_disruption",
+      "severity": "low",
+      "events": [
+        {
+          "type": "object_drop",
+          "onset_frame": 68,
+          "confirmation_frame": 71,
+          "evidence": {
+            "source_height": 0.02162932977080345,
+            "floor_frames": 2
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 175,
+          "confirmation_frame": 175,
+          "evidence": {
+            "window_start_frame": 155,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "object_drop",
+        "onset_frame": 68,
+        "confirmation_frame": 71,
+        "evidence": {
+          "source_height": 0.02162932977080345,
+          "floor_frames": 2
+        }
+      },
+      "review_frames": [
+        63,
+        67,
+        68,
+        71,
+        76,
+        200
+      ],
+      "frame_strip": "audit/b8977dbe1b4ebfbedba2f410.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "A previously held cube is visibly elevated at 63/67 and loses contact at 68. By confirmation 71 it is down near table height and remains separate from the target at 200."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 58,
+      "frame_strip_sha256": "089b3425ec3d46225d864f9e6cb74de26fdc637812c67332f7628a4185bb4fa0"
+    },
+    {
+      "case_id": "06c25962ac19b9488a3d97e7",
+      "environment_seed": 40003,
+      "source_steps_sha256": "50e2b2d7b7ebe0f929959e3b829ede01fac94b81550a02a04a3579d8dde8385a",
+      "run_directory": "audit/runs/06c25962ac19b9488a3d97e7/20261118T121726Z-518b1917f6",
+      "video": "audit/runs/06c25962ac19b9488a3d97e7/20261118T121726Z-518b1917f6/rollout.mp4",
+      "video_sha256": "ecf543f8602da369d6df9d1363f6951d90183da8e06f450128ed094f9027e075",
+      "frames": 200,
+      "success": false,
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "object_drop",
+          "onset_frame": 60,
+          "confirmation_frame": 63,
+          "evidence": {
+            "source_height": 0.019999917596578598,
+            "floor_frames": 2
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 170,
+          "confirmation_frame": 170,
+          "evidence": {
+            "window_start_frame": 150,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "object_drop",
+        "onset_frame": 60,
+        "confirmation_frame": 63,
+        "evidence": {
+          "source_height": 0.019999917596578598,
+          "floor_frames": 2
+        }
+      },
+      "review_frames": [
+        55,
+        59,
+        60,
+        63,
+        68,
+        200
+      ],
+      "frame_strip": "audit/06c25962ac19b9488a3d97e7.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The lifted cube is grasped at 59 and falls as the opening disturbance starts at 60. It is on the table by confirmation 63, matching the native-contact and two-floor-frame rule."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 59,
+      "frame_strip_sha256": "5f785cb7f173008acefef6bb6ff5c2467db831865e883d5293c36f0c766c7ee6"
+    },
+    {
+      "case_id": "9ccfd6ae28ef92cdd404b54c",
+      "environment_seed": 40029,
+      "source_steps_sha256": "7198ee5a7957fe1a207605378a2fe4f6af7983c386d7c480026cb6c0a8ba2cf8",
+      "run_directory": "audit/runs/9ccfd6ae28ef92cdd404b54c/20261118T121738Z-b53ed68ab6",
+      "video": "audit/runs/9ccfd6ae28ef92cdd404b54c/20261118T121738Z-b53ed68ab6/rollout.mp4",
+      "video_sha256": "e187f83da47e4e24a932afe3ed055e27bfea23dc694543a5b2fc8a54aa38c79b",
+      "frames": 200,
+      "success": false,
+      "family": "none",
+      "severity": "low",
+      "events": [
+        {
+          "type": "placement_failure",
+          "onset_frame": 88,
+          "confirmation_frame": 103,
+          "evidence": {
+            "unsuccessful_steps_after_release": 15
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 156,
+          "confirmation_frame": 156,
+          "evidence": {
+            "window_start_frame": 136,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "placement_failure",
+        "onset_frame": 88,
+        "confirmation_frame": 103,
+        "evidence": {
+          "unsuccessful_steps_after_release": 15
+        }
+      },
+      "review_frames": [
+        83,
+        87,
+        88,
+        103,
+        108,
+        200
+      ],
+      "frame_strip": "audit/9ccfd6ae28ef92cdd404b54c.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The placement opening command begins at 88, but the cube remains grasped above the target at 103 and 200. This supports the frozen command-based placement/release-failure definition; it is an inability-to-release case and not a landed drop."
+      },
+      "trigger_reached": false,
+      "disturbance_onset_step": null,
+      "frame_strip_sha256": "88874ce9d342019cb91560f3dd4d8507397556a58c08a41ac5a1ba31068c2202"
+    },
+    {
+      "case_id": "6e120dce56d9166b6d962be0",
+      "environment_seed": 40006,
+      "source_steps_sha256": "fe27e27cc0cf9ccdb385215093e82bedc9fdb14218a93edc8949be6852321da7",
+      "run_directory": "audit/runs/6e120dce56d9166b6d962be0/20261118T121751Z-0dd317cc12",
+      "video": "audit/runs/6e120dce56d9166b6d962be0/20261118T121751Z-0dd317cc12/rollout.mp4",
+      "video_sha256": "42084ff8a6e8f27c89d76c9337a7c572a7f9097347775ce7281707cbd1d56a07",
+      "frames": 200,
+      "success": false,
+      "family": "source_impulse",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "grasp_failure",
+          "onset_frame": 44,
+          "confirmation_frame": 59,
+          "evidence": {
+            "unconfirmed_grasp_steps": 15
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 154,
+          "confirmation_frame": 154,
+          "evidence": {
+            "window_start_frame": 134,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "grasp_failure",
+        "onset_frame": 44,
+        "confirmation_frame": 59,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "review_frames": [
+        39,
+        43,
+        44,
+        59,
+        64,
+        200
+      ],
+      "frame_strip": "audit/6e120dce56d9166b6d962be0.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "Closing starts at frame 44 beside the source, with the object still at table height. The gripper is closed empty at 59 and the source stays unstacked at 200."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 17,
+      "frame_strip_sha256": "5d68d291fbda71c60099487a0083cdcac59f3a0d814e3386c3871460eedf281b"
+    },
+    {
+      "case_id": "9756361f986f56cc895627a2",
+      "environment_seed": 40007,
+      "source_steps_sha256": "736b9454ae7254e82d4053514c230f8836243ccbef30e5af0c9c642e42c8b229",
+      "run_directory": "audit/runs/9756361f986f56cc895627a2/20261118T121802Z-a28a65e648",
+      "video": "audit/runs/9756361f986f56cc895627a2/20261118T121802Z-a28a65e648/rollout.mp4",
+      "video_sha256": "63f6124f4c915b6eb3d0f289ea8c0ff2a5e517e49f37545935f72dd5f395ba06",
+      "frames": 200,
+      "success": false,
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "object_drop",
+          "onset_frame": 54,
+          "confirmation_frame": 56,
+          "evidence": {
+            "source_height": 0.019999947398900986,
+            "floor_frames": 2
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 177,
+          "confirmation_frame": 177,
+          "evidence": {
+            "window_start_frame": 157,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "object_drop",
+        "onset_frame": 54,
+        "confirmation_frame": 56,
+        "evidence": {
+          "source_height": 0.019999947398900986,
+          "floor_frames": 2
+        }
+      },
+      "review_frames": [
+        49,
+        53,
+        54,
+        56,
+        61,
+        200
+      ],
+      "frame_strip": "audit/9756361f986f56cc895627a2.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The cube is held above the table at 53; loss occurs at 54 and floor contact is confirmed at 56. The six selected frames show a clear disturbance-associated drop."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 53,
+      "frame_strip_sha256": "dd27af56fd5ab0b5c2bcb15b1c484dee7b784202697b6aa4433ee8ca78fdf37f"
+    },
+    {
+      "case_id": "446dc1767f686969d4216fcc",
+      "environment_seed": 40009,
+      "source_steps_sha256": "a5afffc89ae090c3447dc8d2e9fefbe6941b7b2d59c005d5384cb0d6bdd2863f",
+      "run_directory": "audit/runs/446dc1767f686969d4216fcc/20261118T121815Z-77117dd18b",
+      "video": "audit/runs/446dc1767f686969d4216fcc/20261118T121815Z-77117dd18b/rollout.mp4",
+      "video_sha256": "d034ea9658f3b19b43d4337a089c92c2ce729dcb114c2d43f9b43c22e5d9382e",
+      "frames": 200,
+      "success": false,
+      "family": "source_impulse",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "grasp_failure",
+          "onset_frame": 41,
+          "confirmation_frame": 56,
+          "evidence": {
+            "unconfirmed_grasp_steps": 15
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "grasp_failure",
+        "onset_frame": 41,
+        "confirmation_frame": 56,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "review_frames": [
+        36,
+        40,
+        41,
+        56,
+        61,
+        200
+      ],
+      "frame_strip": "audit/446dc1767f686969d4216fcc.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "There is a transient native grasp flag at closing frame 41, but the source stays at table height and the gripper is empty at 56. The requirement for two consecutive contact flags correctly yields a missed-grasp event."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 18,
+      "frame_strip_sha256": "6487d16d1ae76379d2dd5d0eeb7517d90fe0b525026bc33d9c7751c08d9afa86"
+    },
+    {
+      "case_id": "dd04995ba35179151f2942f5",
+      "environment_seed": 40008,
+      "source_steps_sha256": "50c2ea2cd6ddf45df7e5de7cd3c499a8f2370c66acbb4f05ba88698cd0bef19c",
+      "run_directory": "audit/runs/dd04995ba35179151f2942f5/20261118T121826Z-dfbce00615",
+      "video": "audit/runs/dd04995ba35179151f2942f5/20261118T121826Z-dfbce00615/rollout.mp4",
+      "video_sha256": "da2ce86d07e2ff0e4329649d1efdb89d4129454be6c2c994f39a0e344bab4c5a",
+      "frames": 200,
+      "success": false,
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "object_drop",
+          "onset_frame": 60,
+          "confirmation_frame": 63,
+          "evidence": {
+            "source_height": 0.01999993622303009,
+            "floor_frames": 2
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 193,
+          "confirmation_frame": 193,
+          "evidence": {
+            "window_start_frame": 173,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "object_drop",
+        "onset_frame": 60,
+        "confirmation_frame": 63,
+        "evidence": {
+          "source_height": 0.01999993622303009,
+          "floor_frames": 2
+        }
+      },
+      "review_frames": [
+        55,
+        59,
+        60,
+        63,
+        68,
+        200
+      ],
+      "frame_strip": "audit/dd04995ba35179151f2942f5.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The source is held and rising at frame 59; the opening disturbance causes contact loss at 60 and a near-floor landing by 63. It remains separate from the target at 200."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 59,
+      "frame_strip_sha256": "be9b91f8480af4dd1834274d1e7f1ef058aca34f8308d1d7d0789c09da2470ec"
+    },
+    {
+      "case_id": "73d9f492c264e12cfc5e25af",
+      "environment_seed": 40012,
+      "source_steps_sha256": "e42114036845963cb6254fe0528fb22a5a08163ad5816b93a5f4996d51d45c4c",
+      "run_directory": "audit/runs/73d9f492c264e12cfc5e25af/20261118T121838Z-2f3967fa3d",
+      "video": "audit/runs/73d9f492c264e12cfc5e25af/20261118T121838Z-2f3967fa3d/rollout.mp4",
+      "video_sha256": "d217147b258f6b17801678004b518345c55809f29c61ee6acf25c6dd82df30f0",
+      "frames": 200,
+      "success": false,
+      "family": "source_impulse",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "grasp_failure",
+          "onset_frame": 36,
+          "confirmation_frame": 51,
+          "evidence": {
+            "unconfirmed_grasp_steps": 15
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 139,
+          "confirmation_frame": 139,
+          "evidence": {
+            "window_start_frame": 119,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "grasp_failure",
+        "onset_frame": 36,
+        "confirmation_frame": 51,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "review_frames": [
+        31,
+        35,
+        36,
+        51,
+        56,
+        200
+      ],
+      "frame_strip": "audit/73d9f492c264e12cfc5e25af.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The closing command at 36 is offset from the cube, and the gripper is empty at confirmation 51. The source never leaves table height in the reviewed boundary and terminal frames."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 14,
+      "frame_strip_sha256": "71e72a52d742bd6ed57a0d78cbb020c1d216d05273cefcebf8424d95e04cd193"
+    },
+    {
+      "case_id": "8bdcced14dba4e4aa98e6f50",
+      "environment_seed": 40010,
+      "source_steps_sha256": "cb0e9c78e89c2fa0d809b09dcb5a86e578d240d34aa0a4445a84b7af325962b9",
+      "run_directory": "audit/runs/8bdcced14dba4e4aa98e6f50/20261118T121849Z-ad701c005b",
+      "video": "audit/runs/8bdcced14dba4e4aa98e6f50/20261118T121849Z-ad701c005b/rollout.mp4",
+      "video_sha256": "ae5c58de0a4dda7f3639a0611afe7fc8824c13a2b1c4872e43bf404fa5ec89fb",
+      "frames": 200,
+      "success": false,
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "object_drop",
+          "onset_frame": 59,
+          "confirmation_frame": 61,
+          "evidence": {
+            "source_height": 0.020000116899609566,
+            "floor_frames": 2
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 184,
+          "confirmation_frame": 184,
+          "evidence": {
+            "window_start_frame": 164,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "object_drop",
+        "onset_frame": 59,
+        "confirmation_frame": 61,
+        "evidence": {
+          "source_height": 0.020000116899609566,
+          "floor_frames": 2
+        }
+      },
+      "review_frames": [
+        54,
+        58,
+        59,
+        61,
+        66,
+        200
+      ],
+      "frame_strip": "audit/8bdcced14dba4e4aa98e6f50.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The grasped source is elevated at 58, drops as the gripper opens at 59, and reaches near-floor height by 61. The terminal frame confirms unsuccessful stacking."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 58,
+      "frame_strip_sha256": "235178c330db330f4c3fc4ff186dfcfe79144645197f630b75ef66eaa3533129"
+    },
+    {
+      "case_id": "6a67082d599811ff8893ee3b",
+      "environment_seed": 40024,
+      "source_steps_sha256": "13f06de3ac9f442f58b1b4488e2baf755cd04c5d00ef17d22116006c7313f106",
+      "run_directory": "audit/runs/6a67082d599811ff8893ee3b/20261118T121901Z-62b87ca0ce",
+      "video": "audit/runs/6a67082d599811ff8893ee3b/20261118T121901Z-62b87ca0ce/rollout.mp4",
+      "video_sha256": "65485467efef489f36dd564e34e1ac2f3feea7f260331f557838fedfdae3f093",
+      "frames": 200,
+      "success": false,
+      "family": "source_impulse",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "stalled_execution",
+          "onset_frame": 60,
+          "confirmation_frame": 60,
+          "evidence": {
+            "window_start_frame": 40,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "grasp_failure",
+          "onset_frame": 49,
+          "confirmation_frame": 64,
+          "evidence": {
+            "unconfirmed_grasp_steps": 15
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "grasp_failure",
+        "onset_frame": 49,
+        "confirmation_frame": 64,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "review_frames": [
+        44,
+        48,
+        49,
+        64,
+        69,
+        200
+      ],
+      "frame_strip": "audit/6a67082d599811ff8893ee3b.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The fingers close alongside the displaced cube at 49 and are empty at 64. The source remains on the table while the robot retracts, supporting the missed-grasp annotation."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 24,
+      "frame_strip_sha256": "68bbe8369562eeaf884c1260b267de9a0ea6584c60b37233530d1a284904fdfb"
+    },
+    {
+      "case_id": "6c3392fdbd0f906910bcb23b",
+      "environment_seed": 40011,
+      "source_steps_sha256": "371f1007d9e274873fcaaef4e4bb93a71d358c13fbecad9d1b1ebff649ef6af6",
+      "run_directory": "audit/runs/6c3392fdbd0f906910bcb23b/20261118T121917Z-45c628afea",
+      "video": "audit/runs/6c3392fdbd0f906910bcb23b/20261118T121917Z-45c628afea/rollout.mp4",
+      "video_sha256": "da11866524f73c1ed75c2d7bc3bd1c8d05a3fdf9c6d5294d0160f4e56e3e8014",
+      "frames": 200,
+      "success": false,
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "object_drop",
+          "onset_frame": 53,
+          "confirmation_frame": 55,
+          "evidence": {
+            "source_height": 0.020000001415610313,
+            "floor_frames": 2
+          }
+        },
+        {
+          "type": "stalled_execution",
+          "onset_frame": 171,
+          "confirmation_frame": 171,
+          "evidence": {
+            "window_start_frame": 151,
+            "window_steps": 20
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "object_drop",
+        "onset_frame": 53,
+        "confirmation_frame": 55,
+        "evidence": {
+          "source_height": 0.020000001415610313,
+          "floor_frames": 2
+        }
+      },
+      "review_frames": [
+        48,
+        52,
+        53,
+        55,
+        60,
+        200
+      ],
+      "frame_strip": "audit/6c3392fdbd0f906910bcb23b.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The cube is grasped at frame 52 and visibly falling after contact loss at 53. By confirmation 55 it is back on the table; the final source is unstacked."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 52,
+      "frame_strip_sha256": "98630f981f234e9360d54d7805fa5c36d71f480220cfb31123e209ba74689046"
+    },
+    {
+      "case_id": "ff99619ba0be2f7283d12471",
+      "environment_seed": 40034,
+      "source_steps_sha256": "407f9ebb0c54041e4b95a2d61ca63f9c79c27c408567a19d9824d0d52a9d6905",
+      "run_directory": "audit/runs/ff99619ba0be2f7283d12471/20261118T121930Z-54fd2817cb",
+      "video": "audit/runs/ff99619ba0be2f7283d12471/20261118T121930Z-54fd2817cb/rollout.mp4",
+      "video_sha256": "8a646a5dd4a4f90bbacfced997f691da7c2e4f6cd7a56be340e2c0894dfc072c",
+      "frames": 200,
+      "success": false,
+      "family": "source_impulse",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "grasp_failure",
+          "onset_frame": 36,
+          "confirmation_frame": 51,
+          "evidence": {
+            "unconfirmed_grasp_steps": 15
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "grasp_failure",
+        "onset_frame": 36,
+        "confirmation_frame": 51,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "review_frames": [
+        31,
+        35,
+        36,
+        51,
+        56,
+        200
+      ],
+      "frame_strip": "audit/ff99619ba0be2f7283d12471.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The initial closing attempt at 36 misses, with no grasp at confirmation 51. A later grasp is visible at the episode limit, but the task remains incomplete. The earlier event remains valid despite partial spontaneous recovery."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 20,
+      "frame_strip_sha256": "35b0a1054439bc6c305c0d604fd0bf4a9914aa3d9aeed52195f1b0eb5ecf44d1"
+    },
+    {
+      "case_id": "c71035cef6badb86502be73d",
+      "environment_seed": 40015,
+      "source_steps_sha256": "f40a6661d6344d0495b20e1a55c37658ad380303a0fbbd99c48264eec382f323",
+      "run_directory": "audit/runs/c71035cef6badb86502be73d/20261118T121944Z-6e2e365268",
+      "video": "audit/runs/c71035cef6badb86502be73d/20261118T121944Z-6e2e365268/rollout.mp4",
+      "video_sha256": "98cb52109de8f308119c7a2faf9443486cafd36a0745432445fc15ddc4fab084",
+      "frames": 200,
+      "success": false,
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "object_drop",
+          "onset_frame": 52,
+          "confirmation_frame": 54,
+          "evidence": {
+            "source_height": 0.020000118762254715,
+            "floor_frames": 2
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "object_drop",
+        "onset_frame": 52,
+        "confirmation_frame": 54,
+        "evidence": {
+          "source_height": 0.020000118762254715,
+          "floor_frames": 2
+        }
+      },
+      "review_frames": [
+        47,
+        51,
+        52,
+        54,
+        59,
+        200
+      ],
+      "frame_strip": "audit/c71035cef6badb86502be73d.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "A clear lifted grasp at 51 is followed by gripper opening and loss at 52. The source reaches near-floor height by confirmation 54 and is unstacked at 200."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 51,
+      "frame_strip_sha256": "74b3b825772c360fa1d8441ffc5efaa554938eb04b8add593a9fa86309665447"
+    },
+    {
+      "case_id": "ab5bb89632fe1955e11ef24b",
+      "environment_seed": 40036,
+      "source_steps_sha256": "989151b6013ab1dc4105e08c1a57fb2db1b3b6bbe32a3a30181e7e7101c207df",
+      "run_directory": "audit/runs/ab5bb89632fe1955e11ef24b/20261118T121958Z-74aaa7198d",
+      "video": "audit/runs/ab5bb89632fe1955e11ef24b/20261118T121958Z-74aaa7198d/rollout.mp4",
+      "video_sha256": "2c231f28dc776668af2ba7dda9f40ec332de7d9886838377094694d56c158863",
+      "frames": 200,
+      "success": false,
+      "family": "source_impulse",
+      "severity": "medium",
+      "events": [
+        {
+          "type": "grasp_failure",
+          "onset_frame": 45,
+          "confirmation_frame": 60,
+          "evidence": {
+            "unconfirmed_grasp_steps": 15
+          }
+        },
+        {
+          "type": "timeout",
+          "onset_frame": 200,
+          "confirmation_frame": 200,
+          "evidence": {
+            "episode_limit": 200
+          }
+        }
+      ],
+      "review_event": {
+        "type": "grasp_failure",
+        "onset_frame": 45,
+        "confirmation_frame": 60,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "review_frames": [
+        40,
+        44,
+        45,
+        60,
+        65,
+        200
+      ],
+      "frame_strip": "audit/ab5bb89632fe1955e11ef24b.jpg",
+      "max_rendered_rerun_observation_drift": 0.0,
+      "onset_and_confirmation_match_source": true,
+      "visual_review": {
+        "status": "consistent_with_frozen_operational_definition",
+        "note": "The attempt at 45 closes beside the source; at confirmation 60 the gripper is empty and the cube is still on the table. Final separation from the target supports the failed episode outcome."
+      },
+      "trigger_reached": true,
+      "disturbance_onset_step": 23,
+      "frame_strip_sha256": "973d40d76c20038bf6b6d919692c95252c9f91a1bf30be40ef74a5bbef26274a"
+    }
+  ],
+  "review_pages": [
+    "audit/review-page-01.jpg",
+    "audit/review-page-02.jpg",
+    "audit/review-page-03.jpg",
+    "audit/review-page-04.jpg",
+    "audit/review-page-05.jpg",
+    "audit/review-page-06.jpg"
+  ],
+  "reviewer": "Codex agent visual inspection",
+  "method": "Reviewed six boundary/terminal frames from each decoded video, alongside full-trace native-grasp, timing, label and observation checks. No human review is claimed.",
+  "review_notes_sha256": "a19e96b9285c287014f2505714d2150303ba10228bbd3eed704354bb2aacd52f",
+  "audited_failure_episodes": 24,
+  "distinct_failure_seeds": 24,
+  "reviewed_event_types": {
+    "placement_failure": 3,
+    "grasp_failure": 10,
+    "object_drop": 10,
+    "stalled_execution": 1
+  },
+  "decoded_frames": 4800,
+  "visually_inspected_frames": 144,
+  "systematic_label_boundary_error_found": false,
+  "limits": [
+    "Placement failures include inability to release after an opening command",
+    "Native contact flags can be transient; stable grasp requires two frames",
+    "Visual review uses selected boundary frames with complete numerical trace checks"
+  ]
+}

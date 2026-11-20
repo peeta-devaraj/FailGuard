@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "status": "proposal_registration_requires_phase_a_pass",
+  "output": "experiments/v2/opportunity-window-05",
+  "partition": "v2-development",
+  "feasibility": {
+    "source": "experiments/v2/decision-pilot-01",
+    "states": ["source_displacement-210004", "grasp_disruption-210001"],
+    "unprotected_controls_per_restore": 20,
+    "restores_per_state": 2,
+    "maximum_controls": 80,
+    "gate": "PASS only if both saved states are live and after full disturbance execution, two cold restorations match all captured components exactly, restore drift is <=1e-6, all unprotected control/observation/monitor histories and effective physical-state hashes match exactly, and no disturbance executes again. Fixed retry priority and terminal/ineligible accounting must pass focused tests. Otherwise BLOCKED, no fresh experiment."
+  },
+  "experiment": {
+    "seeds": [213000, 213001, 213002, 213003, 213004, 213005],
+    "families": ["source_impulse", "grasp_disruption"],
+    "severities": ["low", "medium", "high"],
+    "delays": [0, 2, 5, 10, 20],
+    "methods": ["no_recovery", "delay_0", "delay_2", "delay_5", "delay_10", "delay_20", "detector_anchor"],
+    "cases": 36,
+    "primary_continuations": 252,
+    "maximum_continuations": 256,
+    "maximum_controls": 58400,
+    "episode_horizon": 200,
+    "maximum_interventions": 2,
+    "anchor": "First live control boundary after the frozen disturbance completes: source impulse onset+1, grasp override onset+1/2/3 for low/medium/high. Capture before the current control with its causal cached BC/monitor prediction. If an episode ends or the trigger is unreached, retain its complete prefix as a no-continuation trial for every method. Never branch with an unfinished disturbance.",
+    "pairing": "All methods cold-restore the same common post-disturbance state per case. Before any physical recovery, compare actual physical/controller/BC-queue/monitor/experiment/RNG/cached-prediction hashes against the unprotected reference at each control. Virtual continue-option bookkeeping is excluded from this effective-state hash only; its base commands and causal observations must remain identical. Complete pre-anchor histories are identical. No clock, pose, queue, threshold or physical state is edited.",
+    "scheduled_recovery": "At anchor+delay, activate the exact frozen fixed_retry rule and original RecoveryExecutor. If no physical action is eligible, the frozen rule chooses continue for 10 controls and retries at option boundaries. Do not replace this with a new wait-until-eligible strategy. Record scheduled activation and actual first physical start separately. All waiting consumes the original horizon. Ineligible and ended-before-intervention cases stay in every success denominator.",
+    "detector_comparator": "detector_anchor activates fixed retry on the first frozen combined alert. A prefix alert is clipped to the common anchor, flagged as left-censored, and excluded from the primary detector-headroom contrast. Otherwise wait causally for an alert; no alert means no activation. This constrained common-prefix comparison is not deployed detector efficacy before disturbance completion. No threshold or model changes.",
+    "repeats": "Repeat no_recovery and delay_20 for seed 213000 at high severity in both families. Four fixed repeats within the continuation/control caps, even for terminal/unreached cases. No replacement or sample extension.",
+    "metrics": "Native task success; scheduled activation reached; physical eligibility at activation and before first attempt; first physical time; option completion and reasons; interventions; all episode controls; success-only completion time; cost .001 per control + .05 per physical attempt; natural termination and horizon exhaustion before activation/physical recovery. Report families and severities separately. All outcomes and unsuccessful options remain saved.",
+    "detector_timing": "Use unprotected reference traces only. Record disturbance onset/completion, retrospective physical event onset and confirmation, first emitted alert, first alert after disturbance, predictive lead strictly before physical onset, and reactive latency at/after onset separately. Retain unconfirmed event candidates. Distinguish post-retrospective-onset recoveries from recoveries after an actually confirmed event before the first physical attempt.",
+    "uncertainty": {"bootstrap_samples": 2000, "seed": 20261119, "cluster": "Resample whole environment seeds, keeping paired methods, all families and severities together. Percentile 95% intervals. Report actual eligible denominators and undefined conditional draws. Six groups give coarse exploratory intervals; no multiplicity-adjusted generalization claim."},
+    "primary_contrasts": ["delay_0 minus delay_20 native success", "delay_0 minus no_recovery native success", "delay_0 minus detector_anchor on uncensored reference-alert cases, including no-alert cases"],
+    "research_gate": "GO for subsequent detector research only if the uncensored delay_0 versus detector_anchor contrast has >=4 independent seed groups, >=.10 success lift with a 95% lower bound >0, native wins in >=2 distinct environment seeds, and >=2 reference physical-failure cases where delayed/absent reactive alerts coincide with immediate native rescue but detector-comparator failure. Otherwise NO-GO for prioritizing detector research from this pilot. Delay curves and other contrasts remain descriptive. Positive reactive timing evidence does not by itself establish predictive-detection benefit.",
+    "stopping": "Fixed 36-case list and 252 primary plus four repeated continuations. Max 7200 prefix + 50400 primary + 800 repeat controls = 58400. Stop on changed inputs, incomplete disturbance before a live branch, contract/restoration drift, unequal pre-physical histories/state, control/intervention violation or irreproducibility. Preserve all attempts and errors. No outcome-dependent seeds, delays, severity or count adjustments. No model training, threshold tuning, new recovery strategy or held-out evaluation."
+  }
+}

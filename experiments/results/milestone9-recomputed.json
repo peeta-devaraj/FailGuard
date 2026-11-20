@@ -1,0 +1,102 @@
+{
+  "status": "passed",
+  "episodes": 828,
+  "controls_reconstructed": 106135,
+  "pairs_checked": 816,
+  "independent_primary_metrics": {
+    "full/core/clean": {
+      "no_recovery": {
+        "success_lift": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fixed_retry": {
+        "success_lift": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "random_valid": {
+        "success_lift": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "full/core/disturbed": {
+      "no_recovery": {
+        "success_lift": 0.08333333333333333,
+        "interval_95": [
+          0.0,
+          0.19444444444444445
+        ]
+      },
+      "fixed_retry": {
+        "success_lift": -0.4722222222222222,
+        "interval_95": [
+          -0.5555555555555556,
+          -0.3888888888888889
+        ]
+      },
+      "random_valid": {
+        "success_lift": 0.1388888888888889,
+        "interval_95": [
+          0.027777777777777776,
+          0.25
+        ]
+      }
+    },
+    "full/nominal/clean": {
+      "no_recovery": {
+        "success_lift": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fixed_retry": {
+        "success_lift": -0.03333333333333333,
+        "interval_95": [
+          -0.1,
+          0.0
+        ]
+      },
+      "random_valid": {
+        "success_lift": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "full/geometry/clean": {
+      "no_recovery": {
+        "success_lift": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "fixed_retry": {
+        "success_lift": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "random_valid": {
+        "success_lift": 0.1,
+        "interval_95": [
+          0.0,
+          0.3
+        ]
+      }
+    }
+  },
+  "protected_artifacts_unchanged": 241,
+  "reconstructed": "Frozen physical executor, bounds, option durations, intervention counts, phase scheduling, disturbance execution, evaluator events, terminal outcomes and paired success intervals"
+}

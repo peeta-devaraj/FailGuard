@@ -1,0 +1,977 @@
+{
+  "milestone": 3,
+  "status": "verified development protocol",
+  "protocol": "stackcube-disturbances-v1",
+  "development_seeds": [
+    30000,
+    30001,
+    30002,
+    30003,
+    30004,
+    30005,
+    30006,
+    30007,
+    30008,
+    30009
+  ],
+  "pilot_episodes": 70,
+  "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+  "initial_physical_states_matched": true,
+  "cells": [
+    {
+      "family": "none",
+      "severity": "low",
+      "episodes": 10,
+      "successes": 7,
+      "trigger_reached": 0,
+      "workspace_violations": 0,
+      "failure_event_counts": {
+        "stalled_execution": 2,
+        "timeout": 3,
+        "grasp_failure": 1
+      },
+      "unreached": null,
+      "successes_on_clean_success_seeds": 7,
+      "clean_success_seed_denominator": 7,
+      "measured_horizontal_range_metres": null
+    },
+    {
+      "family": "source_impulse",
+      "severity": "low",
+      "episodes": 10,
+      "successes": 7,
+      "trigger_reached": 8,
+      "workspace_violations": 0,
+      "failure_event_counts": {
+        "stalled_execution": 2,
+        "timeout": 3,
+        "object_drop": 1
+      },
+      "unreached": 2,
+      "successes_on_clean_success_seeds": 7,
+      "clean_success_seed_denominator": 7,
+      "measured_horizontal_range_metres": [
+        0.020528405904769897,
+        0.020579438656568527
+      ]
+    },
+    {
+      "family": "source_impulse",
+      "severity": "medium",
+      "episodes": 10,
+      "successes": 3,
+      "trigger_reached": 8,
+      "workspace_violations": 0,
+      "failure_event_counts": {
+        "grasp_failure": 5,
+        "timeout": 7,
+        "stalled_execution": 5
+      },
+      "unreached": 2,
+      "successes_on_clean_success_seeds": 3,
+      "clean_success_seed_denominator": 7,
+      "measured_horizontal_range_metres": [
+        0.03870072960853577,
+        0.038757581263780594
+      ]
+    },
+    {
+      "family": "source_impulse",
+      "severity": "high",
+      "episodes": 10,
+      "successes": 1,
+      "trigger_reached": 8,
+      "workspace_violations": 0,
+      "failure_event_counts": {
+        "grasp_failure": 7,
+        "timeout": 9,
+        "stalled_execution": 5
+      },
+      "unreached": 2,
+      "successes_on_clean_success_seeds": 1,
+      "clean_success_seed_denominator": 7,
+      "measured_horizontal_range_metres": [
+        0.05652328208088875,
+        0.05659685656428337
+      ]
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "low",
+      "episodes": 10,
+      "successes": 7,
+      "trigger_reached": 7,
+      "workspace_violations": 0,
+      "failure_event_counts": {
+        "stalled_execution": 2,
+        "timeout": 3,
+        "grasp_failure": 1
+      },
+      "unreached": 3,
+      "successes_on_clean_success_seeds": 7,
+      "clean_success_seed_denominator": 7,
+      "measured_horizontal_range_metres": [
+        0.0011498467065393925,
+        0.009366977959871292
+      ]
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "episodes": 10,
+      "successes": 0,
+      "trigger_reached": 7,
+      "workspace_violations": 0,
+      "failure_event_counts": {
+        "object_drop": 7,
+        "timeout": 10,
+        "stalled_execution": 5,
+        "grasp_failure": 1
+      },
+      "unreached": 3,
+      "successes_on_clean_success_seeds": 0,
+      "clean_success_seed_denominator": 7,
+      "measured_horizontal_range_metres": [
+        0.005251569207757711,
+        0.009957712143659592
+      ]
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "high",
+      "episodes": 10,
+      "successes": 1,
+      "trigger_reached": 7,
+      "workspace_violations": 0,
+      "failure_event_counts": {
+        "object_drop": 7,
+        "stalled_execution": 6,
+        "timeout": 9,
+        "grasp_failure": 1
+      },
+      "unreached": 3,
+      "successes_on_clean_success_seeds": 1,
+      "clean_success_seed_denominator": 7,
+      "measured_horizontal_range_metres": [
+        0.005251569207757711,
+        0.009957712143659592
+      ]
+    }
+  ],
+  "recoverability_witnesses": [
+    {
+      "family": "source_impulse",
+      "severity": "medium",
+      "seed": 30002,
+      "branch_frame": 61,
+      "disturbance_onset": 16,
+      "confirmed_failure_before_branch": {
+        "type": "grasp_failure",
+        "onset_frame": 45,
+        "confirmation_frame": 60,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "artifact_directory": "experiments/disturbance-pilot/recoverability-confirmed-video/source_impulse-medium-30002",
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "803615915be46eaac07ca3e37795931261021f3c0c164f5736b3cd681dc4262d",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 139,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 101,
+          "total_episode_steps": 162,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    },
+    {
+      "family": "source_impulse",
+      "severity": "high",
+      "seed": 30000,
+      "branch_frame": 53,
+      "disturbance_onset": 17,
+      "confirmed_failure_before_branch": {
+        "type": "grasp_failure",
+        "onset_frame": 37,
+        "confirmation_frame": 52,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "artifact_directory": "experiments/disturbance-pilot/recoverability-confirmed-video/source_impulse-high-30000",
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "c753bd90e64f01844aedb416f1b41897bef84e9e39bc69fe57e15f3176a89883",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 147,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 111,
+          "total_episode_steps": 164,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "seed": 30000,
+      "branch_frame": 55,
+      "disturbance_onset": 50,
+      "confirmed_failure_before_branch": {
+        "type": "object_drop",
+        "onset_frame": 51,
+        "confirmation_frame": 53,
+        "evidence": {
+          "source_height": 0.019999910145998,
+          "floor_frames": 2
+        }
+      },
+      "artifact_directory": "experiments/disturbance-pilot/recoverability-confirmed-video/grasp_disruption-medium-30000",
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "ab1c31f4e8c1ff530a462452f4c8a85dfc4469d4783494be1f784499cb8d07c0",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 145,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 104,
+          "total_episode_steps": 159,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "high",
+      "seed": 30000,
+      "branch_frame": 55,
+      "disturbance_onset": 50,
+      "confirmed_failure_before_branch": {
+        "type": "object_drop",
+        "onset_frame": 51,
+        "confirmation_frame": 53,
+        "evidence": {
+          "source_height": 0.019999910145998,
+          "floor_frames": 2
+        }
+      },
+      "artifact_directory": "experiments/disturbance-pilot/recoverability-confirmed-video/grasp_disruption-high-30000",
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "af71614084b7192f191f9f41969e17de65b07beaac9c8f6b776199f8b2c4e065",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 145,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 104,
+          "total_episode_steps": 159,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    }
+  ],
+  "recoverability_videos": [
+    {
+      "path": "experiments\\disturbance-pilot\\recoverability-confirmed-video\\source_impulse-medium-30002\\frozen_policy.mp4",
+      "frames": 139,
+      "success": false,
+      "sha256": "0448c3b818855998d9b343ce5e010b7858e030d8ca8c84527685ffdd490aae9e",
+      "actions_within_bounds": true
+    },
+    {
+      "path": "experiments\\disturbance-pilot\\recoverability-confirmed-video\\source_impulse-medium-30002\\oracle_retract_then_frozen_policy.mp4",
+      "frames": 101,
+      "success": true,
+      "sha256": "de6de8a04606bdf5f3d826b60404ac3001d39a3cb3c1eea0b072db65c1a9e681",
+      "actions_within_bounds": true
+    },
+    {
+      "path": "experiments\\disturbance-pilot\\recoverability-confirmed-video\\source_impulse-high-30000\\frozen_policy.mp4",
+      "frames": 147,
+      "success": false,
+      "sha256": "c10c12cdd0f33fd6fa1734a82ff64d28764d712702714578c37f916c095cb262",
+      "actions_within_bounds": true
+    },
+    {
+      "path": "experiments\\disturbance-pilot\\recoverability-confirmed-video\\source_impulse-high-30000\\oracle_retract_then_frozen_policy.mp4",
+      "frames": 111,
+      "success": true,
+      "sha256": "bfde63065f93e7c9839c4760068411eb637d76e4a86a10b89b86ce11f1594615",
+      "actions_within_bounds": true
+    },
+    {
+      "path": "experiments\\disturbance-pilot\\recoverability-confirmed-video\\grasp_disruption-medium-30000\\frozen_policy.mp4",
+      "frames": 145,
+      "success": false,
+      "sha256": "25ac242fc6a48cbdc5b8948f0015bd1837b56cce4b5b686482404a7233d8b6d3",
+      "actions_within_bounds": true
+    },
+    {
+      "path": "experiments\\disturbance-pilot\\recoverability-confirmed-video\\grasp_disruption-medium-30000\\oracle_retract_then_frozen_policy.mp4",
+      "frames": 104,
+      "success": true,
+      "sha256": "297c797e5741a294cd8f84bcc53227cded0fb15baaa5ecd4203e67f50b18c545",
+      "actions_within_bounds": true
+    },
+    {
+      "path": "experiments\\disturbance-pilot\\recoverability-confirmed-video\\grasp_disruption-high-30000\\frozen_policy.mp4",
+      "frames": 145,
+      "success": false,
+      "sha256": "09b4c98f9581331a4755459dc8e0e61ee561bfcc0eec46c48d115c450444fa31",
+      "actions_within_bounds": true
+    },
+    {
+      "path": "experiments\\disturbance-pilot\\recoverability-confirmed-video\\grasp_disruption-high-30000\\oracle_retract_then_frozen_policy.mp4",
+      "frames": 104,
+      "success": true,
+      "sha256": "b29058265969bcd994a20b208914e4d35a98e630e7f8c610735235cfe1f29fa2",
+      "actions_within_bounds": true
+    }
+  ],
+  "recorded_examples": [
+    {
+      "family": "none",
+      "severity": "low",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/videos/none-low/20261118T114456Z-fdff137d8c",
+      "success": true,
+      "decoded_frames": 87,
+      "disturbance_onset": null,
+      "experiment": {
+        "config": {
+          "family": "none",
+          "severity": "low",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": false,
+        "onset_step": null,
+        "disturbances": [],
+        "measured_motion": null,
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 47,
+            "phase": "lift"
+          },
+          {
+            "frame": 76,
+            "phase": "alignment"
+          },
+          {
+            "frame": 85,
+            "phase": "release"
+          },
+          {
+            "frame": 87,
+            "phase": "complete"
+          }
+        ],
+        "failure_events": [],
+        "unconfirmed_at_end": {}
+      }
+    },
+    {
+      "family": "none",
+      "severity": "low",
+      "seed": 30004,
+      "run_directory": "experiments/disturbance-pilot/videos/none-low/20261118T114506Z-a3ac2eb915",
+      "success": false,
+      "decoded_frames": 200,
+      "disturbance_onset": null,
+      "experiment": {
+        "config": {
+          "family": "none",
+          "severity": "low",
+          "seed": 30004,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": false,
+        "onset_step": null,
+        "disturbances": [],
+        "measured_motion": null,
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "stalled_execution",
+            "onset_frame": 139,
+            "confirmation_frame": 139,
+            "evidence": {
+              "window_start_frame": 119,
+              "window_steps": 20
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ],
+        "unconfirmed_at_end": {}
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "low",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/videos/source_impulse-low/20261118T114520Z-f30d4a5e12",
+      "success": true,
+      "decoded_frames": 86,
+      "disturbance_onset": 17,
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "low",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 17,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 17,
+            "observation_frame": 17,
+            "phase": "approach",
+            "severity": "low",
+            "source_position": [
+              0.07713460922241211,
+              -0.05732452869415283,
+              0.0199999138712883
+            ],
+            "force_newtons": [
+              -0.19136604358603868,
+              -2.3105477674755326,
+              0.0
+            ],
+            "nominal_slide_metres": 0.01,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.0019136604358603868,
+              -0.023105477674755327,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 22,
+          "delta_metres": [
+            -0.0016829892992973328,
+            -0.020484142005443573,
+            0.0
+          ],
+          "horizontal_metres": 0.020553163422712503,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 19,
+            "phase": "grasp"
+          },
+          {
+            "frame": 48,
+            "phase": "lift"
+          },
+          {
+            "frame": 76,
+            "phase": "alignment"
+          },
+          {
+            "frame": 85,
+            "phase": "release"
+          }
+        ],
+        "failure_events": [],
+        "unconfirmed_at_end": {}
+      }
+    },
+    {
+      "family": "source_impulse",
+      "severity": "high",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/videos/source_impulse-high/20261118T114529Z-08b3c7bce6",
+      "success": false,
+      "decoded_frames": 200,
+      "disturbance_onset": 17,
+      "experiment": {
+        "config": {
+          "family": "source_impulse",
+          "severity": "high",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 17,
+        "disturbances": [
+          {
+            "type": "source_impulse",
+            "step_index": 17,
+            "observation_frame": 17,
+            "phase": "approach",
+            "severity": "high",
+            "source_position": [
+              0.07713460922241211,
+              -0.05732452869415283,
+              0.0199999138712883
+            ],
+            "force_newtons": [
+              -0.3124875288672104,
+              -3.7729648826828472,
+              0.0
+            ],
+            "nominal_slide_metres": 0.03,
+            "mass_kg": 0.06400000303983688,
+            "force_physics_steps": 1,
+            "physics_dt": 0.01,
+            "impulse_newton_seconds": [
+              -0.0031248752886721036,
+              -0.03772964882682847,
+              0.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 22,
+          "delta_metres": [
+            -0.004651263356208801,
+            -0.05635863542556763,
+            -7.450580596923828e-09
+          ],
+          "horizontal_metres": 0.056550243481711525,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 26,
+            "phase": "grasp"
+          },
+          {
+            "frame": 49,
+            "phase": "approach"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "grasp_failure",
+            "onset_frame": 37,
+            "confirmation_frame": 52,
+            "evidence": {
+              "unconfirmed_grasp_steps": 15
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ],
+        "unconfirmed_at_end": {}
+      },
+      "recorded_action_replay": {
+        "steps": 200,
+        "max_absolute_observation_drift": 0.013525459915399551,
+        "max_absolute_nonvelocity_observation_drift": 3.7550926208496094e-06,
+        "max_absolute_reward_drift": 5.811452865600586e-07,
+        "tolerance_mismatch_steps": [
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          54,
+          63
+        ],
+        "outcome_mismatch_steps": [],
+        "replay": "tolerance_exceeded",
+        "strict": false
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "low",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/videos/grasp_disruption-low/20261118T114544Z-aaed680859",
+      "success": true,
+      "decoded_frames": 117,
+      "disturbance_onset": 50,
+      "experiment": {
+        "config": {
+          "family": "grasp_disruption",
+          "severity": "low",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 50,
+        "disturbances": [
+          {
+            "type": "grasp_disruption",
+            "step_index": 50,
+            "observation_frame": 50,
+            "phase": "lift",
+            "severity": "low",
+            "source_position": [
+              0.07449576258659363,
+              -0.0589551143348217,
+              0.05014798045158386
+            ],
+            "duration_steps": 1,
+            "override_action": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 55,
+          "delta_metres": [
+            0.004395999014377594,
+            -0.0007594414055347443,
+            0.02057863026857376
+          ],
+          "horizontal_metres": 0.004461116293356335,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": true
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 47,
+            "phase": "lift"
+          },
+          {
+            "frame": 102,
+            "phase": "alignment"
+          },
+          {
+            "frame": 112,
+            "phase": "release"
+          },
+          {
+            "frame": 113,
+            "phase": "alignment"
+          },
+          {
+            "frame": 116,
+            "phase": "release"
+          }
+        ],
+        "failure_events": [],
+        "unconfirmed_at_end": {}
+      }
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "seed": 30000,
+      "run_directory": "experiments/disturbance-pilot/videos/grasp_disruption-medium/20261118T114553Z-b13a7db57b",
+      "success": false,
+      "decoded_frames": 200,
+      "disturbance_onset": 50,
+      "experiment": {
+        "config": {
+          "family": "grasp_disruption",
+          "severity": "medium",
+          "seed": 30000,
+          "slide_distances": [
+            0.01,
+            0.02,
+            0.03
+          ],
+          "disruption_steps": [
+            1,
+            2,
+            3
+          ],
+          "protocol": "stackcube-disturbances-v1-pilot"
+        },
+        "trigger_reached": true,
+        "onset_step": 50,
+        "disturbances": [
+          {
+            "type": "grasp_disruption",
+            "step_index": 50,
+            "observation_frame": 50,
+            "phase": "lift",
+            "severity": "medium",
+            "source_position": [
+              0.07449576258659363,
+              -0.0589551143348217,
+              0.05014798045158386
+            ],
+            "duration_steps": 2,
+            "override_action": [
+              0.0,
+              0.0,
+              0.0,
+              1.0
+            ]
+          }
+        ],
+        "measured_motion": {
+          "frame": 55,
+          "delta_metres": [
+            0.006950892508029938,
+            -0.0006181150674819946,
+            -0.030148057267069817
+          ],
+          "horizontal_metres": 0.006978321638820827,
+          "window_control_steps": 5,
+          "grasp_contact_at_measurement": false
+        },
+        "workspace_violation_frames": [],
+        "phase_transitions": [
+          {
+            "frame": 0,
+            "phase": "approach"
+          },
+          {
+            "frame": 18,
+            "phase": "grasp"
+          },
+          {
+            "frame": 47,
+            "phase": "lift"
+          },
+          {
+            "frame": 52,
+            "phase": "grasp"
+          },
+          {
+            "frame": 56,
+            "phase": "approach"
+          },
+          {
+            "frame": 174,
+            "phase": "release"
+          }
+        ],
+        "failure_events": [
+          {
+            "type": "object_drop",
+            "onset_frame": 51,
+            "confirmation_frame": 53,
+            "evidence": {
+              "source_height": 0.019999910145998,
+              "floor_frames": 2
+            }
+          },
+          {
+            "type": "timeout",
+            "onset_frame": 200,
+            "confirmation_frame": 200,
+            "evidence": {
+              "episode_limit": 200
+            }
+          }
+        ],
+        "unconfirmed_at_end": {}
+      },
+      "recorded_action_replay": {
+        "steps": 200,
+        "max_absolute_observation_drift": 0.013525721617043018,
+        "max_absolute_nonvelocity_observation_drift": 0.0002321004867553711,
+        "max_absolute_reward_drift": 1.0609626770019531e-05,
+        "tolerance_mismatch_steps": [
+          58,
+          59,
+          60,
+          62,
+          188,
+          196
+        ],
+        "outcome_mismatch_steps": [],
+        "replay": "tolerance_exceeded",
+        "strict": false
+      }
+    }
+  ],
+  "annotation_audit": {
+    "episodes": 70,
+    "changed_annotation_steps": 4229,
+    "physical_commands_and_disturbances_unchanged": true,
+    "original_report": "experiments\\results\\disturbance-pilot-v1.pre-lift-height-and-release-v1.json",
+    "revision": "lift-height-and-release-v1"
+  },
+  "snapshot_checks": [
+    {
+      "family": "source_impulse",
+      "snapshot_frame": 18,
+      "onset": 17,
+      "branch_steps": 25,
+      "max_absolute_observation_drift": 0.0,
+      "actions_phases_events_identical": true,
+      "remaining_override_steps_at_snapshot": 0
+    },
+    {
+      "family": "grasp_disruption",
+      "snapshot_frame": 51,
+      "onset": 50,
+      "branch_steps": 25,
+      "max_absolute_observation_drift": 0.0,
+      "actions_phases_events_identical": true,
+      "remaining_override_steps_at_snapshot": 2
+    }
+  ],
+  "source_sha256": {
+    "src/failguard/phases.py": "8189da84bf80272374e49e2dacfd2a393f53838e62902d6cc1fe3c038078b57b",
+    "src/failguard/events.py": "b1f7932af8df8ae758d97d57638182d49da6729eaa9331ce80171ded83db6510",
+    "src/failguard/disturbances.py": "254a747464e7729941cb9c3346023c64b5874b5362a98cc8deb597e49521e4d5",
+    "src/failguard/runtime.py": "a1efe698cff3c46fcbe4fd30fa710f65d84c52ad1af5107952d1cf44845149a5",
+    "src/failguard/snapshot.py": "43e9bb83221e683fd8e8256777b3e6330bb45193ee8cd57e16414dd0b779f1da",
+    "src/failguard/verification.py": "3547a790e510b45ffe25b10126de01aa9628aa7d53492c052584eb32f6baabce",
+    "scripts/check_disturbance_recoverability.py": "16cc77bca036f14f80de71d2e30b90d60a39391356d39b6182f228aaea052f98",
+    "scripts/check_disturbance_snapshot.py": "b9e1e673cf3058b90b1d520edae1eda156d8feb503f7a2e21a5cfc8fe0051058",
+    "configs/disturbances/protocol_v1.json": "63490f4975126f14f19b20528f65dd4725d9ef90ce845dee9401e2493d6a0968"
+  },
+  "regression_test_receipt": {
+    "skipped": 0,
+    "errors": 0,
+    "command": ".venv/Scripts/python.exe -m pytest -q --junitxml=experiments/results/milestone3-tests.xml",
+    "timestamp": "2026-11-18T17:22:38.466505+05:30",
+    "status": "passed",
+    "report": "experiments/results/milestone3-tests.xml",
+    "failures": 0,
+    "seconds": 38.899,
+    "tests": 37
+  },
+  "limits": [
+    "Ten development seeds; results are not held-out guarded-policy estimates",
+    "Four selected successful feasibility continuations do not estimate general recovery success",
+    "Full-horizon strict observation replay exceeded velocity tolerances in two audited contact rollouts; outcome flags matched",
+    "Phase geometry is a causal proxy; it can lag simulator-defined completion",
+    "Placement-failure boundary has focused synthetic tests but no positive pilot case"
+  ],
+  "contact_sheet": "experiments\\disturbance-pilot\\recoverability-contact-sheet.jpg"
+}

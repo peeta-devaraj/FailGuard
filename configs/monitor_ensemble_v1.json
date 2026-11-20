@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "role": "Passive first-command disagreement only; frozen base remains the sole action source",
+  "base_checkpoint": "data/checkpoints/stackcube-bc-v1/policy.pt",
+  "base_checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+  "contract_id": "d8d3e4ed11d5f593f1a5fe2a7c601c5fa5b5423f07964f774b8cf159604c6c1a",
+  "prediction": "Stateless decoded clamped first command from current observation",
+  "members": [
+    {"seed": 0, "checkpoint": "data/checkpoints/bc-replicas-v1/seed-0/last.pt", "checkpoint_sha256": "e8858a23b71aae63350d6a152ddbf8dc104f3a7d1d54e75816e86472ebbd8804", "role": "Ensemble member; parameters equal frozen base"},
+    {"seed": 1, "checkpoint": "data/checkpoints/bc-replicas-v1/seed-1/last.pt", "checkpoint_sha256": "3344525301c1cf56e732397909261ef9675430ad40b543d63fe73c20007e0956", "role": "Ensemble member"},
+    {"seed": 2, "checkpoint": "data/checkpoints/bc-replicas-v1/seed-2/last.pt", "checkpoint_sha256": "32f2d4d7938d6b534d2c972e628b5efd0e524d6f7a1d53b96e566877b0fd9044", "role": "Ensemble member"}
+  ]
+}

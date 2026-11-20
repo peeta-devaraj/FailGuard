@@ -1,0 +1,5 @@
+{
+  "pilot": "experiments/recovery/m7-development-v2/pilot.json",
+  "sha256": "32a12166b78008452d12955f05601333d64593c0038f8a899ea1ba2f37821868",
+  "recordings": "experiments/recovery/m7-recordings-v1/recordings.json"
+}

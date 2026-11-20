@@ -1,0 +1,15 @@
+﻿{
+    "completed_utc":  "2026-11-18T13:36:02.5875706Z",
+    "learned_policy_physics_smoke":  "passed",
+    "started_utc":  "2026-11-18T13:34:45.1508848Z",
+    "scoring":  "passed",
+    "unit_only":  false,
+    "status":  "passed",
+    "tests":  {
+                  "seconds":  39.198,
+                  "errors":  0,
+                  "skipped":  0,
+                  "count":  71,
+                  "failures":  0
+              }
+}

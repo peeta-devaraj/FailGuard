@@ -1,0 +1,5 @@
+{
+  "detector": "experiments/detection/m6-v1-calibration/detector.json",
+  "sha256": "39a0f1cdc3996f33b0147f5895fbdb6c2ba8b45bfef4f3ce5505ce16e90c5c1f",
+  "evaluation": "experiments/detection/m6-v1-test"
+}

@@ -1,0 +1,4 @@
+family: grasp_disruption
+severity: high
+seed: 0
+protocol: stackcube-disturbances-v1

@@ -1,0 +1,13 @@
+FailGuard
+Copyright 2026 FailGuard contributors.
+
+Original FailGuard implementation and documentation use Apache-2.0.
+Upstream copyright, license and asset notices remain applicable.
+ManiSkill v3.0.1 supplies simulator tasks and motion-planning examples.
+Official demonstrations provide supervised action targets.
+See THIRD_PARTY_NOTICES.md and the collected dependency license evidence.
+
+AI-assistance disclosure: Codex assisted implementation, experiments,
+verification, analysis, release tooling and technical writing. Saved traces
+and receipts substantiate measured claims. This disclosure is not faculty
+approval, a claim of independent human authorship, or safety certification.

@@ -1,0 +1,68 @@
+[
+  {
+    "path": "docs/behavior_cloning.md",
+    "original_sha256": "31ec7ae3165c5ed13d702f051179d4f52464de30f2c9abbe736f2d6fd00a6af5",
+    "copy_sha256": "acee8dabc3840fc0b481190eeb4dcae0e386e8cddd55ac958de3d50c2f56ed7d",
+    "change": "Only historical local-machine path strings replaced with <LOCAL_PATH>. Measurements and original archives are unchanged."
+  },
+  {
+    "path": "docs/disturbances.md",
+    "original_sha256": "b304ff994023d9e89b61be9895f750e10c60daba9c7f6418641d86fa2b8cdc67",
+    "copy_sha256": "f153f9a5d2b727fff660724e80c516bcbc502be084e2d2768f3f548d5776b26b",
+    "change": "Only historical local-machine path strings replaced with <LOCAL_PATH>. Measurements and original archives are unchanged."
+  },
+  {
+    "path": "docs/foundation.md",
+    "original_sha256": "584e5adbe72c1127d25d5e5be05f1ee50cae9e6654c179d7634522259d2d8d46",
+    "copy_sha256": "f466f04e8537e798330bab5a14626e42e20c0d2281f2c8bb829a6a0290373bc1",
+    "change": "Only historical local-machine path strings replaced with <LOCAL_PATH>. Measurements and original archives are unchanged."
+  },
+  {
+    "path": "docs/rollout_dataset.md",
+    "original_sha256": "bd5980d4e69027dfe0b378804a5f0fd9d89410285591d88643ca567d77d8f0c7",
+    "copy_sha256": "43a4bcc0a4f076a3c2b3180deb046730c942c05ad9420d72e469d0252e18dad4",
+    "change": "Only historical local-machine path strings replaced with <LOCAL_PATH>. Measurements and original archives are unchanged."
+  },
+  {
+    "path": "experiments/results/milestone2.json",
+    "original_sha256": "d9870ebacdebeee5fc67fea66cf7bca276a48e80b0ac70367a0e8a5cba4d45d4",
+    "copy_sha256": "1252c7338369e15f3906e183e3f8c78ed3154639e4ce7cb6f52fc62350ee72f6",
+    "change": "Only historical local-machine path strings replaced with <LOCAL_PATH>. Measurements and original archives are unchanged."
+  },
+  {
+    "path": "experiments/results/milestone5-preservation.json",
+    "original_sha256": "987c47fe9e414a3b62a87b7a32145fc3eb4ed37546cff2dd07c848f966e90496",
+    "copy_sha256": "3cf913c4ca439b5f4a230006d6c7c849c3a09aa1bd5654487d60c57bc77a0545",
+    "change": "Only historical local-machine path strings replaced with <LOCAL_PATH>. Measurements and original archives are unchanged."
+  },
+  {
+    "path": "experiments/results/milestone5.json",
+    "original_sha256": "e97c619d8fd2a9d109a1764d37618d6acede034eb579ed7447bd2f2cbfc2f7e8",
+    "copy_sha256": "0bd4716b0d988a8a1cc66904ec93c6398fed4034e7df0a03da70e98ffdf8569e",
+    "change": "Only historical local-machine path strings replaced with <LOCAL_PATH>. Measurements and original archives are unchanged."
+  },
+  {
+    "path": "experiments/results/milestone7-preservation.json",
+    "original_sha256": "97b91abddab8c796b1b53a96395d6a5a061137d36e661e3bdda7b3f1668c161c",
+    "copy_sha256": "d5850199525d83a9c479c30d6c9b95f5b47e5b598ccf6ad26fe5145206896c5d",
+    "change": "Only historical local-machine path strings replaced with <LOCAL_PATH>. Measurements and original archives are unchanged."
+  },
+  {
+    "path": "experiments/results/milestone7.json",
+    "original_sha256": "88af61168885cd39d2ce5879afe667ac957192dbd84b681d9c7425b3dc2c9610",
+    "copy_sha256": "97f220695f85f5a36bfc7007e218c6c72601268c22ae667dbcf9713e43751e69",
+    "change": "Only historical local-machine path strings replaced with <LOCAL_PATH>. Measurements and original archives are unchanged."
+  },
+  {
+    "path": "experiments/results/milestone8-preservation.json",
+    "original_sha256": "ee703cefbdf6b72e67006df49dc7630ee002f50fbde49f9acf1846d7e65d4b11",
+    "copy_sha256": "b4507030d8f30cf3dd5f0b1cec3d61e2c1bc3cea8c434be4d8840cafb1e47204",
+    "change": "Only historical local-machine path strings replaced with <LOCAL_PATH>. Measurements and original archives are unchanged."
+  },
+  {
+    "path": "experiments/results/milestone8.json",
+    "original_sha256": "bec6b141c2bb1fd8608c7adbe2d85563cc2b617dbe11e419ea0204a2ccf9ed1f",
+    "copy_sha256": "92fd152e14f4f9b274aec66a644b93303290fa896aae2e753156232e1ee8f555",
+    "change": "Only historical local-machine path strings replaced with <LOCAL_PATH>. Measurements and original archives are unchanged."
+  }
+]

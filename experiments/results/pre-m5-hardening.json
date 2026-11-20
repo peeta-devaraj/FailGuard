@@ -1,0 +1,947 @@
+{
+  "status": "implemented_and_verified",
+  "scope": "Six improvements requested before Milestone 5",
+  "baseline_commit": "3bf335f13862fa757123b8625f9e31be9abff811",
+  "frozen_core_v1_unchanged": true,
+  "frozen_base_policy_unchanged": true,
+  "registry_audit": {
+    "datasets": 3,
+    "episodes": 1161,
+    "environment_seeds": 765,
+    "cross_version_overlap": false
+  },
+  "datasets": {
+    "core_v1": {
+      "manifest_sha256": "b4a1139b77d5ac6cc227a6beb8be3ac4393cca115c806fdbb8e22e2f9c7994f7",
+      "dataset_sha256": "f799cd903a2181a58dffa483364be4025cdc6ad7a2158c969e7ba66fcebae6c5",
+      "statistics": {
+        "train": {
+          "episodes": 300,
+          "successes": 186,
+          "controls": 40861,
+          "failure_events": {
+            "grasp_failure": 30,
+            "timeout": 114,
+            "stalled_execution": 60,
+            "object_drop": 69,
+            "placement_failure": 3
+          },
+          "requested_disturbances": 240,
+          "reached_disturbances": 232,
+          "calibration_reference_eligible": 0,
+          "labels": {
+            "physical/h10": {
+              "positive": 1019,
+              "negative": 24087,
+              "censored": 15755,
+              "history_samples": 22406,
+              "history_positive": 1019
+            },
+            "physical/h15": {
+              "positive": 1524,
+              "negative": 22587,
+              "censored": 16750,
+              "history_samples": 21411,
+              "history_positive": 1524
+            },
+            "physical/h25": {
+              "positive": 2529,
+              "negative": 19587,
+              "censored": 18745,
+              "history_samples": 19416,
+              "history_positive": 2523
+            },
+            "stall/h10": {
+              "positive": 590,
+              "negative": 35528,
+              "censored": 4743,
+              "history_samples": 33418,
+              "history_positive": 590
+            },
+            "stall/h15": {
+              "positive": 871,
+              "negative": 34028,
+              "censored": 5962,
+              "history_samples": 32199,
+              "history_positive": 871
+            },
+            "stall/h25": {
+              "positive": 1376,
+              "negative": 31028,
+              "censored": 8457,
+              "history_samples": 29704,
+              "history_positive": 1376
+            }
+          },
+          "episodes_with_physical_events": 102,
+          "successful_episodes_with_physical_events": 0,
+          "first_physical_event_types": {
+            "grasp_failure": 30,
+            "object_drop": 69,
+            "placement_failure": 3
+          }
+        },
+        "validation": {
+          "episodes": 60,
+          "successes": 45,
+          "controls": 7415,
+          "failure_events": {
+            "object_drop": 12,
+            "timeout": 15,
+            "grasp_failure": 3,
+            "stalled_execution": 3,
+            "placement_failure": 1
+          },
+          "requested_disturbances": 48,
+          "reached_disturbances": 48,
+          "calibration_reference_eligible": 0,
+          "labels": {
+            "physical/h10": {
+              "positive": 160,
+              "negative": 4614,
+              "censored": 2641,
+              "history_samples": 4234,
+              "history_positive": 160
+            },
+            "physical/h15": {
+              "positive": 240,
+              "negative": 4314,
+              "censored": 2861,
+              "history_samples": 4014,
+              "history_positive": 240
+            },
+            "physical/h25": {
+              "positive": 393,
+              "negative": 3714,
+              "censored": 3308,
+              "history_samples": 3567,
+              "history_positive": 393
+            },
+            "stall/h10": {
+              "positive": 30,
+              "negative": 6753,
+              "censored": 632,
+              "history_samples": 6243,
+              "history_positive": 30
+            },
+            "stall/h15": {
+              "positive": 45,
+              "negative": 6453,
+              "censored": 917,
+              "history_samples": 5958,
+              "history_positive": 45
+            },
+            "stall/h25": {
+              "positive": 75,
+              "negative": 5853,
+              "censored": 1487,
+              "history_samples": 5388,
+              "history_positive": 75
+            }
+          },
+          "episodes_with_physical_events": 16,
+          "successful_episodes_with_physical_events": 1,
+          "first_physical_event_types": {
+            "object_drop": 12,
+            "grasp_failure": 3,
+            "placement_failure": 1
+          }
+        },
+        "calibration": {
+          "episodes": 80,
+          "successes": 74,
+          "controls": 7811,
+          "failure_events": {
+            "object_drop": 2,
+            "timeout": 6,
+            "stalled_execution": 2,
+            "grasp_failure": 3
+          },
+          "requested_disturbances": 0,
+          "reached_disturbances": 0,
+          "calibration_reference_eligible": 74,
+          "labels": {
+            "physical/h10": {
+              "positive": 50,
+              "negative": 6525,
+              "censored": 1236,
+              "history_samples": 5855,
+              "history_positive": 50
+            },
+            "physical/h15": {
+              "positive": 75,
+              "negative": 6125,
+              "censored": 1611,
+              "history_samples": 5480,
+              "history_positive": 75
+            },
+            "physical/h25": {
+              "positive": 117,
+              "negative": 5325,
+              "censored": 2369,
+              "history_samples": 4722,
+              "history_positive": 117
+            },
+            "stall/h10": {
+              "positive": 20,
+              "negative": 6848,
+              "censored": 943,
+              "history_samples": 6148,
+              "history_positive": 20
+            },
+            "stall/h15": {
+              "positive": 30,
+              "negative": 6448,
+              "censored": 1333,
+              "history_samples": 5758,
+              "history_positive": 30
+            },
+            "stall/h25": {
+              "positive": 50,
+              "negative": 5648,
+              "censored": 2113,
+              "history_samples": 4978,
+              "history_positive": 50
+            }
+          },
+          "episodes_with_physical_events": 5,
+          "successful_episodes_with_physical_events": 0,
+          "first_physical_event_types": {
+            "object_drop": 2,
+            "grasp_failure": 3
+          }
+        },
+        "test": {
+          "episodes": 126,
+          "successes": 66,
+          "controls": 18414,
+          "failure_events": {
+            "grasp_failure": 26,
+            "timeout": 60,
+            "object_drop": 36,
+            "stalled_execution": 18
+          },
+          "requested_disturbances": 108,
+          "reached_disturbances": 108,
+          "calibration_reference_eligible": 0,
+          "labels": {
+            "physical/h10": {
+              "positive": 620,
+              "negative": 7830,
+              "censored": 9964,
+              "history_samples": 7316,
+              "history_positive": 620
+            },
+            "physical/h15": {
+              "positive": 930,
+              "negative": 7200,
+              "censored": 10284,
+              "history_samples": 6996,
+              "history_positive": 930
+            },
+            "physical/h25": {
+              "positive": 1550,
+              "negative": 5940,
+              "censored": 10924,
+              "history_samples": 6356,
+              "history_positive": 1541
+            },
+            "stall/h10": {
+              "positive": 177,
+              "negative": 16466,
+              "censored": 1771,
+              "history_samples": 15509,
+              "history_positive": 177
+            },
+            "stall/h15": {
+              "positive": 262,
+              "negative": 15836,
+              "censored": 2316,
+              "history_samples": 14964,
+              "history_positive": 262
+            },
+            "stall/h25": {
+              "positive": 426,
+              "negative": 14576,
+              "censored": 3412,
+              "history_samples": 13868,
+              "history_positive": 426
+            }
+          },
+          "episodes_with_physical_events": 62,
+          "successful_episodes_with_physical_events": 2,
+          "first_physical_event_types": {
+            "grasp_failure": 26,
+            "object_drop": 36
+          }
+        }
+      }
+    },
+    "nominal_supplement_v1": {
+      "manifest_sha256": "a5fd7bd845037a8b5d80078cfb419822265cec4fe9da5499bd9ab8c0868510b8",
+      "dataset_sha256": "0b4dbac9b1c8881e4a2ef38d23a58a2a88a03db558cfee1e11e7963482a9fc4b",
+      "statistics": {
+        "train": {
+          "episodes": 300,
+          "successes": 272,
+          "controls": 29885,
+          "failure_events": {
+            "timeout": 28,
+            "grasp_failure": 13,
+            "stalled_execution": 13,
+            "object_drop": 4,
+            "placement_failure": 2
+          },
+          "requested_disturbances": 0,
+          "reached_disturbances": 0,
+          "calibration_reference_eligible": 0,
+          "labels": {
+            "physical/h10": {
+              "positive": 190,
+              "negative": 24321,
+              "censored": 5374,
+              "history_samples": 21811,
+              "history_positive": 190
+            },
+            "physical/h15": {
+              "positive": 285,
+              "negative": 22821,
+              "censored": 6779,
+              "history_samples": 20406,
+              "history_positive": 285
+            },
+            "physical/h25": {
+              "positive": 475,
+              "negative": 19821,
+              "censored": 9589,
+              "history_samples": 17596,
+              "history_positive": 465
+            },
+            "stall/h10": {
+              "positive": 130,
+              "negative": 26277,
+              "censored": 3478,
+              "history_samples": 23707,
+              "history_positive": 130
+            },
+            "stall/h15": {
+              "positive": 193,
+              "negative": 24777,
+              "censored": 4915,
+              "history_samples": 22270,
+              "history_positive": 193
+            },
+            "stall/h25": {
+              "positive": 313,
+              "negative": 21777,
+              "censored": 7795,
+              "history_samples": 19390,
+              "history_positive": 313
+            }
+          },
+          "episodes_with_physical_events": 19,
+          "successful_episodes_with_physical_events": 0,
+          "first_physical_event_types": {
+            "grasp_failure": 13,
+            "object_drop": 4,
+            "placement_failure": 2
+          }
+        },
+        "validation": {
+          "episodes": 100,
+          "successes": 93,
+          "controls": 10065,
+          "failure_events": {
+            "grasp_failure": 5,
+            "stalled_execution": 6,
+            "timeout": 7,
+            "object_drop": 1
+          },
+          "requested_disturbances": 0,
+          "reached_disturbances": 0,
+          "calibration_reference_eligible": 0,
+          "labels": {
+            "physical/h10": {
+              "positive": 60,
+              "negative": 8349,
+              "censored": 1656,
+              "history_samples": 7509,
+              "history_positive": 60
+            },
+            "physical/h15": {
+              "positive": 90,
+              "negative": 7849,
+              "censored": 2126,
+              "history_samples": 7039,
+              "history_positive": 90
+            },
+            "physical/h25": {
+              "positive": 150,
+              "negative": 6849,
+              "censored": 3066,
+              "history_samples": 6099,
+              "history_positive": 150
+            },
+            "stall/h10": {
+              "positive": 58,
+              "negative": 8804,
+              "censored": 1203,
+              "history_samples": 7962,
+              "history_positive": 58
+            },
+            "stall/h15": {
+              "positive": 83,
+              "negative": 8304,
+              "censored": 1678,
+              "history_samples": 7487,
+              "history_positive": 83
+            },
+            "stall/h25": {
+              "positive": 133,
+              "negative": 7304,
+              "censored": 2628,
+              "history_samples": 6537,
+              "history_positive": 133
+            }
+          },
+          "episodes_with_physical_events": 6,
+          "successful_episodes_with_physical_events": 0,
+          "first_physical_event_types": {
+            "grasp_failure": 5,
+            "object_drop": 1
+          }
+        },
+        "calibration": {
+          "episodes": 20,
+          "successes": 19,
+          "controls": 1946,
+          "failure_events": {
+            "grasp_failure": 1,
+            "timeout": 1
+          },
+          "requested_disturbances": 0,
+          "reached_disturbances": 0,
+          "calibration_reference_eligible": 19,
+          "labels": {
+            "physical/h10": {
+              "positive": 10,
+              "negative": 1598,
+              "censored": 338,
+              "history_samples": 1428,
+              "history_positive": 10
+            },
+            "physical/h15": {
+              "positive": 15,
+              "negative": 1498,
+              "censored": 433,
+              "history_samples": 1333,
+              "history_positive": 15
+            },
+            "physical/h25": {
+              "positive": 25,
+              "negative": 1298,
+              "censored": 623,
+              "history_samples": 1143,
+              "history_positive": 24
+            },
+            "stall/h10": {
+              "positive": 0,
+              "negative": 1766,
+              "censored": 180,
+              "history_samples": 1586,
+              "history_positive": 0
+            },
+            "stall/h15": {
+              "positive": 0,
+              "negative": 1666,
+              "censored": 280,
+              "history_samples": 1486,
+              "history_positive": 0
+            },
+            "stall/h25": {
+              "positive": 0,
+              "negative": 1466,
+              "censored": 480,
+              "history_samples": 1286,
+              "history_positive": 0
+            }
+          },
+          "episodes_with_physical_events": 1,
+          "successful_episodes_with_physical_events": 0,
+          "first_physical_event_types": {
+            "grasp_failure": 1
+          }
+        },
+        "test": {
+          "episodes": 100,
+          "successes": 96,
+          "controls": 9397,
+          "failure_events": {
+            "grasp_failure": 3,
+            "timeout": 4,
+            "stalled_execution": 2,
+            "object_drop": 1
+          },
+          "requested_disturbances": 0,
+          "reached_disturbances": 0,
+          "calibration_reference_eligible": 0,
+          "labels": {
+            "physical/h10": {
+              "positive": 40,
+              "negative": 8013,
+              "censored": 1344,
+              "history_samples": 7153,
+              "history_positive": 40
+            },
+            "physical/h15": {
+              "positive": 60,
+              "negative": 7513,
+              "censored": 1824,
+              "history_samples": 6673,
+              "history_positive": 60
+            },
+            "physical/h25": {
+              "positive": 100,
+              "negative": 6513,
+              "censored": 2784,
+              "history_samples": 5713,
+              "history_positive": 100
+            },
+            "stall/h10": {
+              "positive": 15,
+              "negative": 8396,
+              "censored": 986,
+              "history_samples": 7511,
+              "history_positive": 15
+            },
+            "stall/h15": {
+              "positive": 20,
+              "negative": 7896,
+              "censored": 1481,
+              "history_samples": 7016,
+              "history_positive": 20
+            },
+            "stall/h25": {
+              "positive": 30,
+              "negative": 6896,
+              "censored": 2471,
+              "history_samples": 6026,
+              "history_positive": 30
+            }
+          },
+          "episodes_with_physical_events": 4,
+          "successful_episodes_with_physical_events": 0,
+          "first_physical_event_types": {
+            "grasp_failure": 3,
+            "object_drop": 1
+          }
+        }
+      }
+    },
+    "geometry_stress_v1": {
+      "manifest_sha256": "1c1a4b63420bce9c6aad5517e18f4a66166039289eb9be4ec3ebb167fc445693",
+      "dataset_sha256": "0d545b1d38ec7d77140b234a6198f84111ec40dada75d23875aaa1ca4a471b3d",
+      "statistics": {
+        "train": {
+          "episodes": 40,
+          "successes": 33,
+          "controls": 4014,
+          "failure_events": {
+            "stalled_execution": 6,
+            "timeout": 7,
+            "object_drop": 2,
+            "grasp_failure": 3,
+            "placement_failure": 1
+          },
+          "requested_disturbances": 0,
+          "reached_disturbances": 0,
+          "calibration_reference_eligible": 0,
+          "labels": {
+            "physical/h10": {
+              "positive": 60,
+              "negative": 2807,
+              "censored": 1147,
+              "history_samples": 2507,
+              "history_positive": 60
+            },
+            "physical/h15": {
+              "positive": 90,
+              "negative": 2607,
+              "censored": 1317,
+              "history_samples": 2337,
+              "history_positive": 90
+            },
+            "physical/h25": {
+              "positive": 150,
+              "negative": 2207,
+              "censored": 1657,
+              "history_samples": 1997,
+              "history_positive": 150
+            },
+            "stall/h10": {
+              "positive": 60,
+              "negative": 3373,
+              "censored": 581,
+              "history_samples": 3073,
+              "history_positive": 60
+            },
+            "stall/h15": {
+              "positive": 87,
+              "negative": 3173,
+              "censored": 754,
+              "history_samples": 2900,
+              "history_positive": 87
+            },
+            "stall/h25": {
+              "positive": 133,
+              "negative": 2773,
+              "censored": 1108,
+              "history_samples": 2546,
+              "history_positive": 133
+            }
+          },
+          "episodes_with_physical_events": 6,
+          "successful_episodes_with_physical_events": 0,
+          "first_physical_event_types": {
+            "object_drop": 2,
+            "grasp_failure": 3,
+            "placement_failure": 1
+          }
+        },
+        "validation": {
+          "episodes": 15,
+          "successes": 10,
+          "controls": 1766,
+          "failure_events": {
+            "object_drop": 1,
+            "timeout": 5,
+            "placement_failure": 1,
+            "grasp_failure": 3,
+            "stalled_execution": 1
+          },
+          "requested_disturbances": 0,
+          "reached_disturbances": 0,
+          "calibration_reference_eligible": 0,
+          "labels": {
+            "physical/h10": {
+              "positive": 50,
+              "negative": 884,
+              "censored": 832,
+              "history_samples": 799,
+              "history_positive": 50
+            },
+            "physical/h15": {
+              "positive": 75,
+              "negative": 809,
+              "censored": 882,
+              "history_samples": 749,
+              "history_positive": 75
+            },
+            "physical/h25": {
+              "positive": 125,
+              "negative": 659,
+              "censored": 982,
+              "history_samples": 649,
+              "history_positive": 125
+            },
+            "stall/h10": {
+              "positive": 10,
+              "negative": 1597,
+              "censored": 159,
+              "history_samples": 1472,
+              "history_positive": 10
+            },
+            "stall/h15": {
+              "positive": 15,
+              "negative": 1522,
+              "censored": 229,
+              "history_samples": 1402,
+              "history_positive": 15
+            },
+            "stall/h25": {
+              "positive": 25,
+              "negative": 1372,
+              "censored": 369,
+              "history_samples": 1262,
+              "history_positive": 25
+            }
+          },
+          "episodes_with_physical_events": 5,
+          "successful_episodes_with_physical_events": 0,
+          "first_physical_event_types": {
+            "object_drop": 1,
+            "placement_failure": 1,
+            "grasp_failure": 3
+          }
+        },
+        "calibration": {
+          "episodes": 0,
+          "successes": 0,
+          "controls": 0,
+          "failure_events": {},
+          "requested_disturbances": 0,
+          "reached_disturbances": 0,
+          "calibration_reference_eligible": 0,
+          "labels": {
+            "physical/h10": {
+              "positive": 0,
+              "negative": 0,
+              "censored": 0,
+              "history_samples": 0,
+              "history_positive": 0
+            },
+            "physical/h15": {
+              "positive": 0,
+              "negative": 0,
+              "censored": 0,
+              "history_samples": 0,
+              "history_positive": 0
+            },
+            "physical/h25": {
+              "positive": 0,
+              "negative": 0,
+              "censored": 0,
+              "history_samples": 0,
+              "history_positive": 0
+            },
+            "stall/h10": {
+              "positive": 0,
+              "negative": 0,
+              "censored": 0,
+              "history_samples": 0,
+              "history_positive": 0
+            },
+            "stall/h15": {
+              "positive": 0,
+              "negative": 0,
+              "censored": 0,
+              "history_samples": 0,
+              "history_positive": 0
+            },
+            "stall/h25": {
+              "positive": 0,
+              "negative": 0,
+              "censored": 0,
+              "history_samples": 0,
+              "history_positive": 0
+            }
+          },
+          "episodes_with_physical_events": 0,
+          "successful_episodes_with_physical_events": 0,
+          "first_physical_event_types": {}
+        },
+        "test": {
+          "episodes": 20,
+          "successes": 14,
+          "controls": 2303,
+          "failure_events": {
+            "placement_failure": 1,
+            "stalled_execution": 2,
+            "timeout": 6,
+            "grasp_failure": 4
+          },
+          "requested_disturbances": 0,
+          "reached_disturbances": 0,
+          "calibration_reference_eligible": 0,
+          "labels": {
+            "physical/h10": {
+              "positive": 50,
+              "negative": 1385,
+              "censored": 868,
+              "history_samples": 1255,
+              "history_positive": 50
+            },
+            "physical/h15": {
+              "positive": 75,
+              "negative": 1285,
+              "censored": 943,
+              "history_samples": 1180,
+              "history_positive": 75
+            },
+            "physical/h25": {
+              "positive": 125,
+              "negative": 1085,
+              "censored": 1093,
+              "history_samples": 1030,
+              "history_positive": 125
+            },
+            "stall/h10": {
+              "positive": 20,
+              "negative": 1971,
+              "censored": 312,
+              "history_samples": 1811,
+              "history_positive": 20
+            },
+            "stall/h15": {
+              "positive": 30,
+              "negative": 1871,
+              "censored": 402,
+              "history_samples": 1721,
+              "history_positive": 30
+            },
+            "stall/h25": {
+              "positive": 50,
+              "negative": 1671,
+              "censored": 582,
+              "history_samples": 1541,
+              "history_positive": 50
+            }
+          },
+          "episodes_with_physical_events": 5,
+          "successful_episodes_with_physical_events": 0,
+          "first_physical_event_types": {
+            "placement_failure": 1,
+            "grasp_failure": 4
+          }
+        }
+      }
+    }
+  },
+  "supervised_mixtures": {
+    "train": {
+      "episodes": 640,
+      "histories": 44154,
+      "positive_histories": 1899,
+      "positive_fraction": 0.04300856094578068,
+      "placement_episodes": 6,
+      "input_shape": [
+        44154,
+        10,
+        52
+      ],
+      "normalization_fit": false
+    },
+    "validation": {
+      "episodes": 175,
+      "histories": 11802,
+      "positive_histories": 405,
+      "positive_fraction": 0.034316217590238944,
+      "placement_episodes": 2,
+      "input_shape": [
+        11802,
+        10,
+        52
+      ],
+      "normalization_fit": false
+    }
+  },
+  "new_episodes": 595,
+  "calibration_pool_episodes": 100,
+  "calibration_reference_episodes": 93,
+  "dense_audit": {
+    "segments": 13,
+    "frames": 339,
+    "deadline_sensitive_cases": [
+      "5ce7c3286462b48d4fa1af32"
+    ],
+    "original_labels_unchanged": true
+  },
+  "replay": {
+    "requested": 36,
+    "completed": 33,
+    "skipped": [
+      {
+        "seed": 40016,
+        "family": "source_impulse",
+        "frame": 80,
+        "reason": "episode ended before active branch boundary"
+      },
+      {
+        "seed": 40029,
+        "family": "source_impulse",
+        "frame": 80,
+        "reason": "episode ended before active branch boundary"
+      },
+      {
+        "seed": 50009,
+        "family": "none",
+        "frame": 80,
+        "reason": "episode ended before active branch boundary"
+      }
+    ],
+    "cold_pair_passes": 33,
+    "warm_strict_passes": 6,
+    "warm_outcome_agreement_cases": 30,
+    "warm_final_success_agreement_cases": 33
+  },
+  "bc_seed_variation": {
+    "none": {
+      "rates": [
+        1.0,
+        0.9666666666666667,
+        1.0
+      ],
+      "mean": 0.9888888888888889,
+      "sample_std": 0.01924500897298752,
+      "min": 0.9666666666666667,
+      "max": 1.0
+    },
+    "source_impulse": {
+      "rates": [
+        0.6,
+        0.3,
+        0.9
+      ],
+      "mean": 0.6,
+      "sample_std": 0.30000000000000004,
+      "min": 0.3,
+      "max": 0.9
+    },
+    "grasp_disruption": {
+      "rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "sample_std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "verification": {
+    "completed_utc": "2026-11-18T13:20:53.2584013Z",
+    "started_utc": "2026-11-18T13:19:45.4042352Z",
+    "scoring": "passed",
+    "status": "passed",
+    "learned_policy_physics_smoke": "passed",
+    "tests": {
+      "failures": 0,
+      "errors": 0,
+      "count": 71,
+      "skipped": 0,
+      "seconds": 33.845
+    },
+    "unit_only": false
+  },
+  "geometry_selection_counts": {
+    "train": {
+      "selected": 40,
+      "candidates_checked": 780
+    },
+    "validation": {
+      "selected": 15,
+      "candidates_checked": 168
+    },
+    "test": {
+      "selected": 20,
+      "candidates_checked": 376
+    }
+  },
+  "source_sha256": {
+    "src/failguard/rollout_dataset.py": "1f046fb4e252a8dd4502adba91da5826ecb73de30d97ae2257f146a4d3cc302e",
+    "src/failguard/dataset_registry.py": "d4f0573271420966156a4edd5d90a4f186e34aed44c61e584bbca837e0183e17",
+    "src/failguard/annotation_semantics.py": "e61f05deb7c1a4c669a70b1f0f945d8217c5ddfffee42803ee5068627b01b1d8",
+    "src/failguard/verification.py": "895539fe6522f130af8ad5f03d6cdb7988134684363e8a8cea3fe212f96aaa4b",
+    "src/failguard/rollouts.py": "faade072bed89315ca65d6008e10bc3df66f3df3658a12d1122e50c97b603395",
+    "scripts/verify.ps1": "a9b591ebd34e306056ad443ddbd7dd5e4d7c40e58a354c731f1ac025314a410a"
+  },
+  "limits": [
+    "Placement events remain sparse: six train, two validation and one geometry-test example; subtype conclusions remain exploratory",
+    "Geometry-based enrichment did not reproduce the 3/5 discovery-set placement association: only 1/40 training challenge episodes had placement failure",
+    "The operational 15-control placement deadline can precede eventual success; report deadline sensitivity and both timestamp references",
+    "Warm versus restored runs can differ in event/completion timing; controlled comparisons require restoration on both sides",
+    "Three BC seeds and ten disturbed development initializations per cell give limited precision",
+    "No independent human label audit or final monitor-performance claim is made"
+  ]
+}

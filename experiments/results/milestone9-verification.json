@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "established_suite": {
+    "selector_artifacts": "passed",
+    "recovery_artifacts": "passed",
+    "completed_utc": "2026-11-19T04:04:30.8044995Z",
+    "started_utc": "2026-11-19T04:01:20.5596348Z",
+    "recovery_physics": "passed",
+    "learned_policy_physics_smoke": "passed",
+    "tests": {
+      "seconds": 61.452,
+      "errors": 0,
+      "skipped": 0,
+      "count": 125,
+      "failures": 0
+    },
+    "monitor_artifacts": "passed",
+    "detector_physics": "passed",
+    "passive_monitor_physics_smoke": "passed",
+    "status": "passed",
+    "unit_only": false,
+    "selector_physics": "passed",
+    "scoring": "passed",
+    "detector_artifacts": "passed"
+  },
+  "isolated_workspace": ".setup/m9-verification-complete",
+  "record_recomputation": "milestone9-recomputed.json",
+  "cold_state_audit": "milestone9-state-audit.json",
+  "representative_reproduction": "milestone9-reproduction.json",
+  "recordings": "milestone9-recordings.json",
+  "visual_review": "milestone9-visual-review.json",
+  "prior_artifacts_unchanged": 241
+}

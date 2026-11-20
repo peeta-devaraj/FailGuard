@@ -1,0 +1,151 @@
+{
+  "selection": "First failing development scenario in each medium/high cell with a successful clean counterpart",
+  "witnesses": [
+    {
+      "family": "source_impulse",
+      "severity": "medium",
+      "seed": 30002,
+      "branch_frame": 61,
+      "disturbance_onset": 16,
+      "confirmed_failure_before_branch": {
+        "type": "grasp_failure",
+        "onset_frame": 45,
+        "confirmation_frame": 60,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "artifact_directory": "experiments/disturbance-pilot/recoverability-confirmed-video/source_impulse-medium-30002",
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "803615915be46eaac07ca3e37795931261021f3c0c164f5736b3cd681dc4262d",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 139,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 101,
+          "total_episode_steps": 162,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    },
+    {
+      "family": "source_impulse",
+      "severity": "high",
+      "seed": 30000,
+      "branch_frame": 53,
+      "disturbance_onset": 17,
+      "confirmed_failure_before_branch": {
+        "type": "grasp_failure",
+        "onset_frame": 37,
+        "confirmation_frame": 52,
+        "evidence": {
+          "unconfirmed_grasp_steps": 15
+        }
+      },
+      "artifact_directory": "experiments/disturbance-pilot/recoverability-confirmed-video/source_impulse-high-30000",
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "c753bd90e64f01844aedb416f1b41897bef84e9e39bc69fe57e15f3176a89883",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 147,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 111,
+          "total_episode_steps": 164,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "seed": 30000,
+      "branch_frame": 55,
+      "disturbance_onset": 50,
+      "confirmed_failure_before_branch": {
+        "type": "object_drop",
+        "onset_frame": 51,
+        "confirmation_frame": 53,
+        "evidence": {
+          "source_height": 0.019999910145998,
+          "floor_frames": 2
+        }
+      },
+      "artifact_directory": "experiments/disturbance-pilot/recoverability-confirmed-video/grasp_disruption-medium-30000",
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "ab1c31f4e8c1ff530a462452f4c8a85dfc4469d4783494be1f784499cb8d07c0",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 145,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 104,
+          "total_episode_steps": 159,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    },
+    {
+      "family": "grasp_disruption",
+      "severity": "high",
+      "seed": 30000,
+      "branch_frame": 55,
+      "disturbance_onset": 50,
+      "confirmed_failure_before_branch": {
+        "type": "object_drop",
+        "onset_frame": 51,
+        "confirmation_frame": 53,
+        "evidence": {
+          "source_height": 0.019999910145998,
+          "floor_frames": 2
+        }
+      },
+      "artifact_directory": "experiments/disturbance-pilot/recoverability-confirmed-video/grasp_disruption-high-30000",
+      "external_force_consumed_before_snapshot": true,
+      "branch_state_sha256": "af71614084b7192f191f9f41969e17de65b07beaac9c8f6b776199f8b2c4e065",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "branches": [
+        {
+          "method": "frozen_policy",
+          "success": false,
+          "continuation_steps": 145,
+          "total_episode_steps": 200,
+          "physical_intervention_steps": 0
+        },
+        {
+          "method": "oracle_retract_then_frozen_policy",
+          "success": true,
+          "continuation_steps": 104,
+          "total_episode_steps": 159,
+          "physical_intervention_steps": 16
+        }
+      ],
+      "scope": "Selected development feasibility witness; privileged geometry; experimental restore precedes each continuation; no restore during robot execution"
+    }
+  ]
+}

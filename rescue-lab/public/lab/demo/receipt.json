@@ -1,0 +1,150 @@
+{
+  "status": "passed",
+  "duration_s": 60.0,
+  "frames": 1200,
+  "fps": 20.0,
+  "video_sha256": "6bbadd3c5ac0abae5e962893c9440d41cb343470b379e0d56229d96bc7e0c96d",
+  "scenes": [
+    {
+      "start_s": 0,
+      "end_s": 10,
+      "case_id": "core-70000-source_impulse-high",
+      "methods": [
+        "no_recovery",
+        "fixed_retry"
+      ],
+      "source_videos": [
+        "media/core-70000-source_impulse-high--full--no_recovery.mp4",
+        "media/core-70000-source_impulse-high--full--fixed_retry.mp4"
+      ],
+      "source_sha256": [
+        "8e14132589a49b63937acd5badc6c4b44d0bacab6f53a1e0b33b5c89ee48e473",
+        "463770e69bcff73bf7682a6b8bc9af8edaf49f7268cf87df0631de0f2b2f3488"
+      ],
+      "source_speed": 1,
+      "source_start_s": 0,
+      "end_frame_hold": true,
+      "title": "Start with a real rescue.",
+      "caption": "Fixed retry finishes this high source-impulse case. The unprotected policy times out.",
+      "recorded_end_states_only": false
+    },
+    {
+      "start_s": 10,
+      "end_s": 20,
+      "case_id": "core-70000-source_impulse-high",
+      "methods": [
+        "dqn_seed_1",
+        "fixed_retry"
+      ],
+      "source_videos": [
+        "media/core-70000-source_impulse-high--full--dqn_seed_1.mp4",
+        "media/core-70000-source_impulse-high--full--fixed_retry.mp4"
+      ],
+      "source_sha256": [
+        "b4a80c6444784646738ae8734043032e97fa4d1bd0b4e04e3b358bdd3793a9c0",
+        "463770e69bcff73bf7682a6b8bc9af8edaf49f7268cf87df0631de0f2b2f3488"
+      ],
+      "source_speed": 1,
+      "source_start_s": 0,
+      "end_frame_hold": true,
+      "title": "A completed action is not a completed task.",
+      "caption": "Replay of the same case: the DQN completes two realign actions but does not finish stacking.",
+      "recorded_end_states_only": false
+    },
+    {
+      "start_s": 20,
+      "end_s": 30,
+      "case_id": "core-70002-grasp_disruption-medium",
+      "methods": [
+        "no_recovery",
+        "fixed_retry"
+      ],
+      "source_videos": [
+        "media/core-70002-grasp_disruption-medium--full--no_recovery.mp4",
+        "media/core-70002-grasp_disruption-medium--full--fixed_retry.mp4"
+      ],
+      "source_sha256": [
+        "08c950e5bf1c8e0e96faec2aacd5c12c7303523ebd7e8817aac5a340be207446",
+        "4842e5f5133a78f07d876c824a0edd6f3194f6b51f690040f6e26ae74bf6144f"
+      ],
+      "source_speed": 1,
+      "source_start_s": 0,
+      "end_frame_hold": true,
+      "title": "A dropped grasp. A physical retry.",
+      "caption": "After the medium grasp disruption, fixed retry regrasps and finishes in 159 controls.",
+      "recorded_end_states_only": false
+    },
+    {
+      "start_s": 30,
+      "end_s": 40,
+      "case_id": "core-70002-grasp_disruption-medium",
+      "methods": [
+        "no_recovery",
+        "dqn_seed_1"
+      ],
+      "source_videos": [
+        "media/core-70002-grasp_disruption-medium--full--no_recovery.mp4",
+        "media/core-70002-grasp_disruption-medium--full--dqn_seed_1.mp4"
+      ],
+      "source_sha256": [
+        "08c950e5bf1c8e0e96faec2aacd5c12c7303523ebd7e8817aac5a340be207446",
+        "999f8ace0032fb049afb4ae46f9084903551607811659412d124afd8898d4571"
+      ],
+      "source_speed": 1,
+      "source_start_s": 2,
+      "end_frame_hold": true,
+      "title": "The frozen DQN also succeeds here.",
+      "caption": "Replay from source time 2.00s: the DQN realigns, resumes the base policy, and completes the task in 199 controls.",
+      "recorded_end_states_only": false
+    },
+    {
+      "start_s": 40,
+      "end_s": 50,
+      "case_id": "core-70000-source_impulse-high",
+      "methods": [
+        "no_recovery",
+        "dqn_seed_1"
+      ],
+      "source_videos": [
+        "media/core-70000-source_impulse-high--full--no_recovery.mp4",
+        "media/core-70000-source_impulse-high--full--dqn_seed_1.mp4"
+      ],
+      "source_sha256": [
+        "8e14132589a49b63937acd5badc6c4b44d0bacab6f53a1e0b33b5c89ee48e473",
+        "b4a80c6444784646738ae8734043032e97fa4d1bd0b4e04e3b358bdd3793a9c0"
+      ],
+      "source_speed": 1,
+      "source_start_s": 0,
+      "end_frame_hold": true,
+      "title": "Detection can arrive after failure onset.",
+      "caption": "Replay: baseline failure onset is observation frame 41. The first alert is decision 42, too late for advance detection.",
+      "recorded_end_states_only": false
+    },
+    {
+      "start_s": 50,
+      "end_s": 60,
+      "case_id": "core-70000-source_impulse-high",
+      "methods": [
+        "no_recovery",
+        "fixed_retry"
+      ],
+      "source_videos": [
+        "media/core-70000-source_impulse-high--full--no_recovery.mp4",
+        "media/core-70000-source_impulse-high--full--fixed_retry.mp4"
+      ],
+      "source_sha256": [
+        "8e14132589a49b63937acd5badc6c4b44d0bacab6f53a1e0b33b5c89ee48e473",
+        "463770e69bcff73bf7682a6b8bc9af8edaf49f7268cf87df0631de0f2b2f3488"
+      ],
+      "source_speed": 1,
+      "source_start_s": "recorded final frame",
+      "end_frame_hold": true,
+      "title": "Read the full held-out comparison.",
+      "caption": "36 disturbed core cases: fixed retry 36 successes, DQN 19, no recovery 16. Six seed groups limit inference.",
+      "recorded_end_states_only": true
+    }
+  ],
+  "captions": "en.vtt",
+  "transcript": "transcript.txt",
+  "scope": "Existing M9 clips are scaled and paired; motion is never synthesized or re-simulated. Frozen end-frame holds are labeled."
+}

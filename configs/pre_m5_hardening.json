@@ -1,0 +1,26 @@
+{
+  "baseline_git_commit": "3bf335f13862fa757123b8625f9e31be9abff811",
+  "frozen_core_dataset_sha256": "f799cd903a2181a58dffa483364be4025cdc6ad7a2158c969e7ba66fcebae6c5",
+  "frozen_base_checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+  "supplement": "configs/rollouts_nominal_supplement_v1.json",
+  "replicas": {
+    "training_seeds": [0, 1, 2],
+    "demonstrations": 200,
+    "updates": 10000,
+    "features": "gated",
+    "chunk_size": 8,
+    "checkpoint_rule": "last.pt at exactly 10000 updates for every seed; no robustness-evaluation selection",
+    "evaluation_clean_seeds": [90000, 90029],
+    "evaluation_disturbed_seeds": [90000, 90009],
+    "evaluation_roles": "Development robustness study; not final test data"
+  },
+  "replay": {
+    "seeds": [40000, 40016, 40029, 50009],
+    "families": ["none", "source_impulse", "grasp_disruption"],
+    "severity": "medium",
+    "snapshot_frames": [20, 50, 80],
+    "continuation_limit": 200,
+    "checks": ["cold branch A versus cold branch B", "warm natural trajectory versus cold branch", "observation groups", "event timing", "terminal outcome"]
+  },
+  "original_datasets_and_protocol_are_immutable": true
+}

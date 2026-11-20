@@ -1,0 +1,14 @@
+{
+  "error": "Frozen M6 detector or metric reproduction failed",
+  "tests": {
+    "skipped": 0,
+    "count": 101,
+    "errors": 0,
+    "seconds": 49.808,
+    "failures": 0
+  },
+  "status": "failed",
+  "unit_only": false,
+  "completed_utc": "2026-11-18T15:31:10.7397989Z",
+  "started_utc": "2026-11-18T15:29:40.3072093Z"
+}

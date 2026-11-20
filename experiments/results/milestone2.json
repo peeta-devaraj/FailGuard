@@ -1,0 +1,1498 @@
+{
+  "schema_version": 1,
+  "milestone": 2,
+  "status": "verified",
+  "training_seeds": [
+    0
+  ],
+  "evaluation_control_step_limit": 200,
+  "regression_tests_passed": 20,
+  "partitions": {
+    "PickCube-v1": {
+      "manifest_sha256": "811d533739ce2445ef658d856b6704493acdc1b54711be35680c92669389c46f",
+      "eligible_episodes": {
+        "train": 220,
+        "validation": 30,
+        "test": 30
+      },
+      "failed_conversions": 0
+    },
+    "StackCube-v1": {
+      "manifest_sha256": "a9ec77660f828544083b3dd16a7665af15ea21b19d70790148ffab2f9226f2fd",
+      "eligible_episodes": {
+        "train": 217,
+        "validation": 29,
+        "test": 30
+      },
+      "failed_conversions": 3
+    }
+  },
+  "pilots": [
+    {
+      "run": "experiments\\bc\\pick-100-seed0",
+      "task": "PickCube-v1",
+      "demonstrations": 100,
+      "controller": "pd_joint_pos",
+      "features": "full",
+      "chunk_size": 1,
+      "updates": 30000,
+      "best_development_success_rate": 0.0
+    },
+    {
+      "run": "experiments\\bc\\pick-ee-100-seed0",
+      "task": "PickCube-v1",
+      "demonstrations": 100,
+      "controller": "pd_ee_delta_pos",
+      "features": "full",
+      "chunk_size": 1,
+      "updates": 18000,
+      "best_development_success_rate": 0.0
+    },
+    {
+      "run": "experiments\\bc\\pick-ee-gated-200-seed0",
+      "task": "PickCube-v1",
+      "demonstrations": 200,
+      "controller": "pd_ee_delta_pos",
+      "features": "gated",
+      "chunk_size": 1,
+      "updates": 17000,
+      "best_development_success_rate": 0.7
+    },
+    {
+      "run": "experiments\\bc\\pick-ee-relative-200-seed0",
+      "task": "PickCube-v1",
+      "demonstrations": 200,
+      "controller": "pd_ee_delta_pos",
+      "features": "relative",
+      "chunk_size": 1,
+      "updates": 17000,
+      "best_development_success_rate": 0.4
+    },
+    {
+      "run": "experiments\\bc\\pick-ee-task-200-seed0",
+      "task": "PickCube-v1",
+      "demonstrations": 200,
+      "controller": "pd_ee_delta_pos",
+      "features": "task",
+      "chunk_size": 1,
+      "updates": 20000,
+      "best_development_success_rate": 0.2
+    },
+    {
+      "run": "experiments\\bc\\pick-offset-100-seed0",
+      "task": "PickCube-v1",
+      "demonstrations": 100,
+      "controller": "pd_joint_pos",
+      "features": "full",
+      "chunk_size": 1,
+      "updates": 20000,
+      "best_development_success_rate": 0.0
+    },
+    {
+      "run": "experiments\\bc\\stack-ee-chunk8-100-seed0",
+      "task": "StackCube-v1",
+      "demonstrations": 100,
+      "controller": "pd_ee_delta_pos",
+      "features": "gated",
+      "chunk_size": 8,
+      "updates": 18000,
+      "best_development_success_rate": 0.7
+    },
+    {
+      "run": "experiments\\bc\\stack-ee-chunk8-200-seed0",
+      "task": "StackCube-v1",
+      "demonstrations": 200,
+      "controller": "pd_ee_delta_pos",
+      "features": "gated",
+      "chunk_size": 8,
+      "updates": 30000,
+      "best_development_success_rate": 1.0
+    },
+    {
+      "run": "experiments\\bc\\stack-ee-chunk8-50-seed0",
+      "task": "StackCube-v1",
+      "demonstrations": 50,
+      "controller": "pd_ee_delta_pos",
+      "features": "gated",
+      "chunk_size": 8,
+      "updates": 17000,
+      "best_development_success_rate": 0.6
+    },
+    {
+      "run": "experiments\\bc\\stack-ee-gated-100-seed0",
+      "task": "StackCube-v1",
+      "demonstrations": 100,
+      "controller": "pd_ee_delta_pos",
+      "features": "gated",
+      "chunk_size": 1,
+      "updates": 18000,
+      "best_development_success_rate": 0.1
+    },
+    {
+      "run": "experiments\\bc\\stack-ee-gated-200-seed0",
+      "task": "StackCube-v1",
+      "demonstrations": 200,
+      "controller": "pd_ee_delta_pos",
+      "features": "gated",
+      "chunk_size": 1,
+      "updates": 19000,
+      "best_development_success_rate": 0.1
+    },
+    {
+      "run": "experiments\\bc\\stack-ee-gated-50-seed0",
+      "task": "StackCube-v1",
+      "demonstrations": 50,
+      "controller": "pd_ee_delta_pos",
+      "features": "gated",
+      "chunk_size": 1,
+      "updates": 17000,
+      "best_development_success_rate": 0.0
+    },
+    {
+      "run": "experiments\\bc\\stack-ee-relative-100-seed0",
+      "task": "StackCube-v1",
+      "demonstrations": 100,
+      "controller": "pd_ee_delta_pos",
+      "features": "relative",
+      "chunk_size": 1,
+      "updates": 18000,
+      "best_development_success_rate": 0.0
+    },
+    {
+      "run": "experiments\\bc\\stack-ee-relative-200-seed0",
+      "task": "StackCube-v1",
+      "demonstrations": 200,
+      "controller": "pd_ee_delta_pos",
+      "features": "relative",
+      "chunk_size": 1,
+      "updates": 19000,
+      "best_development_success_rate": 0.0
+    },
+    {
+      "run": "experiments\\bc\\stack-ee-relative-50-seed0",
+      "task": "StackCube-v1",
+      "demonstrations": 50,
+      "controller": "pd_ee_delta_pos",
+      "features": "relative",
+      "chunk_size": 1,
+      "updates": 16000,
+      "best_development_success_rate": 0.0
+    },
+    {
+      "run": "experiments\\bc\\stack-offset-50-seed0",
+      "task": "StackCube-v1",
+      "demonstrations": 50,
+      "controller": "pd_joint_pos",
+      "features": "full",
+      "chunk_size": 1,
+      "updates": 18000,
+      "best_development_success_rate": 0.0
+    }
+  ],
+  "frozen_models": {
+    "pickcube": {
+      "task": "PickCube-v1",
+      "checkpoint_sha256": "f4f26daf3b429f398b5431c4ad0f1b6e538bc146c56a81887ecba8504f4025f3",
+      "evaluation_protocol": "fresh_scene_per_episode",
+      "checkpoint": "<LOCAL_PATH>",
+      "training_seed": 0,
+      "demonstrations": 200,
+      "checkpoint_step": 10000,
+      "successes": 25,
+      "episodes": 30,
+      "success_rate": 0.8333333333333334,
+      "success_rate_wilson_95": [
+        0.6643529481431982,
+        0.9266356575964831
+      ],
+      "results": [
+        {
+          "seed": 20000,
+          "success": true,
+          "steps": 74,
+          "wall_seconds": 0.26761979099999955
+        },
+        {
+          "seed": 20001,
+          "success": true,
+          "steps": 63,
+          "wall_seconds": 0.2633642589999994
+        },
+        {
+          "seed": 20002,
+          "success": true,
+          "steps": 96,
+          "wall_seconds": 0.31969382600000174
+        },
+        {
+          "seed": 20003,
+          "success": true,
+          "steps": 60,
+          "wall_seconds": 0.20534038799999976
+        },
+        {
+          "seed": 20004,
+          "success": true,
+          "steps": 68,
+          "wall_seconds": 0.20458353900000148
+        },
+        {
+          "seed": 20005,
+          "success": false,
+          "steps": 200,
+          "wall_seconds": 0.7684937400000003
+        },
+        {
+          "seed": 20006,
+          "success": true,
+          "steps": 82,
+          "wall_seconds": 0.24960319800000264
+        },
+        {
+          "seed": 20007,
+          "success": true,
+          "steps": 62,
+          "wall_seconds": 0.23427410000000037
+        },
+        {
+          "seed": 20008,
+          "success": true,
+          "steps": 81,
+          "wall_seconds": 0.2800907319999979
+        },
+        {
+          "seed": 20009,
+          "success": true,
+          "steps": 63,
+          "wall_seconds": 0.2559169990000001
+        },
+        {
+          "seed": 20010,
+          "success": true,
+          "steps": 83,
+          "wall_seconds": 0.2960904570000018
+        },
+        {
+          "seed": 20011,
+          "success": true,
+          "steps": 74,
+          "wall_seconds": 0.21879229099999975
+        },
+        {
+          "seed": 20012,
+          "success": false,
+          "steps": 200,
+          "wall_seconds": 0.6962305190000002
+        },
+        {
+          "seed": 20013,
+          "success": true,
+          "steps": 81,
+          "wall_seconds": 0.22001709199999908
+        },
+        {
+          "seed": 20014,
+          "success": true,
+          "steps": 68,
+          "wall_seconds": 0.1886683170000012
+        },
+        {
+          "seed": 20015,
+          "success": true,
+          "steps": 81,
+          "wall_seconds": 0.25320947300000185
+        },
+        {
+          "seed": 20016,
+          "success": true,
+          "steps": 98,
+          "wall_seconds": 0.2851814840000024
+        },
+        {
+          "seed": 20017,
+          "success": false,
+          "steps": 200,
+          "wall_seconds": 0.6867495639999994
+        },
+        {
+          "seed": 20018,
+          "success": true,
+          "steps": 59,
+          "wall_seconds": 0.18114652099999873
+        },
+        {
+          "seed": 20019,
+          "success": true,
+          "steps": 95,
+          "wall_seconds": 0.3026987439999971
+        },
+        {
+          "seed": 20020,
+          "success": true,
+          "steps": 69,
+          "wall_seconds": 0.21603835800000226
+        },
+        {
+          "seed": 20021,
+          "success": true,
+          "steps": 138,
+          "wall_seconds": 0.4623978909999984
+        },
+        {
+          "seed": 20022,
+          "success": true,
+          "steps": 144,
+          "wall_seconds": 0.5203496979999969
+        },
+        {
+          "seed": 20023,
+          "success": true,
+          "steps": 48,
+          "wall_seconds": 0.15785439100000076
+        },
+        {
+          "seed": 20024,
+          "success": true,
+          "steps": 60,
+          "wall_seconds": 0.19905089799999942
+        },
+        {
+          "seed": 20025,
+          "success": true,
+          "steps": 143,
+          "wall_seconds": 0.4386176560000017
+        },
+        {
+          "seed": 20026,
+          "success": true,
+          "steps": 62,
+          "wall_seconds": 0.1720831510000025
+        },
+        {
+          "seed": 20027,
+          "success": false,
+          "steps": 200,
+          "wall_seconds": 0.5420246939999984
+        },
+        {
+          "seed": 20028,
+          "success": false,
+          "steps": 200,
+          "wall_seconds": 0.8186196670000001
+        },
+        {
+          "seed": 20029,
+          "success": true,
+          "steps": 82,
+          "wall_seconds": 0.2999802379999963
+        }
+      ],
+      "recorded_episodes": [
+        {
+          "seed": 20000,
+          "success": true,
+          "steps": 74,
+          "wall_seconds": 6.198885765
+        },
+        {
+          "seed": 20001,
+          "success": true,
+          "steps": 63,
+          "wall_seconds": 2.600370390000002
+        },
+        {
+          "seed": 20005,
+          "success": false,
+          "steps": 200,
+          "wall_seconds": 8.164299053999997
+        },
+        {
+          "seed": 20012,
+          "success": false,
+          "steps": 200,
+          "wall_seconds": 7.569164221999998
+        }
+      ],
+      "mean_completion_steps_successes": 81.36,
+      "local_checkpoint": "data/checkpoints/pickcube-bc-v1/policy.pt",
+      "evaluation_directory": "experiments\\bc-evaluation\\pickcube-bc-v1",
+      "training_configuration": {
+        "task": "PickCube-v1",
+        "dataset": "<LOCAL_PATH>",
+        "dataset_manifest_sha256": "811d533739ce2445ef658d856b6704493acdc1b54711be35680c92669389c46f",
+        "demonstrations": 200,
+        "train_episode_ids": [
+          446,
+          368,
+          962,
+          619,
+          704,
+          871,
+          811,
+          903,
+          67,
+          916,
+          529,
+          153,
+          502,
+          577,
+          61,
+          336,
+          136,
+          385,
+          896,
+          35,
+          720,
+          361,
+          526,
+          348,
+          888,
+          508,
+          58,
+          852,
+          602,
+          846,
+          983,
+          853,
+          664,
+          256,
+          973,
+          550,
+          843,
+          719,
+          426,
+          238,
+          723,
+          934,
+          970,
+          613,
+          177,
+          563,
+          806,
+          498,
+          895,
+          490,
+          450,
+          614,
+          403,
+          829,
+          71,
+          338,
+          984,
+          513,
+          643,
+          114,
+          684,
+          244,
+          949,
+          646,
+          766,
+          47,
+          941,
+          280,
+          956,
+          345,
+          994,
+          360,
+          967,
+          672,
+          14,
+          286,
+          927,
+          803,
+          959,
+          483,
+          926,
+          302,
+          902,
+          669,
+          470,
+          636,
+          9,
+          435,
+          126,
+          923,
+          946,
+          63,
+          96,
+          357,
+          515,
+          359,
+          709,
+          736,
+          255,
+          721,
+          415,
+          535,
+          924,
+          666,
+          19,
+          932,
+          266,
+          869,
+          6,
+          242,
+          947,
+          438,
+          301,
+          430,
+          780,
+          316,
+          405,
+          523,
+          690,
+          401,
+          208,
+          287,
+          326,
+          30,
+          160,
+          622,
+          581,
+          901,
+          532,
+          647,
+          777,
+          980,
+          324,
+          34,
+          799,
+          384,
+          440,
+          813,
+          235,
+          597,
+          925,
+          545,
+          961,
+          558,
+          195,
+          252,
+          637,
+          730,
+          253,
+          764,
+          879,
+          103,
+          804,
+          583,
+          876,
+          196,
+          254,
+          960,
+          694,
+          36,
+          128,
+          818,
+          810,
+          474,
+          779,
+          377,
+          981,
+          123,
+          261,
+          695,
+          106,
+          158,
+          113,
+          423,
+          884,
+          825,
+          711,
+          439,
+          210,
+          584,
+          567,
+          580,
+          146,
+          2,
+          99,
+          817,
+          245,
+          898,
+          436,
+          323,
+          404,
+          639,
+          793,
+          747,
+          443,
+          152,
+          594,
+          543,
+          784,
+          207
+        ],
+        "seed": 0,
+        "learning_rate": 0.0003,
+        "batch_size": 256,
+        "hidden_layers": [
+          256,
+          256
+        ],
+        "device": "cpu",
+        "controller": "pd_ee_delta_pos",
+        "updates_cap": 30000,
+        "action_parameterization": "absolute",
+        "features": "gated",
+        "feature_indices": [
+          7,
+          8,
+          18,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41
+        ],
+        "normalized_observation_noise_std": 0.05,
+        "checkpoint_selection": "development success, then validation normalized MSE",
+        "development_seeds": [
+          10000,
+          10001,
+          10002,
+          10003,
+          10004,
+          10005,
+          10006,
+          10007,
+          10008,
+          10009
+        ],
+        "held_out_seeds": [
+          20000,
+          20001,
+          20002,
+          20003,
+          20004,
+          20005,
+          20006,
+          20007,
+          20008,
+          20009,
+          20010,
+          20011,
+          20012,
+          20013,
+          20014,
+          20015,
+          20016,
+          20017,
+          20018,
+          20019,
+          20020,
+          20021,
+          20022,
+          20023,
+          20024,
+          20025,
+          20026,
+          20027,
+          20028,
+          20029
+        ],
+        "contract": {
+          "schema_version": 1,
+          "task": "PickCube-v1",
+          "robot": "panda",
+          "controller": "pd_ee_delta_pos",
+          "obs_mode": "state",
+          "observation_fields_in_flatten_order": [
+            {
+              "name": "agent.qpos",
+              "shape": [
+                9
+              ],
+              "size": 9,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "agent.qvel",
+              "shape": [
+                9
+              ],
+              "size": 9,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "extra.is_grasped",
+              "shape": [],
+              "size": 1,
+              "dtype": "torch.bool"
+            },
+            {
+              "name": "extra.tcp_pose",
+              "shape": [
+                7
+              ],
+              "size": 7,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "extra.goal_pos",
+              "shape": [
+                3
+              ],
+              "size": 3,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "extra.obj_pose",
+              "shape": [
+                7
+              ],
+              "size": 7,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "extra.tcp_to_obj_pos",
+              "shape": [
+                3
+              ],
+              "size": 3,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "extra.obj_to_goal_pos",
+              "shape": [
+                3
+              ],
+              "size": 3,
+              "dtype": "torch.float32"
+            }
+          ],
+          "action_shape": [
+            4
+          ],
+          "action_low": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "action_high": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "control_frequency_hz": 20,
+          "simulation_frequency_hz": 100,
+          "episode_limit": 200,
+          "physics": "physx_cpu",
+          "physics_configuration": {
+            "spacing": 5,
+            "sim_freq": 100,
+            "control_freq": 20,
+            "gpu_memory_config": {
+              "temp_buffer_capacity": 16777216,
+              "max_rigid_contact_count": 524288,
+              "max_rigid_patch_count": 262144,
+              "heap_capacity": 67108864,
+              "found_lost_pairs_capacity": 33554432,
+              "found_lost_aggregate_pairs_capacity": 1024,
+              "total_aggregate_pairs_capacity": 1024,
+              "collision_stack_size": 4194304
+            },
+            "scene_config": {
+              "gravity": [
+                0.0,
+                0.0,
+                -9.81
+              ],
+              "bounce_threshold": 2.0,
+              "sleep_threshold": 0.005,
+              "contact_offset": 0.02,
+              "rest_offset": 0,
+              "solver_position_iterations": 15,
+              "solver_velocity_iterations": 1,
+              "enable_pcm": true,
+              "enable_tgs": true,
+              "enable_ccd": false,
+              "enable_enhanced_determinism": false,
+              "enable_friction_every_iteration": true,
+              "cpu_workers": 0
+            },
+            "default_materials_config": {
+              "static_friction": 0.3,
+              "dynamic_friction": 0.3,
+              "restitution": 0
+            }
+          },
+          "platform": "Linux",
+          "packages": {
+            "mani-skill": "3.0.1",
+            "sapien": "3.0.3",
+            "torch": "2.11.0+cpu",
+            "numpy": "1.26.4"
+          },
+          "id": "3004ff9645b80a5ba1a1b8ea26c459223dc3967261910a109537ff332fc25974"
+        }
+      }
+    },
+    "stackcube": {
+      "task": "StackCube-v1",
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "evaluation_protocol": "fresh_scene_per_episode",
+      "checkpoint": "<LOCAL_PATH>",
+      "training_seed": 0,
+      "demonstrations": 200,
+      "checkpoint_step": 10000,
+      "successes": 28,
+      "episodes": 30,
+      "success_rate": 0.9333333333333333,
+      "success_rate_wilson_95": [
+        0.7867618227892791,
+        0.9815233646723066
+      ],
+      "results": [
+        {
+          "seed": 20000,
+          "success": true,
+          "steps": 78,
+          "wall_seconds": 0.24518271099999822
+        },
+        {
+          "seed": 20001,
+          "success": true,
+          "steps": 99,
+          "wall_seconds": 0.3247500450000018
+        },
+        {
+          "seed": 20002,
+          "success": true,
+          "steps": 76,
+          "wall_seconds": 0.24550085100000274
+        },
+        {
+          "seed": 20003,
+          "success": true,
+          "steps": 90,
+          "wall_seconds": 0.46868980300000374
+        },
+        {
+          "seed": 20004,
+          "success": true,
+          "steps": 77,
+          "wall_seconds": 0.2442165770000031
+        },
+        {
+          "seed": 20005,
+          "success": true,
+          "steps": 94,
+          "wall_seconds": 0.4527068459999981
+        },
+        {
+          "seed": 20006,
+          "success": true,
+          "steps": 109,
+          "wall_seconds": 0.48286385199999415
+        },
+        {
+          "seed": 20007,
+          "success": true,
+          "steps": 94,
+          "wall_seconds": 0.44630135399999915
+        },
+        {
+          "seed": 20008,
+          "success": true,
+          "steps": 88,
+          "wall_seconds": 0.3365796979999942
+        },
+        {
+          "seed": 20009,
+          "success": false,
+          "steps": 200,
+          "wall_seconds": 0.6395010250000013
+        },
+        {
+          "seed": 20010,
+          "success": true,
+          "steps": 86,
+          "wall_seconds": 0.2671057219999966
+        },
+        {
+          "seed": 20011,
+          "success": true,
+          "steps": 83,
+          "wall_seconds": 0.2632860370000003
+        },
+        {
+          "seed": 20012,
+          "success": true,
+          "steps": 92,
+          "wall_seconds": 0.28861580999999603
+        },
+        {
+          "seed": 20013,
+          "success": true,
+          "steps": 85,
+          "wall_seconds": 0.27339012899999204
+        },
+        {
+          "seed": 20014,
+          "success": true,
+          "steps": 117,
+          "wall_seconds": 0.45330595999999446
+        },
+        {
+          "seed": 20015,
+          "success": true,
+          "steps": 128,
+          "wall_seconds": 0.44400111500000605
+        },
+        {
+          "seed": 20016,
+          "success": false,
+          "steps": 200,
+          "wall_seconds": 0.7219320789999983
+        },
+        {
+          "seed": 20017,
+          "success": true,
+          "steps": 87,
+          "wall_seconds": 0.8009508030000063
+        },
+        {
+          "seed": 20018,
+          "success": true,
+          "steps": 87,
+          "wall_seconds": 0.5490689129999993
+        },
+        {
+          "seed": 20019,
+          "success": true,
+          "steps": 109,
+          "wall_seconds": 0.7115734390000057
+        },
+        {
+          "seed": 20020,
+          "success": true,
+          "steps": 83,
+          "wall_seconds": 0.5166279470000035
+        },
+        {
+          "seed": 20021,
+          "success": true,
+          "steps": 76,
+          "wall_seconds": 0.4151819810000035
+        },
+        {
+          "seed": 20022,
+          "success": true,
+          "steps": 86,
+          "wall_seconds": 0.4867638480000096
+        },
+        {
+          "seed": 20023,
+          "success": true,
+          "steps": 100,
+          "wall_seconds": 0.4671447029999882
+        },
+        {
+          "seed": 20024,
+          "success": true,
+          "steps": 94,
+          "wall_seconds": 0.46839906799999653
+        },
+        {
+          "seed": 20025,
+          "success": true,
+          "steps": 68,
+          "wall_seconds": 0.23124557799999934
+        },
+        {
+          "seed": 20026,
+          "success": true,
+          "steps": 94,
+          "wall_seconds": 0.3777043529999986
+        },
+        {
+          "seed": 20027,
+          "success": true,
+          "steps": 93,
+          "wall_seconds": 0.43962205500000096
+        },
+        {
+          "seed": 20028,
+          "success": true,
+          "steps": 92,
+          "wall_seconds": 0.5083562810000046
+        },
+        {
+          "seed": 20029,
+          "success": true,
+          "steps": 86,
+          "wall_seconds": 0.30846774900000185
+        }
+      ],
+      "recorded_episodes": [
+        {
+          "seed": 20000,
+          "success": true,
+          "steps": 78,
+          "wall_seconds": 7.539049556000009
+        },
+        {
+          "seed": 20001,
+          "success": true,
+          "steps": 99,
+          "wall_seconds": 5.183711439999996
+        },
+        {
+          "seed": 20009,
+          "success": false,
+          "steps": 200,
+          "wall_seconds": 8.669948026
+        },
+        {
+          "seed": 20016,
+          "success": false,
+          "steps": 200,
+          "wall_seconds": 8.086831060999998
+        }
+      ],
+      "mean_completion_steps_successes": 91.10714285714286,
+      "local_checkpoint": "data/checkpoints/stackcube-bc-v1/policy.pt",
+      "evaluation_directory": "experiments\\bc-evaluation\\stackcube-bc-v1",
+      "training_configuration": {
+        "task": "StackCube-v1",
+        "dataset": "<LOCAL_PATH>",
+        "dataset_manifest_sha256": "a9ec77660f828544083b3dd16a7665af15ea21b19d70790148ffab2f9226f2fd",
+        "demonstrations": 200,
+        "train_episode_ids": [
+          446,
+          368,
+          962,
+          619,
+          704,
+          871,
+          811,
+          903,
+          67,
+          916,
+          529,
+          153,
+          502,
+          577,
+          61,
+          336,
+          136,
+          385,
+          896,
+          35,
+          720,
+          361,
+          526,
+          348,
+          888,
+          508,
+          58,
+          852,
+          602,
+          846,
+          983,
+          853,
+          664,
+          256,
+          973,
+          550,
+          843,
+          719,
+          426,
+          238,
+          723,
+          934,
+          970,
+          613,
+          177,
+          563,
+          806,
+          498,
+          895,
+          490,
+          450,
+          614,
+          403,
+          829,
+          71,
+          338,
+          984,
+          513,
+          643,
+          114,
+          244,
+          949,
+          646,
+          766,
+          47,
+          941,
+          280,
+          956,
+          345,
+          994,
+          360,
+          967,
+          672,
+          14,
+          286,
+          927,
+          803,
+          959,
+          483,
+          926,
+          302,
+          902,
+          669,
+          470,
+          636,
+          9,
+          435,
+          126,
+          923,
+          946,
+          63,
+          96,
+          357,
+          515,
+          359,
+          709,
+          736,
+          255,
+          721,
+          415,
+          924,
+          666,
+          19,
+          932,
+          266,
+          869,
+          6,
+          242,
+          947,
+          438,
+          301,
+          430,
+          780,
+          316,
+          405,
+          523,
+          690,
+          401,
+          208,
+          287,
+          326,
+          160,
+          622,
+          581,
+          901,
+          532,
+          647,
+          777,
+          980,
+          324,
+          34,
+          799,
+          384,
+          440,
+          813,
+          235,
+          597,
+          925,
+          545,
+          961,
+          558,
+          195,
+          252,
+          637,
+          730,
+          253,
+          764,
+          879,
+          103,
+          804,
+          583,
+          876,
+          196,
+          254,
+          960,
+          694,
+          36,
+          128,
+          818,
+          810,
+          474,
+          779,
+          377,
+          981,
+          123,
+          261,
+          695,
+          106,
+          158,
+          113,
+          423,
+          884,
+          825,
+          711,
+          439,
+          210,
+          584,
+          567,
+          580,
+          146,
+          2,
+          99,
+          817,
+          245,
+          898,
+          436,
+          323,
+          404,
+          639,
+          793,
+          747,
+          443,
+          152,
+          594,
+          543,
+          784,
+          207,
+          408,
+          856,
+          291
+        ],
+        "seed": 0,
+        "learning_rate": 0.0003,
+        "batch_size": 256,
+        "hidden_layers": [
+          256,
+          256
+        ],
+        "device": "cpu",
+        "controller": "pd_ee_delta_pos",
+        "updates_cap": 30000,
+        "action_parameterization": "absolute",
+        "features": "gated",
+        "feature_indices": [
+          7,
+          8,
+          27,
+          39,
+          40,
+          41,
+          45,
+          46,
+          47
+        ],
+        "chunk_size": 8,
+        "normalized_observation_noise_std": 0.05,
+        "checkpoint_selection": "development success, then validation normalized MSE",
+        "development_seeds": [
+          10000,
+          10001,
+          10002,
+          10003,
+          10004,
+          10005,
+          10006,
+          10007,
+          10008,
+          10009
+        ],
+        "held_out_seeds": [
+          20000,
+          20001,
+          20002,
+          20003,
+          20004,
+          20005,
+          20006,
+          20007,
+          20008,
+          20009,
+          20010,
+          20011,
+          20012,
+          20013,
+          20014,
+          20015,
+          20016,
+          20017,
+          20018,
+          20019,
+          20020,
+          20021,
+          20022,
+          20023,
+          20024,
+          20025,
+          20026,
+          20027,
+          20028,
+          20029
+        ],
+        "contract": {
+          "schema_version": 1,
+          "task": "StackCube-v1",
+          "robot": "panda",
+          "controller": "pd_ee_delta_pos",
+          "obs_mode": "state",
+          "observation_fields_in_flatten_order": [
+            {
+              "name": "agent.qpos",
+              "shape": [
+                9
+              ],
+              "size": 9,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "agent.qvel",
+              "shape": [
+                9
+              ],
+              "size": 9,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "extra.tcp_pose",
+              "shape": [
+                7
+              ],
+              "size": 7,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "extra.cubeA_pose",
+              "shape": [
+                7
+              ],
+              "size": 7,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "extra.cubeB_pose",
+              "shape": [
+                7
+              ],
+              "size": 7,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "extra.tcp_to_cubeA_pos",
+              "shape": [
+                3
+              ],
+              "size": 3,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "extra.tcp_to_cubeB_pos",
+              "shape": [
+                3
+              ],
+              "size": 3,
+              "dtype": "torch.float32"
+            },
+            {
+              "name": "extra.cubeA_to_cubeB_pos",
+              "shape": [
+                3
+              ],
+              "size": 3,
+              "dtype": "torch.float32"
+            }
+          ],
+          "action_shape": [
+            4
+          ],
+          "action_low": [
+            -1.0,
+            -1.0,
+            -1.0,
+            -1.0
+          ],
+          "action_high": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "control_frequency_hz": 20,
+          "simulation_frequency_hz": 100,
+          "episode_limit": 200,
+          "physics": "physx_cpu",
+          "physics_configuration": {
+            "spacing": 5,
+            "sim_freq": 100,
+            "control_freq": 20,
+            "gpu_memory_config": {
+              "temp_buffer_capacity": 16777216,
+              "max_rigid_contact_count": 524288,
+              "max_rigid_patch_count": 262144,
+              "heap_capacity": 67108864,
+              "found_lost_pairs_capacity": 33554432,
+              "found_lost_aggregate_pairs_capacity": 1024,
+              "total_aggregate_pairs_capacity": 1024,
+              "collision_stack_size": 4194304
+            },
+            "scene_config": {
+              "gravity": [
+                0.0,
+                0.0,
+                -9.81
+              ],
+              "bounce_threshold": 2.0,
+              "sleep_threshold": 0.005,
+              "contact_offset": 0.02,
+              "rest_offset": 0,
+              "solver_position_iterations": 15,
+              "solver_velocity_iterations": 1,
+              "enable_pcm": true,
+              "enable_tgs": true,
+              "enable_ccd": false,
+              "enable_enhanced_determinism": false,
+              "enable_friction_every_iteration": true,
+              "cpu_workers": 0
+            },
+            "default_materials_config": {
+              "static_friction": 0.3,
+              "dynamic_friction": 0.3,
+              "restitution": 0
+            }
+          },
+          "platform": "Linux",
+          "packages": {
+            "mani-skill": "3.0.1",
+            "sapien": "3.0.3",
+            "torch": "2.11.0+cpu",
+            "numpy": "1.26.4"
+          },
+          "id": "d8d3e4ed11d5f593f1a5fe2a7c601c5fa5b5423f07964f774b8cf159604c6c1a"
+        }
+      }
+    }
+  },
+  "snapshot_check": {
+    "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+    "branch_steps": 25,
+    "pending_actions_at_snapshot": 3,
+    "max_observation_drift": 0.0,
+    "action_sequence_identical": true
+  },
+  "evaluation_protocol": "fresh_scene_per_episode",
+  "checkpoint_selection_protocol": "shared-scene seeded development resets; retained frozen weights during final evaluation correction",
+  "earlier_evaluation_receipts": {
+    "pickcube": "experiments/bc-evaluation/pickcube-bc-v1-shared-scene/results.json",
+    "stackcube": "experiments/bc-evaluation/stackcube-bc-v1-shared-scene/results.json"
+  },
+  "logged_learned_replay": {
+    "steps": 87,
+    "max_absolute_observation_drift": 0.00037279725074768066,
+    "absolute_tolerance": 0.001,
+    "status": "passed"
+  }
+}

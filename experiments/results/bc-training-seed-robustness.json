@@ -1,0 +1,1657 @@
+{
+  "status": "complete",
+  "scope": "Development robustness; no selection on these evaluation seeds",
+  "evaluation_protocol": "fresh_scene_per_episode",
+  "settings": {
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "demonstrations": 200,
+    "updates": 10000,
+    "features": "gated",
+    "chunk_size": 8,
+    "checkpoint_rule": "last.pt at exactly 10000 updates for every seed; no robustness-evaluation selection",
+    "evaluation_clean_seeds": [
+      90000,
+      90029
+    ],
+    "evaluation_disturbed_seeds": [
+      90000,
+      90009
+    ],
+    "evaluation_roles": "Development robustness study; not final test data"
+  },
+  "results": [
+    {
+      "model": "frozen_base_v1",
+      "training_seed": 0,
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "checkpoint_step": 10000,
+      "family": "none",
+      "successes": 30,
+      "episodes": 30,
+      "rate": 1.0,
+      "wilson_95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": true,
+          "steps": 68,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124935Z-09b3587b29"
+        },
+        {
+          "seed": 90001,
+          "success": true,
+          "steps": 99,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124937Z-799c818763"
+        },
+        {
+          "seed": 90002,
+          "success": true,
+          "steps": 107,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124939Z-c76c0b163a"
+        },
+        {
+          "seed": 90003,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124942Z-b67ed28d7c"
+        },
+        {
+          "seed": 90004,
+          "success": true,
+          "steps": 75,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124943Z-169ba6d1c5"
+        },
+        {
+          "seed": 90005,
+          "success": true,
+          "steps": 118,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124945Z-71788ddfaf"
+        },
+        {
+          "seed": 90006,
+          "success": true,
+          "steps": 87,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124947Z-1dcb76c880"
+        },
+        {
+          "seed": 90007,
+          "success": true,
+          "steps": 103,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124949Z-220176d0de"
+        },
+        {
+          "seed": 90008,
+          "success": true,
+          "steps": 85,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124951Z-eae0ca32c1"
+        },
+        {
+          "seed": 90009,
+          "success": true,
+          "steps": 90,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124953Z-508e7a0a07"
+        },
+        {
+          "seed": 90010,
+          "success": true,
+          "steps": 116,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124955Z-d01e002774"
+        },
+        {
+          "seed": 90011,
+          "success": true,
+          "steps": 86,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124957Z-d0e544df74"
+        },
+        {
+          "seed": 90012,
+          "success": true,
+          "steps": 86,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T124959Z-df6a0d398b"
+        },
+        {
+          "seed": 90013,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125001Z-06179fb83d"
+        },
+        {
+          "seed": 90014,
+          "success": true,
+          "steps": 101,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125003Z-2844529f37"
+        },
+        {
+          "seed": 90015,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125005Z-4b98470dd5"
+        },
+        {
+          "seed": 90016,
+          "success": true,
+          "steps": 69,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125006Z-a8e381175c"
+        },
+        {
+          "seed": 90017,
+          "success": true,
+          "steps": 109,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125008Z-d9bdf68c60"
+        },
+        {
+          "seed": 90018,
+          "success": true,
+          "steps": 80,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125010Z-bd48fb97aa"
+        },
+        {
+          "seed": 90019,
+          "success": true,
+          "steps": 96,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125012Z-db13a02390"
+        },
+        {
+          "seed": 90020,
+          "success": true,
+          "steps": 101,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125014Z-ebabc242ce"
+        },
+        {
+          "seed": 90021,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125016Z-78126cf870"
+        },
+        {
+          "seed": 90022,
+          "success": true,
+          "steps": 84,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125018Z-f9c8f6edf6"
+        },
+        {
+          "seed": 90023,
+          "success": true,
+          "steps": 76,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125020Z-a4b15bf28a"
+        },
+        {
+          "seed": 90024,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125021Z-393a7c0c98"
+        },
+        {
+          "seed": 90025,
+          "success": true,
+          "steps": 94,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125023Z-2200fbd915"
+        },
+        {
+          "seed": 90026,
+          "success": true,
+          "steps": 99,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125025Z-e2d70fc77a"
+        },
+        {
+          "seed": 90027,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125027Z-087d24be89"
+        },
+        {
+          "seed": 90028,
+          "success": true,
+          "steps": 99,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125029Z-4713e7d76e"
+        },
+        {
+          "seed": 90029,
+          "success": true,
+          "steps": 75,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/none/20261118T125031Z-3e82a77830"
+        }
+      ]
+    },
+    {
+      "model": "frozen_base_v1",
+      "training_seed": 0,
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "checkpoint_step": 10000,
+      "family": "source_impulse",
+      "successes": 6,
+      "episodes": 10,
+      "rate": 0.6,
+      "wilson_95": [
+        0.3126695474501864,
+        0.8318224187964902
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/source_impulse/20261118T125033Z-0f7f59c84a"
+        },
+        {
+          "seed": 90001,
+          "success": true,
+          "steps": 100,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/source_impulse/20261118T125036Z-07b9571195"
+        },
+        {
+          "seed": 90002,
+          "success": true,
+          "steps": 109,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/source_impulse/20261118T125038Z-b25acbbafc"
+        },
+        {
+          "seed": 90003,
+          "success": true,
+          "steps": 103,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/source_impulse/20261118T125040Z-5cf8a5a7c9"
+        },
+        {
+          "seed": 90004,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/source_impulse/20261118T125041Z-256203cb5f"
+        },
+        {
+          "seed": 90005,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/source_impulse/20261118T125044Z-fc7e9607ba"
+        },
+        {
+          "seed": 90006,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/source_impulse/20261118T125045Z-7ed0f86118"
+        },
+        {
+          "seed": 90007,
+          "success": true,
+          "steps": 127,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/source_impulse/20261118T125047Z-79d08721c3"
+        },
+        {
+          "seed": 90008,
+          "success": true,
+          "steps": 95,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/source_impulse/20261118T125049Z-843bbb186d"
+        },
+        {
+          "seed": 90009,
+          "success": true,
+          "steps": 79,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/source_impulse/20261118T125051Z-ee6463424c"
+        }
+      ]
+    },
+    {
+      "model": "frozen_base_v1",
+      "training_seed": 0,
+      "checkpoint_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+      "checkpoint_step": 10000,
+      "family": "grasp_disruption",
+      "successes": 0,
+      "episodes": 10,
+      "rate": 0.0,
+      "wilson_95": [
+        -2.7755575615628914e-17,
+        0.2775401687666166
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/grasp_disruption/20261118T125053Z-42e385a900"
+        },
+        {
+          "seed": 90001,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/grasp_disruption/20261118T125055Z-9616980081"
+        },
+        {
+          "seed": 90002,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/grasp_disruption/20261118T125057Z-07b2523980"
+        },
+        {
+          "seed": 90003,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/grasp_disruption/20261118T125100Z-afc21d4263"
+        },
+        {
+          "seed": 90004,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/grasp_disruption/20261118T125102Z-e51e9ac3a8"
+        },
+        {
+          "seed": 90005,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/grasp_disruption/20261118T125104Z-703492269f"
+        },
+        {
+          "seed": 90006,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/grasp_disruption/20261118T125106Z-038ff2bd5b"
+        },
+        {
+          "seed": 90007,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/grasp_disruption/20261118T125108Z-6cb2472716"
+        },
+        {
+          "seed": 90008,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/grasp_disruption/20261118T125110Z-33e1578336"
+        },
+        {
+          "seed": 90009,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/frozen_base_v1/grasp_disruption/20261118T125112Z-ad17a8455f"
+        }
+      ]
+    },
+    {
+      "model": "replica_seed_0",
+      "training_seed": 0,
+      "checkpoint_sha256": "e8858a23b71aae63350d6a152ddbf8dc104f3a7d1d54e75816e86472ebbd8804",
+      "checkpoint_step": 10000,
+      "family": "none",
+      "successes": 30,
+      "episodes": 30,
+      "rate": 1.0,
+      "wilson_95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": true,
+          "steps": 68,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125114Z-d2b714f446"
+        },
+        {
+          "seed": 90001,
+          "success": true,
+          "steps": 99,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125115Z-ab0e7282e8"
+        },
+        {
+          "seed": 90002,
+          "success": true,
+          "steps": 107,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125117Z-05f8c2cf48"
+        },
+        {
+          "seed": 90003,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125119Z-b64c309470"
+        },
+        {
+          "seed": 90004,
+          "success": true,
+          "steps": 75,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125121Z-657fe15396"
+        },
+        {
+          "seed": 90005,
+          "success": true,
+          "steps": 118,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125123Z-36d2a598fc"
+        },
+        {
+          "seed": 90006,
+          "success": true,
+          "steps": 87,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125124Z-a58fd2a4ee"
+        },
+        {
+          "seed": 90007,
+          "success": true,
+          "steps": 103,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125126Z-ded805adfc"
+        },
+        {
+          "seed": 90008,
+          "success": true,
+          "steps": 85,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125127Z-3ebcec3e5a"
+        },
+        {
+          "seed": 90009,
+          "success": true,
+          "steps": 90,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125129Z-5b20a2367f"
+        },
+        {
+          "seed": 90010,
+          "success": true,
+          "steps": 116,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125131Z-669462f3eb"
+        },
+        {
+          "seed": 90011,
+          "success": true,
+          "steps": 86,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125133Z-58273c5d65"
+        },
+        {
+          "seed": 90012,
+          "success": true,
+          "steps": 86,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125135Z-c647d48cff"
+        },
+        {
+          "seed": 90013,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125137Z-2afde46bbd"
+        },
+        {
+          "seed": 90014,
+          "success": true,
+          "steps": 101,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125139Z-fc63405906"
+        },
+        {
+          "seed": 90015,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125141Z-394dd1bc06"
+        },
+        {
+          "seed": 90016,
+          "success": true,
+          "steps": 69,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125143Z-c7691850d2"
+        },
+        {
+          "seed": 90017,
+          "success": true,
+          "steps": 109,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125145Z-903803813c"
+        },
+        {
+          "seed": 90018,
+          "success": true,
+          "steps": 80,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125147Z-9df84df23b"
+        },
+        {
+          "seed": 90019,
+          "success": true,
+          "steps": 96,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125149Z-8aab6ba373"
+        },
+        {
+          "seed": 90020,
+          "success": true,
+          "steps": 101,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125151Z-98277ad683"
+        },
+        {
+          "seed": 90021,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125153Z-0d14c78415"
+        },
+        {
+          "seed": 90022,
+          "success": true,
+          "steps": 84,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125155Z-66110561f2"
+        },
+        {
+          "seed": 90023,
+          "success": true,
+          "steps": 76,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125157Z-613b9432e6"
+        },
+        {
+          "seed": 90024,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125159Z-56d801bd50"
+        },
+        {
+          "seed": 90025,
+          "success": true,
+          "steps": 94,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125201Z-10cb9b1e6c"
+        },
+        {
+          "seed": 90026,
+          "success": true,
+          "steps": 99,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125203Z-03625ef732"
+        },
+        {
+          "seed": 90027,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125205Z-5126cec9ac"
+        },
+        {
+          "seed": 90028,
+          "success": true,
+          "steps": 99,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125207Z-a289b8d2d9"
+        },
+        {
+          "seed": 90029,
+          "success": true,
+          "steps": 75,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/none/20261118T125209Z-8d6a10a296"
+        }
+      ]
+    },
+    {
+      "model": "replica_seed_0",
+      "training_seed": 0,
+      "checkpoint_sha256": "e8858a23b71aae63350d6a152ddbf8dc104f3a7d1d54e75816e86472ebbd8804",
+      "checkpoint_step": 10000,
+      "family": "source_impulse",
+      "successes": 6,
+      "episodes": 10,
+      "rate": 0.6,
+      "wilson_95": [
+        0.3126695474501864,
+        0.8318224187964902
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/source_impulse/20261118T125211Z-9bfaa04333"
+        },
+        {
+          "seed": 90001,
+          "success": true,
+          "steps": 100,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/source_impulse/20261118T125214Z-b3fb979752"
+        },
+        {
+          "seed": 90002,
+          "success": true,
+          "steps": 109,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/source_impulse/20261118T125216Z-a71be98a25"
+        },
+        {
+          "seed": 90003,
+          "success": true,
+          "steps": 103,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/source_impulse/20261118T125218Z-93e294d242"
+        },
+        {
+          "seed": 90004,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/source_impulse/20261118T125220Z-eeeb7808a8"
+        },
+        {
+          "seed": 90005,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/source_impulse/20261118T125223Z-30399f2cd4"
+        },
+        {
+          "seed": 90006,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/source_impulse/20261118T125225Z-e5a7916e1e"
+        },
+        {
+          "seed": 90007,
+          "success": true,
+          "steps": 127,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/source_impulse/20261118T125227Z-42c27f81de"
+        },
+        {
+          "seed": 90008,
+          "success": true,
+          "steps": 95,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/source_impulse/20261118T125229Z-87bb8fc900"
+        },
+        {
+          "seed": 90009,
+          "success": true,
+          "steps": 79,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/source_impulse/20261118T125231Z-642b90b4d0"
+        }
+      ]
+    },
+    {
+      "model": "replica_seed_0",
+      "training_seed": 0,
+      "checkpoint_sha256": "e8858a23b71aae63350d6a152ddbf8dc104f3a7d1d54e75816e86472ebbd8804",
+      "checkpoint_step": 10000,
+      "family": "grasp_disruption",
+      "successes": 0,
+      "episodes": 10,
+      "rate": 0.0,
+      "wilson_95": [
+        -2.7755575615628914e-17,
+        0.2775401687666166
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/grasp_disruption/20261118T125233Z-3b4c325c48"
+        },
+        {
+          "seed": 90001,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/grasp_disruption/20261118T125236Z-d28f8efa48"
+        },
+        {
+          "seed": 90002,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/grasp_disruption/20261118T125238Z-1212efeb8f"
+        },
+        {
+          "seed": 90003,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/grasp_disruption/20261118T125240Z-24c7408eca"
+        },
+        {
+          "seed": 90004,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/grasp_disruption/20261118T125243Z-6ff0d952ad"
+        },
+        {
+          "seed": 90005,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/grasp_disruption/20261118T125245Z-ea559ec3e3"
+        },
+        {
+          "seed": 90006,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/grasp_disruption/20261118T125247Z-bcde65465b"
+        },
+        {
+          "seed": 90007,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/grasp_disruption/20261118T125249Z-ca48211fd8"
+        },
+        {
+          "seed": 90008,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/grasp_disruption/20261118T125251Z-4c13be49a9"
+        },
+        {
+          "seed": 90009,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_0/grasp_disruption/20261118T125254Z-b06da00b3c"
+        }
+      ]
+    },
+    {
+      "model": "replica_seed_1",
+      "training_seed": 1,
+      "checkpoint_sha256": "3344525301c1cf56e732397909261ef9675430ad40b543d63fe73c20007e0956",
+      "checkpoint_step": 10000,
+      "family": "none",
+      "successes": 29,
+      "episodes": 30,
+      "rate": 0.9666666666666667,
+      "wilson_95": [
+        0.8332924860304112,
+        0.9940915620051425
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": true,
+          "steps": 69,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125256Z-4a42115125"
+        },
+        {
+          "seed": 90001,
+          "success": true,
+          "steps": 106,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125258Z-92a9ae3208"
+        },
+        {
+          "seed": 90002,
+          "success": true,
+          "steps": 104,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125300Z-5789dc9613"
+        },
+        {
+          "seed": 90003,
+          "success": true,
+          "steps": 88,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125302Z-58bb868f3b"
+        },
+        {
+          "seed": 90004,
+          "success": true,
+          "steps": 75,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125303Z-a98cb91f46"
+        },
+        {
+          "seed": 90005,
+          "success": true,
+          "steps": 114,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125305Z-1cc6ab1242"
+        },
+        {
+          "seed": 90006,
+          "success": true,
+          "steps": 100,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125307Z-b9bcbf5eee"
+        },
+        {
+          "seed": 90007,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125309Z-88980ee0aa"
+        },
+        {
+          "seed": 90008,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125311Z-e99a89f1ec"
+        },
+        {
+          "seed": 90009,
+          "success": true,
+          "steps": 87,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125313Z-93428ca961"
+        },
+        {
+          "seed": 90010,
+          "success": true,
+          "steps": 109,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125315Z-a1330dbb1c"
+        },
+        {
+          "seed": 90011,
+          "success": true,
+          "steps": 85,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125317Z-ff83978ac9"
+        },
+        {
+          "seed": 90012,
+          "success": true,
+          "steps": 84,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125319Z-4966931987"
+        },
+        {
+          "seed": 90013,
+          "success": true,
+          "steps": 84,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125321Z-97d9d74ba1"
+        },
+        {
+          "seed": 90014,
+          "success": true,
+          "steps": 96,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125322Z-f8ba86912e"
+        },
+        {
+          "seed": 90015,
+          "success": true,
+          "steps": 91,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125324Z-5b92e5f794"
+        },
+        {
+          "seed": 90016,
+          "success": true,
+          "steps": 69,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125326Z-6cd8025bec"
+        },
+        {
+          "seed": 90017,
+          "success": true,
+          "steps": 116,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125328Z-2800dcf476"
+        },
+        {
+          "seed": 90018,
+          "success": true,
+          "steps": 84,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125330Z-4b065aec82"
+        },
+        {
+          "seed": 90019,
+          "success": true,
+          "steps": 93,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125332Z-866b8b67dd"
+        },
+        {
+          "seed": 90020,
+          "success": true,
+          "steps": 102,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125334Z-df020d2acc"
+        },
+        {
+          "seed": 90021,
+          "success": true,
+          "steps": 93,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125336Z-ac4d9b10f3"
+        },
+        {
+          "seed": 90022,
+          "success": true,
+          "steps": 84,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125338Z-a194c395e9"
+        },
+        {
+          "seed": 90023,
+          "success": true,
+          "steps": 76,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125340Z-f5b61d6df3"
+        },
+        {
+          "seed": 90024,
+          "success": true,
+          "steps": 86,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125341Z-0bab365d1f"
+        },
+        {
+          "seed": 90025,
+          "success": true,
+          "steps": 85,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125343Z-c16e01cf17"
+        },
+        {
+          "seed": 90026,
+          "success": true,
+          "steps": 85,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125345Z-a76eb0620f"
+        },
+        {
+          "seed": 90027,
+          "success": true,
+          "steps": 90,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125347Z-3718b4e7b8"
+        },
+        {
+          "seed": 90028,
+          "success": true,
+          "steps": 91,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125349Z-f727723458"
+        },
+        {
+          "seed": 90029,
+          "success": true,
+          "steps": 68,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/none/20261118T125350Z-5c893b7ce9"
+        }
+      ]
+    },
+    {
+      "model": "replica_seed_1",
+      "training_seed": 1,
+      "checkpoint_sha256": "3344525301c1cf56e732397909261ef9675430ad40b543d63fe73c20007e0956",
+      "checkpoint_step": 10000,
+      "family": "source_impulse",
+      "successes": 3,
+      "episodes": 10,
+      "rate": 0.3,
+      "wilson_95": [
+        0.10778928748621183,
+        0.6032267800204347
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/source_impulse/20261118T125352Z-274d9b9835"
+        },
+        {
+          "seed": 90001,
+          "success": true,
+          "steps": 102,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/source_impulse/20261118T125354Z-f710aabce8"
+        },
+        {
+          "seed": 90002,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/source_impulse/20261118T125356Z-2346259ead"
+        },
+        {
+          "seed": 90003,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/source_impulse/20261118T125359Z-ddfe8498dd"
+        },
+        {
+          "seed": 90004,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/source_impulse/20261118T125401Z-fe6be3650c"
+        },
+        {
+          "seed": 90005,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/source_impulse/20261118T125403Z-69252cadc8"
+        },
+        {
+          "seed": 90006,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/source_impulse/20261118T125405Z-4d74414587"
+        },
+        {
+          "seed": 90007,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/source_impulse/20261118T125407Z-a4ce5340ec"
+        },
+        {
+          "seed": 90008,
+          "success": true,
+          "steps": 111,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/source_impulse/20261118T125410Z-0c1cd7b189"
+        },
+        {
+          "seed": 90009,
+          "success": true,
+          "steps": 84,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/source_impulse/20261118T125412Z-4e5a8a7bc8"
+        }
+      ]
+    },
+    {
+      "model": "replica_seed_1",
+      "training_seed": 1,
+      "checkpoint_sha256": "3344525301c1cf56e732397909261ef9675430ad40b543d63fe73c20007e0956",
+      "checkpoint_step": 10000,
+      "family": "grasp_disruption",
+      "successes": 0,
+      "episodes": 10,
+      "rate": 0.0,
+      "wilson_95": [
+        -2.7755575615628914e-17,
+        0.2775401687666166
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/grasp_disruption/20261118T125413Z-4ce3674091"
+        },
+        {
+          "seed": 90001,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/grasp_disruption/20261118T125416Z-75c4c90735"
+        },
+        {
+          "seed": 90002,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/grasp_disruption/20261118T125418Z-551f9a6f70"
+        },
+        {
+          "seed": 90003,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/grasp_disruption/20261118T125420Z-09d715c1aa"
+        },
+        {
+          "seed": 90004,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/grasp_disruption/20261118T125422Z-5c85636302"
+        },
+        {
+          "seed": 90005,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/grasp_disruption/20261118T125424Z-e9fbbd3d89"
+        },
+        {
+          "seed": 90006,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/grasp_disruption/20261118T125427Z-1137435b4f"
+        },
+        {
+          "seed": 90007,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/grasp_disruption/20261118T125429Z-4d8fe4f3c9"
+        },
+        {
+          "seed": 90008,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/grasp_disruption/20261118T125431Z-55a98bafa1"
+        },
+        {
+          "seed": 90009,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_1/grasp_disruption/20261118T125433Z-463919c8cb"
+        }
+      ]
+    },
+    {
+      "model": "replica_seed_2",
+      "training_seed": 2,
+      "checkpoint_sha256": "32f2d4d7938d6b534d2c972e628b5efd0e524d6f7a1d53b96e566877b0fd9044",
+      "checkpoint_step": 10000,
+      "family": "none",
+      "successes": 30,
+      "episodes": 30,
+      "rate": 1.0,
+      "wilson_95": [
+        0.8864829086095221,
+        1.0
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": true,
+          "steps": 75,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125435Z-54bd87cde3"
+        },
+        {
+          "seed": 90001,
+          "success": true,
+          "steps": 100,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125437Z-f1a965518b"
+        },
+        {
+          "seed": 90002,
+          "success": true,
+          "steps": 108,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125439Z-56b0b82e46"
+        },
+        {
+          "seed": 90003,
+          "success": true,
+          "steps": 101,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125440Z-e4eb98add9"
+        },
+        {
+          "seed": 90004,
+          "success": true,
+          "steps": 83,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125442Z-6c7778ddcb"
+        },
+        {
+          "seed": 90005,
+          "success": true,
+          "steps": 112,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125445Z-81f0948693"
+        },
+        {
+          "seed": 90006,
+          "success": true,
+          "steps": 95,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125447Z-7fd3aa7d32"
+        },
+        {
+          "seed": 90007,
+          "success": true,
+          "steps": 102,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125449Z-a7a1167069"
+        },
+        {
+          "seed": 90008,
+          "success": true,
+          "steps": 93,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125451Z-742103d378"
+        },
+        {
+          "seed": 90009,
+          "success": true,
+          "steps": 88,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125453Z-75161953b3"
+        },
+        {
+          "seed": 90010,
+          "success": true,
+          "steps": 115,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125455Z-f5abc08366"
+        },
+        {
+          "seed": 90011,
+          "success": true,
+          "steps": 94,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125457Z-5b50f7e8cb"
+        },
+        {
+          "seed": 90012,
+          "success": true,
+          "steps": 94,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125459Z-86d0708aec"
+        },
+        {
+          "seed": 90013,
+          "success": true,
+          "steps": 86,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125501Z-9efbd7a277"
+        },
+        {
+          "seed": 90014,
+          "success": true,
+          "steps": 96,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125502Z-7fc15565d2"
+        },
+        {
+          "seed": 90015,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125505Z-23644d9eaf"
+        },
+        {
+          "seed": 90016,
+          "success": true,
+          "steps": 77,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125506Z-598b3ee0e5"
+        },
+        {
+          "seed": 90017,
+          "success": true,
+          "steps": 109,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125508Z-883c433fc2"
+        },
+        {
+          "seed": 90018,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125510Z-5077694cb0"
+        },
+        {
+          "seed": 90019,
+          "success": true,
+          "steps": 108,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125512Z-22c4e1bb38"
+        },
+        {
+          "seed": 90020,
+          "success": true,
+          "steps": 104,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125514Z-b93f8606ee"
+        },
+        {
+          "seed": 90021,
+          "success": true,
+          "steps": 103,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125516Z-1deae97694"
+        },
+        {
+          "seed": 90022,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125518Z-1ce2e4a952"
+        },
+        {
+          "seed": 90023,
+          "success": true,
+          "steps": 78,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125520Z-57dff37594"
+        },
+        {
+          "seed": 90024,
+          "success": true,
+          "steps": 94,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125521Z-aa4d0552e6"
+        },
+        {
+          "seed": 90025,
+          "success": true,
+          "steps": 92,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125524Z-a163e72b87"
+        },
+        {
+          "seed": 90026,
+          "success": true,
+          "steps": 89,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125525Z-82f7c5f4a8"
+        },
+        {
+          "seed": 90027,
+          "success": true,
+          "steps": 87,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125527Z-3bdcf01dce"
+        },
+        {
+          "seed": 90028,
+          "success": true,
+          "steps": 96,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125529Z-c89b106959"
+        },
+        {
+          "seed": 90029,
+          "success": true,
+          "steps": 72,
+          "trigger_reached": false,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/none/20261118T125531Z-78ed9fa8d9"
+        }
+      ]
+    },
+    {
+      "model": "replica_seed_2",
+      "training_seed": 2,
+      "checkpoint_sha256": "32f2d4d7938d6b534d2c972e628b5efd0e524d6f7a1d53b96e566877b0fd9044",
+      "checkpoint_step": 10000,
+      "family": "source_impulse",
+      "successes": 9,
+      "episodes": 10,
+      "rate": 0.9,
+      "wilson_95": [
+        0.5958436145024278,
+        0.9821242504842788
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": true,
+          "steps": 78,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/source_impulse/20261118T125532Z-ea96d8ebe2"
+        },
+        {
+          "seed": 90001,
+          "success": true,
+          "steps": 109,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/source_impulse/20261118T125534Z-4564ee618d"
+        },
+        {
+          "seed": 90002,
+          "success": true,
+          "steps": 110,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/source_impulse/20261118T125536Z-490762f044"
+        },
+        {
+          "seed": 90003,
+          "success": true,
+          "steps": 108,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/source_impulse/20261118T125538Z-706e8b27f4"
+        },
+        {
+          "seed": 90004,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/source_impulse/20261118T125540Z-79d84799ae"
+        },
+        {
+          "seed": 90005,
+          "success": true,
+          "steps": 132,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/source_impulse/20261118T125543Z-705f474212"
+        },
+        {
+          "seed": 90006,
+          "success": true,
+          "steps": 104,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/source_impulse/20261118T125545Z-cf57b39e6e"
+        },
+        {
+          "seed": 90007,
+          "success": true,
+          "steps": 144,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/source_impulse/20261118T125547Z-f73539fc0c"
+        },
+        {
+          "seed": 90008,
+          "success": true,
+          "steps": 117,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/source_impulse/20261118T125549Z-e119a41105"
+        },
+        {
+          "seed": 90009,
+          "success": true,
+          "steps": 99,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/source_impulse/20261118T125552Z-e8e298b112"
+        }
+      ]
+    },
+    {
+      "model": "replica_seed_2",
+      "training_seed": 2,
+      "checkpoint_sha256": "32f2d4d7938d6b534d2c972e628b5efd0e524d6f7a1d53b96e566877b0fd9044",
+      "checkpoint_step": 10000,
+      "family": "grasp_disruption",
+      "successes": 0,
+      "episodes": 10,
+      "rate": 0.0,
+      "wilson_95": [
+        -2.7755575615628914e-17,
+        0.2775401687666166
+      ],
+      "rows": [
+        {
+          "seed": 90000,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/grasp_disruption/20261118T125554Z-9e524005cf"
+        },
+        {
+          "seed": 90001,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/grasp_disruption/20261118T125556Z-842aa33a18"
+        },
+        {
+          "seed": 90002,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/grasp_disruption/20261118T125558Z-4785718772"
+        },
+        {
+          "seed": 90003,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/grasp_disruption/20261118T125600Z-9fa8156c11"
+        },
+        {
+          "seed": 90004,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/grasp_disruption/20261118T125603Z-cd21d00008"
+        },
+        {
+          "seed": 90005,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/grasp_disruption/20261118T125605Z-15144fed14"
+        },
+        {
+          "seed": 90006,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/grasp_disruption/20261118T125607Z-5eb1bfe831"
+        },
+        {
+          "seed": 90007,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/grasp_disruption/20261118T125609Z-8011f5bc16"
+        },
+        {
+          "seed": 90008,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/grasp_disruption/20261118T125612Z-7c89b39074"
+        },
+        {
+          "seed": 90009,
+          "success": false,
+          "steps": 200,
+          "trigger_reached": true,
+          "run_directory": "experiments/hardening/bc-robustness/replica_seed_2/grasp_disruption/20261118T125614Z-acaec67590"
+        }
+      ]
+    }
+  ],
+  "training_seed_variation": {
+    "none": {
+      "rates": [
+        1.0,
+        0.9666666666666667,
+        1.0
+      ],
+      "mean": 0.9888888888888889,
+      "sample_std": 0.01924500897298752,
+      "min": 0.9666666666666667,
+      "max": 1.0
+    },
+    "source_impulse": {
+      "rates": [
+        0.6,
+        0.3,
+        0.9
+      ],
+      "mean": 0.6,
+      "sample_std": 0.30000000000000004,
+      "min": 0.3,
+      "max": 0.9
+    },
+    "grasp_disruption": {
+      "rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mean": 0.0,
+      "sample_std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "frozen_base_equals_retrained_seed0_weights": true,
+  "limits": "Three training seeds; paired evaluation seeds shared across models; no independent-binomial interpretation of pooled runs"
+}

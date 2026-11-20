@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "output": "experiments/v2/incremental-descent-04",
+  "partition": "v2-development",
+  "source": "experiments/v2/tracking-diagnosis-03",
+  "profile": {
+    "maximum_target_step_metres": 0.005,
+    "controller_metres_per_normalized_unit": 0.1,
+    "maximum_normalized_descent": 0.05,
+    "lower_controls": 64,
+    "option_controls": 106,
+    "full_descent_z_tolerance_metres": 0.005,
+    "rationale": "V2-03 measured .349-.375 mm first-control lateral drift and <=.406 mm path drift for a 5 mm target pulse. Target each control from current causal TCP position, retain original gain near the goal, cap downward normalized Z at .05, hold instead of commanding upward motion, and command no XY motion. The fixed 64-control descent window is declared before new tests. Total option reservation is 12 lift + 12 align + 64 lower + 18 retreat = 106. All three saved cases fit this reservation inside the original 200-control horizon, with four or more controls spare. This changes only the experimental descent command/deadline; the frozen 54-control V2-02 option remains intact. No post-outcome duration extension."
+  },
+  "stage_a": {
+    "states": ["near_target_drop-211000", "release_impulse-211009", "clean_near_target-211012"],
+    "repeats_per_state": 1,
+    "maximum_controls": 500,
+    "maximum_branch_controls": 82,
+    "selection": "Use the three already saved first-lowering boundaries from V2-03 in fixed order. No replacement, pose assignment, prefix replay, or state reselection. Each option already consumed 24 controls and one intervention. Preserve physical/controller/monitor/policy/RNG/cached prediction state. In isolated copies only, update experimental executor identity and the option's reservation metadata for the preregistered 106-control version. Do not change stage counters, elapsed time, intervention counts, geometry or drive targets.",
+    "execution": "Run the remaining active option to physical completion, guard/deadline failure, native termination, or original horizon. Never resume BC or start another recovery after the active option ends. Max 64 lower + 18 retreat controls per branch. Repeat each state once. Read native outcome only for termination/accounting, never command feedback.",
+    "gate": "Stage A passes only if all three primary attempts reach the original lower-to-release transition within 64 lower controls with <=5 mm remaining Z error, no original guard trip, no observed column/source/target/tilt/carry/workspace violation during their complete remaining options, no command violation, and all three exact repeated physical traces and restoration/preservation checks pass. Primitive completion and native task success are reported separately and do not substitute for completed descent. Otherwise NO-GO and do not register or execute Stage B.",
+    "stopping": "Stop an individual attempt at the first frozen guard or deadline failure, or after a control whose physics-boundary telemetry crosses an original safety limit. Do not issue another control after such a crossing. Stop the batch on contract, pairing, command-bound or reproducibility drift. Keep all valid negative attempts and planned repeats. No extension after outcomes."
+  },
+  "stage_b_if_stage_a_passes": {
+    "status": "conditional_plan_only_not_registered_or_executed",
+    "seed_range_reserved": [212000, 212999],
+    "categories": ["clean_near_target", "near_target_drop", "release_impulse"],
+    "seeds_per_category": 4,
+    "methods": ["no_recovery", "fixed_retry", "incremental_then_fixed"],
+    "maximum_states": 12,
+    "maximum_continuations": 40,
+    "registration": "Only after verified Stage A PASS, freeze a separate Stage B manifest with fresh fixed development seeds, original V2-02 causal progress triggers and capture delays, matched cold-restored states, and original disturbance magnitudes. Collect all states before comparisons. Keep unreachable and unsuccessful cases without replacement.",
+    "gate": "Promote experimentally only with zero clean success regressions, no physical safety violations, >=3 initially eligible disturbed seeds across >=2 categories and either >=2 native success wins over fixed retry across >=2 categories with zero losses, or identical per-state success outcomes and >=20% lower mean continuation cost on >=6 jointly successful eligible pairs across >=2 categories. Cost = .001 per control + .05 per physical attempt. Completion proxies and faster failures never count as gains. All traces, 200-control/two-intervention limits, repeats and preservation checks must pass."
+  },
+  "invariants": "Preserve original 3 mm TCP column guard, 12 mm source column, 12-degree tilt, 3 mm target motion, 25 mm carry-offset limit, workspace, action bounds, no low-height XY commands, and all old action guards. Do not change the shared V1 controller, BC, DQN, detector, frozen records or held-out data. Stop after V2-04."
+}
