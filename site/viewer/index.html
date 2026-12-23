@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Experimental Lab · FailGuard</title>
+  <link rel="icon" href="/field/mark.svg">
+  <link rel="preload" href="/field/shared-clock/fonts/source-sans-3-400-750.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/field/shared-clock/bench.css">
+  <link rel="stylesheet" href="/lab.css">
+  <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+  <script type="module" src="/lab.mjs"></script>
+</head>
+<body class="dark">
+  <a class="skip-link" id="skip" href="#lab">Skip to the lab</a>
+  <header class="mast">
+    <a class="brand" href="/"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+    <button class="btn menu-button" type="button" popovertarget="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" popover aria-label="Main navigation">
+      <a href="/decide.html">You decide</a>
+      <a href="/film.html">Film</a>
+      <a href="/live" aria-current="page">Experimental Lab</a>
+      <a href="/study.html">Study</a>
+      <a href="/experiment.html">Placement Archive</a>
+      <a href="/research.html">Methods</a>
+    </nav>
+  </header>
+  <main class="lab" id="lab" data-mode="replay" tabindex="-1">
+    <header class="lab-head">
+      <div class="lab-title">
+        <h1 id="question">Loading saved playback…</h1>
+        <p class="lab-meta"><span class="lineage lineage-controller">Later controller</span> <span id="comparison-kind"></span> <a href="#recording-details">Recording details</a></p>
+      </div>
+      <details class="recording-picker" id="recording-picker" open>
+        <summary>Change recording</summary>
+        <div class="recording-fields">
+          <label for="case-family">Show
+            <select id="case-family">
+              <option value="all">All recordings</option>
+              <option value="jaw_fault">Gripper opens while carrying</option>
+              <option value="source_push">Cube is pushed before pickup</option>
+              <option value="held_tug">Cube is pulled while held</option>
+              <option value="placements">Different starting positions</option>
+              <option value="clean">No disturbance</option>
+              <option value="ineligible">Requested fault did not apply</option>
+            </select>
+          </label>
+          <label class="archive-label" for="archive"><span id="archive-count">Saved recording</span> <select id="archive"></select></label>
+        </div>
+      </details>
+    </header>
+    <p id="recorded-only-note" role="status" hidden>This copy plays saved recordings. Checking or running a new experiment needs the full FailGuard launcher on the development computer.</p>
+    <div class="modes" id="modes" role="group" aria-label="Lab mode">
+      <button type="button" id="mode-replay" aria-pressed="true">Replay</button>
+      <button type="button" id="mode-design" aria-pressed="false">Design</button>
+    </div>
+    <div class="workbench">
+      <section class="replay" aria-label="Comparison playback" aria-describedby="run-identity">
+        <p class="replay-gate"><button type="button" id="replay-toggle" hidden>Load saved replay</button></p>
+        <p id="replay-status" role="status"></p>
+        <div id="compare" class="compare" hidden>
+          <div class="lanes">
+            <div id="box" class="box">
+              <canvas id="stage" role="img" aria-label="Synchronized native poses of both Panda runs"></canvas>
+              <img id="frozen-view" class="frozen-view" alt="" hidden>
+              <div class="stage-overlay">
+                <div class="lane-cell" id="cell0">
+                  <span id="cue0" class="cue" hidden></span>
+                  <div class="lane-result"><span id="result0"></span></div>
+                  <div class="lane">
+                    <strong id="lane0"></strong>
+                    <span class="readout" aria-hidden="true">grip flag <b id="flag0"></b><span class="gap" id="gap0"></span></span>
+                    <span id="probe0" class="probe"></span>
+                    <span class="lane-phase" id="phase0"></span>
+                    <p class="lane-end" id="end0" hidden><strong id="end-title0"></strong> <span class="end-pose" id="end-pose0"></span> <span id="end-body0"></span></p>
+                  </div>
+                </div>
+                <div class="lane-cell" id="cell1">
+                  <span id="cue1" class="cue" hidden></span>
+                  <div class="lane-result"><span id="result1"></span></div>
+                  <div class="lane">
+                    <strong id="lane1"></strong>
+                    <span class="readout" aria-hidden="true">grip flag <b id="flag1"></b><span class="gap" id="gap1"></span></span>
+                    <span id="probe1" class="probe"></span>
+                    <span class="lane-phase" id="phase1"></span>
+                    <p class="lane-end" id="end1" hidden><strong id="end-title1"></strong> <span class="end-pose" id="end-pose1"></span> <span id="end-body1"></span></p>
+                  </div>
+                </div>
+                <div class="seam"></div>
+              </div>
+              <span id="stamp" hidden></span>
+              <p id="suspended" class="suspended" hidden>Saved frame · rendering paused while CPU physics runs</p>
+              <div class="fullscreen-tools">
+                <p id="fs-note"></p>
+                <canvas id="fs-trace" aria-hidden="true"></canvas>
+                <button type="button" class="primary" id="fs-play">Play</button>
+                <button type="button" id="fs-event" aria-label="Next recorded event">Next event</button>
+                <button type="button" id="fs-detail" aria-pressed="false">Close-up</button>
+                <label class="fs-speed">Speed <select id="fs-speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+                <label for="fs-timeline" class="sr">Full-screen native frame</label>
+                <input type="range" id="fs-timeline" min="0" max="1" value="0" step="1" aria-describedby="trace-help trace-description">
+                <output id="fs-time" aria-live="off"></output>
+                <span id="fs-resolution"></span>
+                <button type="button" id="fs-exit">Exit full screen</button>
+              </div>
+            </div>
+          </div>
+          <div class="transport" id="transport" role="group" aria-label="Playback">
+            <button type="button" id="play" class="primary" disabled>Play</button>
+            <button type="button" id="prev-key-event" aria-label="Previous moment"><svg width="12" height="13" viewBox="0 0 12 13" fill="currentColor" aria-hidden="true"><path d="M0 0h2.500v13H0zM12 0v13L3.500 6.500z"/></svg></button>
+            <button type="button" id="next-key-event" aria-label="Next moment"><span class="wide-control">Next moment</span><svg width="12" height="13" viewBox="0 0 12 13" fill="currentColor" aria-hidden="true"><path d="M9.500 0H12v13H9.500zM0 0v13l8.500-6.500z"/></svg></button>
+            <button type="button" id="detail" aria-pressed="false">Close-up</button>
+            <label class="speed">Speed <select id="speed"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+            <div class="options" id="options">
+              <button type="button" id="more-controls" aria-expanded="false" aria-controls="playback-options"><span class="wide-control">View options</span><span class="compact-control">More</span></button>
+              <div class="playback-options" id="playback-options">
+                <button type="button" id="evidence" aria-pressed="true">Event cues</button>
+                <button type="button" id="paths" aria-pressed="false">Cube paths</button>
+                <label id="fault-option" class="fault-option" hidden><input type="checkbox" id="pause-at-fault" checked> Pause at grip loss</label>
+                <label class="quality">Rendering quality <select id="quality"><option value="balanced">Balanced</option><option value="high">High</option></select></label>
+                <button type="button" id="restart" aria-label="Restart playback">Restart</button>
+              </div>
+            </div>
+            <button type="button" id="fullscreen">Full screen</button>
+            <output id="time" for="timeline" aria-live="off"></output>
+            <p id="transport-note" class="transport-note" role="status"></p>
+          </div>
+          <section class="trace-panel" aria-labelledby="trace-title">
+            <div class="trace-head">
+              <h2 id="trace-title">Distance from cube centre to tool centre point (TCP)</h2>
+              <p class="trace-key" id="trace-help"><span class="key-a">A</span> <span class="key-b">B</span> <span class="key-grip">Simulator reports a grip</span> <span class="key-note">The TCP is the point between the fingertips. Dotted above 50 mm. A covers B where they match.</span></p>
+            </div>
+            <div class="trace" id="trace-wrap">
+              <nav class="flags" id="events" aria-label="Key moments"></nav>
+              <canvas id="trace" aria-hidden="true"></canvas>
+              <span class="clock-field"><label class="sr" for="timeline">Shared native frame</label><input id="timeline" type="range" min="0" max="1" value="0" step="1" aria-describedby="trace-help trace-description"></span>
+            </div>
+            <p class="sr" id="trace-description">Below the distance lines, one row for each lane names its controller phase, with a thin bar where the simulator reports a grip. Each lane has data only through its last recorded frame. The timeline announces each lane's current phase and grip flag.</p>
+          </section>
+          <section class="moment" id="moment-readout" aria-label="Current moment">
+            <div class="moment-text">
+              <p class="moment-at" id="event-at"></p>
+              <h2 id="event-name"></h2>
+              <p id="event-detail" aria-live="polite"></p>
+            </div>
+            <details id="facts" class="facts" hidden><summary id="facts-title"></summary><ol id="moment-facts"></ol></details>
+          </section>
+          <section class="record" id="recording-details" aria-labelledby="record-title" tabindex="-1">
+            <h2 id="record-title">Recording details</h2>
+            <div class="record-main">
+              <p class="identity" id="run-identity" hidden></p>
+              <div class="replay-next">
+                <a class="button" id="download" hidden download>Download native JSON</a>
+                <label id="seed-lane-label" hidden>Starting position <select id="seed-lane"></select></label>
+                <button id="seed-design" type="button">Use this example in Design</button>
+              </div>
+            </div>
+            <div class="record-lists">
+              <details id="more-events"><summary>All recorded events</summary><div class="event-list" id="timings"></div></details>
+              <details id="moment-evidence">
+                <summary>Exact values at this frame</summary>
+                <p id="measured-moment"></p>
+                <p id="render-resolution"></p>
+              </details>
+            </div>
+            <div class="scope">
+              <p id="explanation"></p>
+              <p id="case-scope"></p>
+              <p class="scope-links"><a href="/study.html">What did the frozen study find?</a> <a href="/lab.html">See a recorded detector alert</a> <a href="/research.html#method">Compare the control paths</a></p>
+            </div>
+          </section>
+        </div>
+      </section>
+      <aside class="work-setup" id="design" aria-label="Experiment setup">
+        <form id="setup" class="setup" aria-label="Next experiment">
+          <div class="setup-head">
+            <h1 id="setup-title" tabindex="-1">Run a local experiment</h1>
+            <button type="button" id="use-setup">Use replay setup</button>
+          </div>
+          <div class="setup-main">
+            <fieldset class="experiment-config" id="setup-config">
+              <legend class="sr">Comparison and placement</legend>
+              <fieldset class="choices" id="mode">
+                <legend>Comparison</legend>
+                <label><input type="radio" name="mode" value="methods" checked><span><strong>Compare the controllers</strong> <span>Standard controller and guarded regrasp. Both start in the same place and receive the same treatment.</span></span></label>
+                <label><input type="radio" name="mode" value="conditions"><span><strong>Compare a disturbance with a clean run</strong> <span>The standard controller in both lanes. Only B can be disturbed.</span></span></label>
+              </fieldset>
+              <div class="setup-fields">
+                <label for="condition">Treatment <select id="condition" aria-describedby="condition-note"></select></label>
+                <label for="x">Source X (cm) <input id="x" name="x" type="number" min="-16" max="16" step="any" required aria-describedby="x-range"><span class="range" id="x-range">−16 to 16</span></label>
+                <label for="y">Source Y (cm) <input id="y" name="y" type="number" min="-23" max="23" step="any" required aria-describedby="y-range"><span class="range" id="y-range">−23 to 23</span></label>
+                <p id="condition-note"></p>
+              </div>
+            </fieldset>
+            <div class="readiness-col">
+              <p id="status" role="status" tabindex="-1"></p>
+              <div class="draft-panel">
+                <div id="draft-state" data-state="open">
+                  <div class="draft-status" role="status"><strong id="draft-title">Check required</strong><p id="draft-next">Check the current setup to continue.</p></div>
+                  <dl id="draft-config">
+                    <dt>comparison</dt><dd id="draft-mode"></dd>
+                    <dt>treatment</dt><dd id="draft-condition"></dd>
+                    <dt>source x</dt><dd id="draft-x"></dd>
+                    <dt>source y</dt><dd id="draft-y"></dd>
+                  </dl>
+                  <p id="design-question"></p>
+                </div>
+                <div class="run-action">
+                  <button id="check-setup" class="primary" type="button" hidden>Check setup</button>
+                  <button type="button" id="run" class="save-run" disabled>Run comparison</button>
+                </div>
+              </div>
+              <section id="queued-request" class="pending" aria-labelledby="queued-title" hidden>
+                <h3 id="queued-title" tabindex="-1">Close the browser, then start the saved request</h3>
+                <p id="queued-reference"></p>
+                <p id="managed-progress" hidden>The launcher is closing this FailGuard window. Watch the launcher console for progress.</p>
+                <div id="manual-handoff"><p>Close this browser and run the existing launcher command.</p>
+                <details open><summary>Run from PowerShell</summary><p>From the launcher folder, run <code id="cpu-command">.\OPEN_FAILGUARD.cmd -ExecuteQueued</code></p>
+                  <button type="button" id="copy-command">Copy command</button></details>
+                </div>
+              </section>
+              <div id="pending" class="pending" hidden>
+                <strong>Submitted experiment</strong><p id="submitted"></p>
+                <button type="button" id="detach">Stop waiting</button>
+                <p>Stops automatic playback. Once the CPU comparison is running, you can close this browser and reconnect from the launcher.</p>
+              </div>
+              <p id="result-reference" class="pending" hidden></p>
+              <button type="button" id="open-latest" class="primary" hidden>Open verified replay</button>
+              <button type="button" id="resume-request" hidden>Reconnect to last request</button>
+            </div>
+          </div>
+          <div class="setup-side">
+            <figure class="placement">
+              <div id="map" class="map" aria-hidden="true">
+                <canvas id="map-grid"></canvas><span class="map-axis map-x">X</span><span class="map-axis map-y">Y</span>
+                <i id="map-ghost" class="map-ghost" hidden></i>
+                <i id="map-target" class="map-cube"></i><i id="map-source" class="map-cube"></i>
+              </div>
+              <figcaption>
+                <p>Drag on the map or type X and Y.</p>
+                <ul class="map-key">
+                  <li><i class="k-source"></i>This draft</li>
+                  <li><i class="k-target"></i>Target cube</li>
+                  <li><i class="k-ghost"></i>Last replay placement</li>
+                  <li><i class="k-reach"></i>Screened reach</li>
+                  <li><i class="k-stacked"></i>Clean test, stacked</li>
+                  <li><i class="k-stopped"></i>Clean test, stopped</li>
+                </ul>
+              </figcaption>
+            </figure>
+            <ol class="readiness" id="readiness" aria-label="Readiness">
+              <li id="r-place" data-state="open"><strong>Reach screen <span class="step-state"></span></strong><p id="placement-note"></p></li>
+              <li id="r-treat" data-state="open"><strong>Disturbance eligibility <span class="step-state"></span></strong>
+                <p id="treatment-summary" aria-live="polite"></p>
+                <details id="treatment-details"><summary>Exact eligibility rule</summary><p id="treatment-admission"></p></details>
+              </li>
+              <li id="r-check" data-state="open"><strong>Setup check <span class="step-state"></span></strong><p id="check-note"></p></li>
+              <li id="r-run" data-state="locked"><strong>Native CPU execution <span class="step-state"></span></strong><p id="run-note"></p></li>
+              <li id="r-replay" data-state="locked"><strong>Verified replay <span class="step-state"></span></strong><p>Opens in Replay only after matching and integrity checks pass.</p></li>
+            </ol>
+            <p class="safeguard"><strong>Resource safeguard · fixed</strong> A run starts only with at most 11.02 GB of memory in use (11,015,213,056 bytes) and at least 1.5 GB available. The launcher measures this after the browser closes.</p>
+          </div>
+        </form>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <a class="brand" href="/"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+    <nav aria-label="Project links"><a href="/experiment.html">Placement Archive</a><a href="/legacy/">Historical learned-policy replay</a><a href="/research.html#reproduction">Reproduce the evidence</a></nav>
+  </footer>
+</body>
+</html>

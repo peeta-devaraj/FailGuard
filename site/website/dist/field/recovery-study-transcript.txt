@@ -1,0 +1,17 @@
+FailGuard: After the grip fails
+Silent film. 45 seconds. English captions follow the visual chronology. The A3 native flags and control records clarify the stopped lane.
+
+00:00–00:02.35 — Later state-feedback controller, saved native A3 comparison. Two Panda arms approach, grasp and begin moving from identical conditions. Only B can attempt guarded regrasp.
+00:02.35–00:05.35 — Contact close-up at quarter speed. The same 50 ms jaw-open override acts on both arms. The native grasp flags switch off at F47 as the cube starts falling.
+00:05.35–00:08.80 — At F48 the nominal jaws have reclosed, the grasp flag is true, and the cube is still moving down. The hold-geometry guard ends nominal at F48; the film holds that frame. Later nominal behavior is unknown. The guarded arm withdraws, returns to the settled cube, regrips and resumes transport.
+00:08.80–00:12.80 — The guarded arm completes the native stack at F137. At F145 the end effector has retreated and the cube is still stacked.
+00:12.80–00:19.00 — The film switches to the frozen M9 learned-policy benchmark. In trial 70002 the no-recovery and fixed-retry trials undergo matched slip. Fixed retry makes a grounded regrasp attempt.
+00:19.00–00:22.10 — In the recorded trial, fixed retry stacks. The shorter recording holds its last frame.
+00:22.10–00:29.50 — For the frozen M9 learned policy, across 36 paired held-out disturbed-core trials, fixed retry completed 36, DQN recovery selection completed 19 and no recovery completed 16.
+00:29.50–00:36.80 — The detector warned before 6 of 20 eligible physical events. Fourteen received no advance warning. The 175 ms median lead applies to the six early warnings.
+00:36.80–00:41.50 — Frozen M9 trial 70000. The selected DQN carries out two physical interventions. The stack stays incomplete.
+00:41.50–00:45.00 — The later A3 post-retreat pose returns. The website links to the frozen study and the synchronized Experimental Lab replay.
+
+Source provenance
+Later controller: retained native pair live-a945169e54dbdb9c, original surface, seed 61023.
+Historical benchmark: frozen M9 native trials 70002 and 70000 and the corresponding published aggregate receipt.

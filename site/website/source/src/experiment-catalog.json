@@ -1,0 +1,393 @@
+{
+  "setup": {
+    "seed": 61023,
+    "bounds": {
+      "x_cm": [
+        -12,
+        12
+      ],
+      "y_cm": [
+        -20,
+        20
+      ]
+    },
+    "target_cm": [
+      1.292,
+      24.639
+    ],
+    "clearance_cm": 6,
+    "surfaces": [
+      {
+        "id": "low",
+        "label": "Low friction",
+        "static_friction": 0.05,
+        "dynamic_friction": 0.04
+      },
+      {
+        "id": "original",
+        "label": "Original",
+        "static_friction": 0.3,
+        "dynamic_friction": 0.3
+      },
+      {
+        "id": "high",
+        "label": "High friction",
+        "static_friction": 0.9,
+        "dynamic_friction": 0.75
+      }
+    ]
+  },
+  "fixtures": [
+    {
+      "key": "clean",
+      "label": "Stationary approach \u00b7 push off",
+      "member": "local-runs/carry-off-matrix-off.json",
+      "file": "experiment-fixtures/clean.json",
+      "sha256": "27fcccd6b2351fe8b3f45369b1d6fa6e448e55838eaab61ebc422e6328343356",
+      "bytes": 1544143,
+      "source_cm": [
+        9,
+        -14
+      ],
+      "mode": "off",
+      "seed": 61023,
+      "run_id": "103bbfd967f1",
+      "surface_ids": [
+        "low",
+        "original",
+        "high"
+      ],
+      "impulse": null,
+      "outcomes": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 103
+            }
+          ]
+        },
+        {
+          "surface": "original",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 103
+            }
+          ]
+        },
+        {
+          "surface": "high",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 103
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "baseline",
+      "label": "Matched approach \u00b7 baseline push",
+      "member": "local-runs/carry-off-matrix-on.json",
+      "file": "experiment-fixtures/baseline.json",
+      "sha256": "ad588432b70e8cdc899d0d0a318b6c35023afb888475f7df1564b4702c2cc687",
+      "bytes": 1609284,
+      "source_cm": [
+        9,
+        -14
+      ],
+      "mode": "baseline",
+      "seed": 61023,
+      "run_id": "1090d969e89e",
+      "surface_ids": [
+        "low",
+        "original",
+        "high"
+      ],
+      "impulse": [
+        -0.007374173489295604,
+        -0.0371337152937236,
+        0
+      ],
+      "outcomes": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 135
+            }
+          ]
+        },
+        {
+          "surface": "original",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 135
+            }
+          ]
+        },
+        {
+          "surface": "high",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 102
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "realign",
+      "label": "Low-friction regrasp \u00b7 baseline push",
+      "member": "local-runs/pregrasp-requested.json",
+      "file": "experiment-fixtures/realign.json",
+      "sha256": "42f03be5f122a1ef740e0b3ba550998ab789f6a54eb8b7c4a736886fc8eb3f71",
+      "bytes": 483825,
+      "source_cm": [
+        8,
+        0
+      ],
+      "mode": "baseline",
+      "seed": 61023,
+      "run_id": "becc5ae96dba",
+      "surface_ids": [
+        "low"
+      ],
+      "impulse": [
+        -4.071249577207158e-08,
+        -0.037858833132624344,
+        0
+      ],
+      "outcomes": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "fixed_retry",
+              "success": true,
+              "controls": 150
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 122
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "corner-1",
+      "label": "Corner stress \u00b7 +X at 1\u00d7",
+      "member": "local-runs/tilted-regrasp-j2a_3ktc/level-1x.json",
+      "file": "experiment-fixtures/corner-1.json",
+      "sha256": "ac42e3a351264beeb47965b521e8fd2a35fd89c435e8661b35efafad60be0f90",
+      "bytes": 561963,
+      "source_cm": [
+        11.5,
+        -19.5
+      ],
+      "mode": "corner-1",
+      "seed": 61023,
+      "run_id": "e271257d1a30",
+      "surface_ids": [
+        "low"
+      ],
+      "impulse": [
+        0.037858833132646236,
+        0.0,
+        0.0
+      ],
+      "outcomes": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 140
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "corner-15",
+      "label": "Corner stress \u00b7 +X at 1.5\u00d7",
+      "member": "local-runs/tilted-regrasp-j2a_3ktc/level-1.5x.json",
+      "file": "experiment-fixtures/corner-15.json",
+      "sha256": "1852ef6c40df2de157b76cce8104ce1c366b63433a1576974e501d0de68b0ae0",
+      "bytes": 620986,
+      "source_cm": [
+        11.5,
+        -19.5
+      ],
+      "mode": "corner-15",
+      "seed": 61023,
+      "run_id": "f4423a04cbd0",
+      "surface_ids": [
+        "low"
+      ],
+      "impulse": [
+        0.056788249698969354,
+        0.0,
+        0.0
+      ],
+      "outcomes": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "carry_and_place",
+              "success": false,
+              "controls": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "corner-2",
+      "label": "Corner stress \u00b7 +X at 2\u00d7",
+      "member": "local-runs/tilted-regrasp-j2a_3ktc/level-2x.json",
+      "file": "experiment-fixtures/corner-2.json",
+      "sha256": "fb3109a7372362274227a0d963f081f922250dc7249d2c4d9ef1dc40ca624e14",
+      "bytes": 622980,
+      "source_cm": [
+        11.5,
+        -19.5
+      ],
+      "mode": "corner-2",
+      "seed": 61023,
+      "run_id": "fe16ca2ee5a3",
+      "surface_ids": [
+        "low"
+      ],
+      "impulse": [
+        0.07571766626529247,
+        0.0,
+        0.0
+      ],
+      "outcomes": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200
+            },
+            {
+              "method": "carry_and_place",
+              "success": false,
+              "controls": 200
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "archive_sha256": "6a084667761d1539851df9f90f0f4b5b4938f7e85edeb1b5c943f3c89904d813"
+}

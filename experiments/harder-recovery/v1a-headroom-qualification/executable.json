@@ -1,0 +1,35 @@
+{
+  "executor_implementation_identity": "1e569013c6f1119b1f0f09de254862af51d3bb4649d07ab928b2c2874cfd1622",
+  "offline_tests_sha256": "3eb63a3bd879e2d3bdddb8f7018a512d33bff4e69562c46fdd3e1eb23896e671",
+  "registration_sha256": "a7b8063f8ece031f78a0103fc437123d6f4dafd1c3d93aa18aaa276a78b81db4",
+  "scope": [
+    "headroom_qualification"
+  ],
+  "source_sha256": {
+    "experiments/harder-recovery/v1-calibration/harder_disturbances.py": "b00fa90e270c62ef3836a94398dc22c22c5eb7ffc6c55a0eaa827df9f1759fbf",
+    "experiments/harder-recovery/v1-calibration/run_calibration_selection.py": "b95803ca0587d9e3055bb57b464b2490da4b9906095f4f3f36b4bf14f595a012",
+    "experiments/harder-recovery/v1-calibration/test_harder_schedule.py": "79dc3c8c565b2404bedb79655b24fa67fb3b0f665d7795aa1548003efea16823",
+    "experiments/harder-recovery/v1-calibration/verify_receipts.py": "a7b7a4f8c08eb699a8d35e86b2b99ffc0f1da6fcbfc2b834d058346ef243baf0",
+    "experiments/harder-recovery/v1a-headroom-qualification/qualification_analysis.py": "019f7c030c027921bd2cbf3cab28942cbfa05d546c63cd31e0d205a7d3817aa5",
+    "experiments/harder-recovery/v1a-headroom-qualification/run_qualification.py": "1939e0bdfd48ba5b3574d7b117eb13276c06f6e217247766dc88f094f4a7a458",
+    "experiments/harder-recovery/v1a-headroom-qualification/test_qualification.py": "79af80ec88515627e4dd19b484a72e38c75c52ecd39d0316649827756b1d5d33",
+    "experiments/harder-recovery/v1a-headroom-qualification/verify_qualification.py": "0dbdc77c980f8b1752b4afb71894893f64558c649733e0a09870960b972e5854",
+    "experiments/harder-recovery/v1a-unsafe-descent-guard/run_amended_calibration.py": "22b9736de56cff6136ffa20936c07adc7641ec164a1083e49ad5243ea3a8b597",
+    "experiments/harder-recovery/v1a-unsafe-descent-guard/run_offline_checks.py": "f424a39a54b4029373ac21347af7f987c9b53b41256eeca63f7a83b549c0a0ea",
+    "experiments/harder-recovery/v1a-unsafe-descent-guard/test_unsafe_descent.py": "987d8f27345da212f68422d2b88cc9aad0961fdb8da4b10e4c731062a175c7e9",
+    "experiments/harder-recovery/v1a-unsafe-descent-guard/unsafe_descent_guard.py": "c1fbf933430cc7e140d3ac2f08750475c0275498223d720433804ea09f01453f",
+    "experiments/harder-recovery/v1a-unsafe-descent-guard/verify_amended_run.py": "c69282c435cd086f4b78632441998c5533f1278a2a8804813694db592d98dfb9",
+    "experiments/p1/recovery-opportunity-v1a-workspace-guard/run.py": "a8e3b467a446633e91afa8812705806925fa96ceafa6bcb19349369b59a1d99d",
+    "experiments/p1/recovery-opportunity-v1a-workspace-guard/test_workspace_guard.py": "39fbf764d5d069ef344fc7d32ce2806fc740429881c82c27382dfacca2853b96",
+    "experiments/p1/recovery-opportunity-v1a-workspace-guard/workspace_guard.py": "8ad574c7dfa89517c76513cf7c070d3359c905f32c9696632c9b1f6ad940c8d9",
+    "scripts/pilot_v2_decisions.py": "299c381b339a903a5de2dccb46b5caa4e56815bd6d4c484b4f87b492a65a4dbf",
+    "scripts/run-wsl-python.sh": "22283ceff36fb2d17e1830890831e16a21953e978925b382a4c224814b0ebb33",
+    "src/failguard/detection.py": "b39c1b485acbea862037a41ef712ebcd5f59d8339eaed1bdf8563135534d4c22",
+    "src/failguard/disturbances.py": "254a747464e7729941cb9c3346023c64b5874b5362a98cc8deb597e49521e4d5",
+    "src/failguard/evaluation_runtime.py": "9763af05fd4544cc9f9af5ff78395ceb32094c990ff5343be24aae1e16dec543",
+    "src/failguard/recovery.py": "354f07911ae0c0a3603a2f4f31d149e9d07627002424b5c8ac059fc2f92142b0",
+    "src/failguard/snapshot.py": "fd5a1a8b9d058c69cb677b5f4c8557c2f376cd59323b488bf2fa1f21cb63991b"
+  },
+  "status": "locked_before_native_controls",
+  "utc": "2026-12-02T02:19:07.582455+00:00"
+}

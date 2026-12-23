@@ -1,0 +1,26 @@
+{
+  "status": "locked_before_native_controls",
+  "utc": "2026-12-01T15:21:15.708644+00:00",
+  "registration_sha256": "a3b020965874fd8fd7c8de1818f284acfa08ce4c8a4e672f449315d00659ec84",
+  "source_sha256": {
+    "experiments/harder-recovery/v1-calibration/run_calibration_selection.py": "b95803ca0587d9e3055bb57b464b2490da4b9906095f4f3f36b4bf14f595a012",
+    "experiments/harder-recovery/v1-calibration/harder_disturbances.py": "b00fa90e270c62ef3836a94398dc22c22c5eb7ffc6c55a0eaa827df9f1759fbf",
+    "experiments/harder-recovery/v1-calibration/test_harder_schedule.py": "79dc3c8c565b2404bedb79655b24fa67fb3b0f665d7795aa1548003efea16823",
+    "experiments/p1/recovery-opportunity-v1a-workspace-guard/run.py": "a8e3b467a446633e91afa8812705806925fa96ceafa6bcb19349369b59a1d99d",
+    "experiments/p1/recovery-opportunity-v1a-workspace-guard/workspace_guard.py": "8ad574c7dfa89517c76513cf7c070d3359c905f32c9696632c9b1f6ad940c8d9",
+    "scripts/pilot_v2_decisions.py": "299c381b339a903a5de2dccb46b5caa4e56815bd6d4c484b4f87b492a65a4dbf",
+    "src/failguard/snapshot.py": "fd5a1a8b9d058c69cb677b5f4c8557c2f376cd59323b488bf2fa1f21cb63991b",
+    "src/failguard/evaluation_runtime.py": "9763af05fd4544cc9f9af5ff78395ceb32094c990ff5343be24aae1e16dec543",
+    "src/failguard/recovery.py": "354f07911ae0c0a3603a2f4f31d149e9d07627002424b5c8ac059fc2f92142b0",
+    "src/failguard/disturbances.py": "254a747464e7729941cb9c3346023c64b5874b5362a98cc8deb597e49521e4d5",
+    "src/failguard/detection.py": "b39c1b485acbea862037a41ef712ebcd5f59d8339eaed1bdf8563135534d4c22"
+  },
+  "schedule_test_receipt_sha256": "5f0bdb4f5b0082f75f357c64cb7e5a747482b3d472e6e5462dd6316bd7ff746b",
+  "runtime_contract_sha256": "d8d3e4ed11d5f593f1a5fe2a7c601c5fa5b5423f07964f774b8cf159604c6c1a",
+  "guarded_executor_identity": "5d3aba4942ecfa7a9d0f903faa9e25143ee08be6a7018dca0170a1944c011d95",
+  "scope": [
+    "clean_calibration",
+    "reference_selection"
+  ],
+  "selection": "inherited P1 ranking and calibration with registered outward and transport disturbance schedules"
+}

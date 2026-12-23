@@ -1,0 +1,42 @@
+{
+  "evidence": [
+    {
+      "id": "live-636705caab9e9193",
+      "source_cm": [
+        16,
+        17.137
+      ],
+      "seed": 61023,
+      "surface": "Original",
+      "modes": [
+        "methods",
+        "conditions"
+      ],
+      "trigger_control": 54,
+      "trigger_gap_cm": 12.249960491923163,
+      "pair_sha256": "6a0cd26713b79de315ac3a796308c458f957d414ec4f20434c5d788adf8cefdf"
+    }
+  ],
+  "binding": [
+    {
+      "name": "native/controller.py",
+      "sha256": "693b972fe7ae5d6fcb43738d88d2bcdf510c9cfbf507a038cf56e35c7dd8b96f"
+    },
+    {
+      "name": "native/challenges.py",
+      "sha256": "9af72d6e46a74a270d63c8db5fd9653a2357e8a5a06a2eb63375e663af3e044c"
+    },
+    {
+      "name": "native/worker.py",
+      "sha256": "248f8915aa53a0d11784382960c302b219ac679749c6e13bd9e4504b397bfbf9"
+    },
+    {
+      "name": "native/run_lq3.py",
+      "sha256": "20183683aa02c04063e17ce76eeb75708607a43c3c0791b1b455c5727868f21e"
+    },
+    {
+      "name": "native/method_comparison.py",
+      "sha256": "ca63ed9c693dff0f856c6dfb5cd0636f07b48d9c07dfcd591705dd0dcb6a7a19"
+    }
+  ]
+}

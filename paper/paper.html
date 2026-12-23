@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>What limits robot recovery in one simulated stacking task?</title>
+<style>
+@font-face{font-family:S;src:url(figures/source-sans-3-400-750.woff2);font-weight:400 750}
+@page{size:A4;margin:15mm 16mm 14mm}
+*{box-sizing:border-box}body{margin:0;font:400 10pt/1.42 S,sans-serif;color:#12181b}
+h1{font-size:21pt;line-height:1.08;letter-spacing:-.02em;margin:0 0 5px;font-weight:700;max-width:15em}
+.by{margin:0 0 9px;color:#4c585d}.abs{font-size:10.6pt;line-height:1.4;margin:0 0 11px;padding-bottom:10px;border-bottom:1px solid #b9c4c8}
+.cols{columns:2;column-gap:8mm}h2{font-size:11.6pt;margin:11px 0 3px;break-after:avoid}h2:first-child{margin-top:0}p{margin:0 0 6px}
+table{border-collapse:collapse;width:100%;font-size:8.8pt;font-variant-numeric:tabular-nums}td,th{padding:2.2px 0;border-bottom:1px solid #d5dcdf;text-align:left;font-weight:400}thead th{color:#4c585d}td+td,th+th{text-align:right;padding-left:6px}
+b{font-weight:650}figure{margin:8px 0 9px;break-inside:avoid}figcaption{font-size:8.6pt;color:#4c585d;margin-top:3px}figure img{width:100%;display:block}
+code{font-family:Consolas,monospace;font-size:8.8pt}ol{margin:0;padding-left:14px;font-size:8.6pt}li{margin-bottom:2px}a{color:inherit}
+</style>
+<h1>What limits robot recovery in one simulated stacking task?</h1>
+<p class="by">FailGuard project · Project report, not peer reviewed · 23 December 2026 · Simulation only</p>
+<p class="abs">When a robot policy is disturbed, a recovery system can fail because it notices late, picks the wrong response, or has no response that works. We tested these in one simulated stacking task by replaying 288 planned faults, 279 of which struck, with ten recovery choices each. A simple rule raised completed stacks from 67 to 234. None of the other recovery choices stacked any of the 54 cases the rule failed. Recovery already started almost at once, so this suggests that the two available moves were the limit here. It says little about faults noticed late. Every recording is included, with a script that recounts the results without a simulator.</p>
+<div class="cols">
+<h2>Task and faults</h2>
+<p>A simulated Panda arm picks up a red cube and stacks it on a teal one (ManiSkill 3, StackCube-v1 [1]). It has 10 seconds, at 20 commands a second. The policy was trained once by imitating the task’s official demonstrations and never changed. It sees 48 state values, not camera images.</p>
+<p>There are 48 starting layouts, 24 original and 24 with the red cube’s start moved. Each gets six planned faults, so 288 cases. Three are sideways shoves to the cube before pickup, at 1, 1.25 and 1.5 times a reference strength. Three force the gripper open for 0.05, 0.1 or 0.15 s while it carries the cube. Nine gripper faults never triggered, because the cube never passed through the zone where they were set to fire. The plan kept those cases in every count.</p>
+<h2>Ten choices from the same moment</h2>
+<p>The robot has two recovery moves. <b>Regrasp</b> goes back for the cube. <b>Realign</b> opens the jaws, rises and hands control back to the policy. At most two moves are allowed per run.</p>
+<p>The <b>fixed rule</b> regrasps if it can and otherwise realigns, when a hand-written check of the cube and gripper positions raises an alarm. That pair was chosen on separate layouts before this study. We compare it with no recovery, a rule that picks the move from the cube’s position, the fixed rule started 0, 0.1, 0.25, 0.5 and 1 s after the fault, and each move forced first. If a forced move was not possible, the rule’s own run counts.</p>
+<p>In every case where the fault fired, all ten runs share identical states and commands up to that moment. Eight repeated runs matched exactly. The plan, the cases and the pass marks were fixed before the runs.</p>
+<h2>Results</h2>
+<figure><table><thead><tr><th>Choice</th><th>Stacked</th><th>Points against the rule</th></tr></thead><tbody>
+<tr><td>Leave it alone</td><td>67</td><td>−58.0 [−67.0, −48.6]</td></tr>
+<tr><td><b>Fixed rule, on the alarm</b></td><td><b>234</b></td><td>the comparison</td></tr>
+<tr><td>Geometry rule, on the alarm</td><td>134</td><td>−34.7 [−40.3, −29.2]</td></tr>
+<tr><td>Regrasp first</td><td>234</td><td>same moves</td></tr>
+<tr><td>Realign first</td><td>227</td><td>−2.4 [−5.6, 0.0]</td></tr>
+<tr><td>Fixed rule, at once</td><td>234</td><td>0</td></tr>
+<tr><td>Fixed rule, after 0.1 s</td><td>230</td><td>−1.4 [−3.5, 0.0]</td></tr>
+<tr><td>Fixed rule, after 0.25 s</td><td>228</td><td>−2.1 [−4.2, −0.3]</td></tr>
+<tr><td>Fixed rule, after 0.5 s</td><td>228</td><td>−2.1 [−4.2, −0.3]</td></tr>
+<tr><td>Fixed rule, after 1 s</td><td>226</td><td>−2.8 [−5.6, −0.7]</td></tr></tbody></table>
+<figcaption><b>Table 1.</b> Completed stacks of 288. Intervals are 95%, from resampling whole starting layouts, since six cases share each one.</figcaption></figure>
+<p>The rule rescued 169 cases and lost two that finished when left alone. It failed 54. No other timing, first move or rule stacked any of those, so picking the best recovery choice per case afterwards adds nothing. The plan had asked for at least 15 points before building a smarter chooser, so that work stopped.</p>
+<p>The moved layouts were harder: 38 of the 54 failures came from them. In 28 of the 54, the run ended with the robot still holding the cube. Neither move carries a held cube to the target. In the other 26, the cube was not in the hand at the end.</p>
+<p>On 100 undisturbed starts, the same 91 were stacked with the rule and without it. The rule stepped in on one, with two moves, and that run failed either way.</p>
+</div>
+<figure><img src="figures/atlas.svg" alt="Grid of all 288 cases under the fixed rule"><figcaption><b>Figure 1.</b> Every case under the fixed rule. Each block of six is one starting layout. The 52 crossed cases were stacked by none of the ten choices, including no recovery.</figcaption></figure>
+<div class="cols">
+<h2>What this does not show</h2>
+<p><b>Timing was not tested in full.</b> Recovery already started fast. When the rule moved, it started within 0.05 s of the fault ending in 214 of 235 cases, and within 0.35 s in all of them. The timed choices mostly measure the cost of waiting. A slower or less reliable alarm could make timing the limit.</p>
+<p><b>The first move was only partly tested.</b> “Regrasp first” made the same moves as the rule in all 279 cases with a fault, because the rule already regrasps when it can. Forcing a realign changed the first move in 25 of the 48 failures that had a fault. In the others a regrasp was not possible, or no move started.</p>
+<p><b>The failures are related.</b> Six of the 54 had no fault at all. The other 48 come from only 16 layouts. Zero rescues in 48 would still fit a true rate near 6%, and more if cases on one layout behave alike.</p>
+<p><b>The rule left little room.</b> It stacked 81.25%, just above the 50–80% range the plan wanted for this test.</p>
+<p><b>The scope is small.</b> This is one task, one policy and two moves. Whether a new move would rescue these cases is a prediction we have not tested. Nothing here was tried on a physical robot.</p>
+<h2>A prediction to test next</h2>
+<p>If the moves are the limit, adding one that carries a held cube to the target should rescue some of the 22 cases where a fault struck and the run ended with the cube in hand. Better timing of the present moves should still rescue few. To test this fairly, each new move should run alone and then together with the others, on matched layouts that were never used to design it, with the pass mark set first. If a carry move that works in ordinary runs still rescues none of them, that would count against our reading. This has not been run.</p>
+<h2>Earlier study: learned against scripted</h2>
+<p>In 36 disturbed trials on six layouts, a fixed retry stacked 36, a learned recovery policy (a Double DQN) 19 and no recovery 16. The learned policy trailed the fixed retry by 47.2 points [−55.6, −38.9]. Its 8.3-point lead over no recovery has an interval that reaches zero [0.0, 19.4], so it is not a demonstrated improvement.</p>
+<h2>Related work</h2>
+<p>RESCUE [2] also restores simulator states to compare interventions, at far larger scale, to judge whether an alarm is worth acting on. Sheng et al. [3] compare a learned corrector with a simple retreat and add a plain re-run as a placebo. SAFE [4], FAIL-Detect [5] and FIPER [6] detect or predict failures at run time. We do not claim a new method. This is a small, fully recorded case that others can recount on a laptop.</p>
+<h2>Recount it</h2>
+<p>The recordings are at github.com/peeta-devaraj/<wbr>FailGuard-recovery-data, and the code and site at github.com/peeta-devaraj/FailGuard. <code>python recount.py</code> needs only Python 3.9 or newer. It checks 3,726 file hashes, rereads success in 3,721 recordings from the raw steps, and rebuilds every number in this paper’s table and figure. It gave the same result on our computer and on clean Linux, Windows and Mac machines run by GitHub. It does not rerun the physics, and nobody has yet reproduced the simulation on another machine.</p>
+<h2>References</h2>
+<ol><li>Tao et al. ManiSkill3. arXiv:2410.00425.</li><li>Ahmedt-Aristizabal et al. RESCUE: Is This Alarm Worth Acting On? arXiv:2610.13516.</li><li>Sheng et al. Does a Learned Corrector Beat a Simple Retreat? arXiv:2610.06921.</li><li>Gu et al. SAFE. arXiv:2506.09937.</li><li>Xu et al. Can We Detect Failures Without Failure Data? arXiv:2503.08558.</li><li>Römer et al. Failure Prediction at Runtime for Generative Robot Policies. arXiv:2510.09459.</li></ol>
+<p style="margin-top:6px;font-size:8.6pt;color:#4c585d">AI tools assisted with implementation, checks and writing.</p>
+</div></html>

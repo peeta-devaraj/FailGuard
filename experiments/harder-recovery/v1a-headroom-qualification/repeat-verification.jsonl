@@ -1,0 +1,8 @@
+{"arm":"unprotected","case":"3201000-outward_workspace_displacement-high","first_physical_step":null,"native_success":false,"status":"pass","trace_sha256":"1531c6ffad04dd6dd65d3b5acf9ae781c48fba441095ca545e2abc2c27763abf"}
+{"arm":"reference","case":"3201000-outward_workspace_displacement-high","first_physical_step":32,"native_success":true,"status":"pass","trace_sha256":"c072b805f68431b6ef93d2574b81aa67f44ad2b0f72bf82d94a259eebc0b68a5"}
+{"arm":"delay_0","case":"3201000-outward_workspace_displacement-high","first_physical_step":32,"native_success":true,"status":"pass","trace_sha256":"54dc444fa8b6da40cadfaae9e5af78c11771a03e38c2e3b59ef95290355c6d83"}
+{"arm":"force_regrasp","case":"3201000-outward_workspace_displacement-high","first_physical_step":32,"native_success":true,"status":"pass","trace_sha256":"f7c93f1b61c356f2be14231e7479e12cb2691b52974ebbb2578e8e120b1cce37"}
+{"arm":"unprotected","case":"3201024-transport_grasp_disruption-high","first_physical_step":null,"native_success":false,"status":"pass","trace_sha256":"95f3ad151cc0fbf2badc59fb784d65565e1a819419dbceeb798689fed2beefa6"}
+{"arm":"reference","case":"3201024-transport_grasp_disruption-high","first_physical_step":53,"native_success":true,"status":"pass","trace_sha256":"6a75a5ed70ca6e956f5ea51ef6362f336f012ec7e7adf4aecc8e501473c224e5"}
+{"arm":"delay_0","case":"3201024-transport_grasp_disruption-high","first_physical_step":53,"native_success":true,"status":"pass","trace_sha256":"66de2bc46edbbd13a0e208105043b1ea7a58d3208ee768f15e7836f3499fea02"}
+{"arm":"force_regrasp","case":"3201024-transport_grasp_disruption-high","first_physical_step":53,"native_success":true,"status":"pass","trace_sha256":"31e7f453327daec4e80c1c73c16068e8b09ec02b92863b9202c81a64bb4712bb"}

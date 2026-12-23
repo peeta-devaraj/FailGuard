@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Transport under failure | FailGuard Experimental Lab</title>
+  <link rel="stylesheet" href="/bench.css">
+  <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+  <script type="module" src="/bench.mjs"></script>
+</head>
+<body>
+  <a class="skip" href="#timeline">Skip to playback</a>
+  <header class="mast"><div class="shell mast-inner">
+    <div class="mark">FAIL<span></span>GUARD</div>
+    <div class="mast-label">Experimental Lab <span> / </span> Saved run</div>
+    <a href="/owner-run.json" download="failguard-placement-9d1eda29c669.json">Download run <span aria-hidden="true">↓</span></a>
+  </div></header>
+  <main class="shell">
+    <div class="intro">
+      <div><p class="eyebrow">Run 9d1eda29c669 · rendering study</p><h1>Transport under failure</h1>
+      <p id="intro-copy">Both branches lift the cube. One switches to a recovery action and completes the stack.</p></div>
+      <dl class="meta"><div><dt>Source X / Y</dt><dd>8.227 / −7.802 cm</dd></div><div><dt>Surface</dt><dd>Original · push on</dd></div>
+      <div><dt>Seed</dt><dd>61023</dd></div></dl>
+    </div>
+    <div id="load" role="status">Loading saved trajectory and Panda meshes…</div>
+    <section id="experiment" aria-label="Paired replay" hidden>
+      <div class="toolrow">
+        <label for="method">Compare with <select id="method"><option value="carry_and_place">Carry and place</option><option value="fixed_retry">Fixed retry</option></select></label>
+        <div class="camera-controls"><button type="button" id="detail" aria-pressed="false">Gripper view</button><button type="button" id="trails" aria-pressed="false">Cube paths</button></div>
+      </div>
+      <div id="views">
+        <div class="pair-head">
+          <section><h2>No recovery</h2><p id="status-base"></p></section>
+          <section><h2 id="title-other">Carry and place</h2><p id="status-other"></p></section>
+        </div>
+        <div id="canvas-box">
+          <canvas id="stage" role="img" aria-label="Two synchronized views of the saved Panda poses. Current phase and cube distance are listed below."></canvas>
+          <div class="seam" aria-hidden="true"></div>
+        </div>
+        <div class="pair-read">
+          <section><span id="base-gap"></span><span id="base-count"></span></section>
+          <section><span id="other-gap"></span><span id="other-count"></span></section>
+        </div>
+      </div>
+      <div class="under-view"><span><i class="chip source"></i> Source cube <i class="chip target"></i> Target cube</span><span id="camera-caption">Matched bench camera</span></div>
+      <div class="transport">
+        <button type="button" id="play">Play</button><button type="button" id="restart">Restart</button>
+        <label class="sr" for="timeline">Shared playback, native frame</label>
+        <input id="timeline" type="range" min="0" max="200" step="1" value="0"/>
+        <output id="time" for="timeline"></output>
+      </div>
+      <div class="event-row" id="events" aria-label="Jump to event"></div>
+      <div class="analysis">
+        <section class="signals" aria-labelledby="measure-title">
+          <h2 id="measure-title">Cube-to-target gap</h2>
+          <p>Horizontal centre-to-centre distance · cm</p>
+          <div class="key"><span>━ No recovery</span><span id="other-key">┄ Carry and place</span></div>
+          <svg id="plot" viewBox="0 0 560 139" role="img" aria-label="Horizontal gap plotted through the current native frame. Numeric values are above."></svg>
+        </section>
+        <section class="outcome" aria-labelledby="outcome-title"><h2 id="outcome-title">Saved result</h2>
+          <ul><li><span>No recovery</span><strong>Lifted, no stack · 200</strong></li>
+          <li><span>Fixed retry</span><strong>Lifted, no stack · 200</strong></li>
+          <li><span>Carry and place</span><strong class="success">Stacked · 101</strong></li></ul>
+          <p id="active-note">Counts are native controls. Visualizations replay saved poses at 20 Hz. Experimental results are unchanged.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

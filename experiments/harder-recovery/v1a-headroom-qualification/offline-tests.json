@@ -1,0 +1,21 @@
+{
+  "attempt_ledger_sha256": "bd3a3fec064262ca3ee0c57f7b38673df2a026716454416b518a6ab13b8b0fec",
+  "attempts": 2,
+  "exit_code": 0,
+  "failed": 0,
+  "native_controls": 0,
+  "passed": 8,
+  "skipped": 0,
+  "source_sha256": {
+    "experiments/harder-recovery/v1a-headroom-qualification/qualification_analysis.py": "019f7c030c027921bd2cbf3cab28942cbfa05d546c63cd31e0d205a7d3817aa5",
+    "experiments/harder-recovery/v1a-headroom-qualification/run_qualification.py": "1939e0bdfd48ba5b3574d7b117eb13276c06f6e217247766dc88f094f4a7a458",
+    "experiments/harder-recovery/v1a-headroom-qualification/test_qualification.py": "79af80ec88515627e4dd19b484a72e38c75c52ecd39d0316649827756b1d5d33",
+    "experiments/harder-recovery/v1a-headroom-qualification/verify_qualification.py": "0dbdc77c980f8b1752b4afb71894893f64558c649733e0a09870960b972e5854"
+  },
+  "status": "pass",
+  "usage": {
+    "cpu_seconds": 13.484375,
+    "wall_seconds": 17.91081320000012
+  },
+  "utc": "2026-12-02T02:19:07.562125+00:00"
+}

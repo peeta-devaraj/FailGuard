@@ -1,0 +1,124 @@
+{
+ "study_288": {
+  "cases": 288,
+  "recordings": 2893,
+  "stacked": {
+   "unprotected": 67,
+   "reference": 234,
+   "alternate": 134,
+   "delay_0": 234,
+   "delay_2": 230,
+   "delay_5": 228,
+   "delay_10": 228,
+   "delay_20": 226,
+   "force_regrasp": 234,
+   "force_realign": 227
+  },
+  "rescued_by_fixed_rule": 169,
+  "lost_by_fixed_rule": [
+   "3201002-outward_workspace_displacement-low",
+   "3201010-outward_workspace_displacement-low"
+  ],
+  "fixed_rule_failures": 54,
+  "failures_rescued_by_another_recovery_choice": 0,
+  "stacked_by_no_choice": 52,
+  "fault_never_happened": [
+   "3201010-transport_grasp_disruption-high",
+   "3201010-transport_grasp_disruption-low",
+   "3201010-transport_grasp_disruption-medium",
+   "3201030-transport_grasp_disruption-high",
+   "3201030-transport_grasp_disruption-low",
+   "3201030-transport_grasp_disruption-medium",
+   "3201046-transport_grasp_disruption-high",
+   "3201046-transport_grasp_disruption-low",
+   "3201046-transport_grasp_disruption-medium"
+  ],
+  "clean": {
+   "cases": 100,
+   "left_alone": 91,
+   "fixed_rule": 91,
+   "outcomes_that_differ": 0,
+   "runs_with_a_recovery_move": 1,
+   "recovery_moves": 2
+  },
+  "steps_from_fault_to_first_move": {
+   "never_moved": 44,
+   "at_once": 170,
+   "one_step": 44,
+   "longer": 21,
+   "longest": 7
+  },
+  "cases_with_a_fault": 279,
+  "regrasp_first_made_the_same_moves_as_the_rule": 279,
+  "failures_with_a_fault": 48,
+  "of_those_realign_first_changed_the_first_move": 25,
+  "points_against_fixed_rule": {
+   "unprotected": [
+    -58.0,
+    -67.0,
+    -48.6
+   ],
+   "alternate": [
+    -34.7,
+    -40.3,
+    -29.2
+   ],
+   "delay_0": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delay_2": [
+    -1.4,
+    -3.5,
+    0.0
+   ],
+   "delay_5": [
+    -2.1,
+    -4.2,
+    -0.3
+   ],
+   "delay_10": [
+    -2.1,
+    -4.2,
+    -0.3
+   ],
+   "delay_20": [
+    -2.8,
+    -5.6,
+    -0.7
+   ],
+   "force_regrasp": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "force_realign": [
+    -2.4,
+    -5.6,
+    0.0
+   ]
+  }
+ },
+ "study_36": {
+  "episodes": 828,
+  "trials": 36,
+  "stacked": {
+   "fixed_retry": 36,
+   "dqn_seed_1": 19,
+   "no_recovery": 16
+  },
+  "dqn_points_against": {
+   "no_recovery": [
+    8.3,
+    0.0,
+    19.4
+   ],
+   "fixed_retry": [
+    -47.2,
+    -55.6,
+    -38.9
+   ]
+  }
+ }
+}

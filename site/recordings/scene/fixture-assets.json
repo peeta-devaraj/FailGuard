@@ -1,0 +1,57 @@
+{
+  "panda-assets/finger.glb": {
+    "source": "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/finger.glb",
+    "sha256": "0a71d057c0afb3e8587129539ec4161b726cf55dcb8935c4e6094f2b13558ed3",
+    "bytes": 50032
+  },
+  "panda-assets/hand.glb": {
+    "source": "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/hand.glb",
+    "sha256": "3c2de5514714f7f8232a51b008eadb2eb421d290bfdc7341e5a12887cb70b661",
+    "bytes": 590608
+  },
+  "panda-assets/link0.glb": {
+    "source": "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/link0.glb",
+    "sha256": "672626c2bbf38cd2ea28837e5dafdc2f264959761200177e9e256d532b9be4f9",
+    "bytes": 1519800
+  },
+  "panda-assets/link1.glb": {
+    "source": "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/link1.glb",
+    "sha256": "8376fac9a80cd04767a3749a723a68809c5b85fe34110f056e83b9c984c1f052",
+    "bytes": 970348
+  },
+  "panda-assets/link2.glb": {
+    "source": "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/link2.glb",
+    "sha256": "bbab9909c2b0572d256cd60e6a9c1b63ca9b55047ac3da7124a99b8b1fe6b8fc",
+    "bytes": 983620
+  },
+  "panda-assets/link3.glb": {
+    "source": "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/link3.glb",
+    "sha256": "f904d2d91255086a5706ca9c039cac62de4b7877b4a91b8ef387f461b9fa915b",
+    "bytes": 1105564
+  },
+  "panda-assets/link4.glb": {
+    "source": "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/link4.glb",
+    "sha256": "3e301a20f05f81d007741c2f8e199452a705ec4a489b729ff389ef14769c2283",
+    "bytes": 1131436
+  },
+  "panda-assets/link5.glb": {
+    "source": "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/link5.glb",
+    "sha256": "80d620e7d92b38a90a9ff2536e2d278cf2d0fa665f6bf4982e7069589b5cbb02",
+    "bytes": 1423144
+  },
+  "panda-assets/link6.glb": {
+    "source": "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/link6.glb",
+    "sha256": "20f04024218fdafdf41926143e9038b970e27f0c84f574d34c2dd05df6a7a74f",
+    "bytes": 1666640
+  },
+  "panda-assets/link7.glb": {
+    "source": "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/mani_skill/assets/robots/panda/franka_description/meshes/visual/link7.glb",
+    "sha256": "a207703b9d6d28c186949619e5c424072ee8331b8d51d6256ace975816a94a15",
+    "bytes": 930244
+  },
+  "panda-assets/table.glb": {
+    "source": "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/mani_skill/utils/scene_builder/table/assets/table.glb",
+    "sha256": "cb0ebd8ad6438c1160f095d902bf55415f9d643f8c6990a186a052251fe7951a",
+    "bytes": 3891588
+  }
+}

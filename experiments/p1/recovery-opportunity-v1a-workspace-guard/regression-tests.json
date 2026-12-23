@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "usage": {
+    "wall_seconds": 30.519269699999768,
+    "cpu_seconds": 10.484375
+  },
+  "pytest_exit_code": 0,
+  "counts": {
+    "passed": 31,
+    "failed": 0,
+    "error": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0
+  },
+  "pytest_args": [
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "experiments\\p1\\recovery-opportunity-v1a-workspace-guard\\test_workspace_guard.py"
+  ],
+  "utc": "2026-12-01T13:12:38.205529+00:00",
+  "source_sha256": {
+    "experiments/p1/recovery-opportunity-v1a-workspace-guard/test_workspace_guard.py": "39fbf764d5d069ef344fc7d32ce2806fc740429881c82c27382dfacca2853b96",
+    "experiments/p1/recovery-opportunity-v1a-workspace-guard/run.py": "a8e3b467a446633e91afa8812705806925fa96ceafa6bcb19349369b59a1d99d",
+    "experiments/p1/recovery-opportunity-v1a-workspace-guard/workspace_guard.py": "8ad574c7dfa89517c76513cf7c070d3359c905f32c9696632c9b1f6ad940c8d9"
+  }
+}

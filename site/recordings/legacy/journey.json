@@ -1,0 +1,5839 @@
+{
+  "run_id": "9d1eda29c669",
+  "source_sha256": "d8d5a20c27c3d719a33a9a8b63bac604d5288c370e4a7131d73cb784ea988f6d",
+  "worker_sha256": "8d25be644b401e17cc1ee6117598c4a6ce6558391a5d4ad19c498cf2ff395a98",
+  "method_summaries": {
+    "no_recovery": {
+      "controls": 200,
+      "outcome": false,
+      "interventions": 0,
+      "first_grasp": 41,
+      "first_lift": 58,
+      "final_gap_cm": 41.037386917297745,
+      "peak_gap_after_lift": [
+        110,
+        50.303387410789746
+      ],
+      "state_transitions": [
+        {
+          "frame": 0,
+          "grasped": false,
+          "on_target": false,
+          "success": false
+        },
+        {
+          "frame": 41,
+          "grasped": true,
+          "on_target": false,
+          "success": false
+        }
+      ],
+      "alerts": [
+        96,
+        116,
+        136,
+        156,
+        176,
+        196
+      ],
+      "commands_by_active_action": [
+        [
+          0,
+          199,
+          null
+        ]
+      ],
+      "observed_gap_cm": [
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        35.57,
+        37.275,
+        38.278,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.478,
+        37.553,
+        37.498,
+        37.438,
+        37.393,
+        37.354,
+        37.296,
+        37.221,
+        37.152,
+        37.085,
+        37.015,
+        36.968,
+        36.968,
+        36.994,
+        37.021,
+        37.05,
+        37.097,
+        37.099,
+        37.072,
+        37.063,
+        37.097,
+        37.162,
+        37.239,
+        37.333,
+        37.442,
+        37.715,
+        38.105,
+        38.467,
+        38.757,
+        38.935,
+        38.984,
+        38.945,
+        38.757,
+        38.897,
+        39.381,
+        39.873,
+        40.262,
+        40.487,
+        40.521,
+        40.396,
+        40.041,
+        40.15,
+        40.719,
+        41.313,
+        41.785,
+        42.072,
+        42.142,
+        42.016,
+        41.619,
+        41.786,
+        42.464,
+        43.171,
+        43.73,
+        44.077,
+        44.183,
+        44.049,
+        43.601,
+        43.846,
+        44.644,
+        45.466,
+        46.118,
+        46.528,
+        46.674,
+        46.536,
+        46.041,
+        46.454,
+        47.498,
+        48.56,
+        49.432,
+        50.023,
+        50.303,
+        50.238,
+        49.757,
+        49.476,
+        49.406,
+        49.385,
+        49.376,
+        49.366,
+        49.355,
+        49.306,
+        48.862,
+        48.606,
+        48.541,
+        48.52,
+        48.511,
+        48.501,
+        48.49,
+        48.438,
+        47.992,
+        47.734,
+        47.668,
+        47.647,
+        47.638,
+        47.629,
+        47.618,
+        47.569,
+        47.125,
+        46.862,
+        46.796,
+        46.775,
+        46.766,
+        46.757,
+        46.745,
+        46.713,
+        46.276,
+        46.008,
+        45.94,
+        45.92,
+        45.911,
+        45.903,
+        45.89,
+        45.881,
+        45.458,
+        45.192,
+        45.125,
+        45.106,
+        45.096,
+        45.089,
+        45.077,
+        45.1,
+        44.677,
+        44.407,
+        44.34,
+        44.321,
+        44.313,
+        44.305,
+        44.293,
+        44.281,
+        43.927,
+        43.668,
+        43.604,
+        43.585,
+        43.577,
+        43.57,
+        43.557,
+        43.545,
+        43.197,
+        42.938,
+        42.873,
+        42.854,
+        42.845,
+        42.839,
+        42.826,
+        42.814,
+        42.471,
+        42.212,
+        42.147,
+        42.128,
+        42.119,
+        42.113,
+        42.1,
+        42.089,
+        41.751,
+        41.493,
+        41.427,
+        41.408,
+        41.4,
+        41.393,
+        41.38,
+        41.369,
+        41.037
+      ]
+    },
+    "fixed_retry": {
+      "controls": 200,
+      "outcome": false,
+      "interventions": 0,
+      "first_grasp": 41,
+      "first_lift": 58,
+      "final_gap_cm": 41.037386917297745,
+      "peak_gap_after_lift": [
+        110,
+        50.303387410789746
+      ],
+      "state_transitions": [
+        {
+          "frame": 0,
+          "grasped": false,
+          "on_target": false,
+          "success": false
+        },
+        {
+          "frame": 41,
+          "grasped": true,
+          "on_target": false,
+          "success": false
+        }
+      ],
+      "alerts": [
+        96,
+        116,
+        136,
+        156,
+        176,
+        196
+      ],
+      "commands_by_active_action": [
+        [
+          0,
+          104,
+          null
+        ],
+        [
+          105,
+          105,
+          "continue"
+        ],
+        [
+          106,
+          114,
+          null
+        ],
+        [
+          115,
+          115,
+          "continue"
+        ],
+        [
+          116,
+          124,
+          null
+        ],
+        [
+          125,
+          125,
+          "continue"
+        ],
+        [
+          126,
+          134,
+          null
+        ],
+        [
+          135,
+          135,
+          "continue"
+        ],
+        [
+          136,
+          144,
+          null
+        ],
+        [
+          145,
+          145,
+          "continue"
+        ],
+        [
+          146,
+          154,
+          null
+        ],
+        [
+          155,
+          155,
+          "continue"
+        ],
+        [
+          156,
+          164,
+          null
+        ],
+        [
+          165,
+          165,
+          "continue"
+        ],
+        [
+          166,
+          174,
+          null
+        ],
+        [
+          175,
+          175,
+          "continue"
+        ],
+        [
+          176,
+          184,
+          null
+        ],
+        [
+          185,
+          185,
+          "continue"
+        ],
+        [
+          186,
+          194,
+          null
+        ],
+        [
+          195,
+          195,
+          "continue"
+        ],
+        [
+          196,
+          198,
+          null
+        ],
+        [
+          199,
+          199,
+          "continue"
+        ]
+      ],
+      "observed_gap_cm": [
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        35.57,
+        37.275,
+        38.278,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.478,
+        37.553,
+        37.498,
+        37.438,
+        37.393,
+        37.354,
+        37.296,
+        37.221,
+        37.152,
+        37.085,
+        37.015,
+        36.968,
+        36.968,
+        36.994,
+        37.021,
+        37.05,
+        37.097,
+        37.099,
+        37.072,
+        37.063,
+        37.097,
+        37.162,
+        37.239,
+        37.333,
+        37.442,
+        37.715,
+        38.105,
+        38.467,
+        38.757,
+        38.935,
+        38.984,
+        38.945,
+        38.757,
+        38.897,
+        39.381,
+        39.873,
+        40.262,
+        40.487,
+        40.521,
+        40.396,
+        40.041,
+        40.15,
+        40.719,
+        41.313,
+        41.785,
+        42.072,
+        42.142,
+        42.016,
+        41.619,
+        41.786,
+        42.464,
+        43.171,
+        43.73,
+        44.077,
+        44.183,
+        44.049,
+        43.601,
+        43.846,
+        44.644,
+        45.466,
+        46.118,
+        46.528,
+        46.674,
+        46.536,
+        46.041,
+        46.454,
+        47.498,
+        48.56,
+        49.432,
+        50.023,
+        50.303,
+        50.238,
+        49.757,
+        49.476,
+        49.406,
+        49.385,
+        49.376,
+        49.366,
+        49.355,
+        49.306,
+        48.862,
+        48.606,
+        48.541,
+        48.52,
+        48.511,
+        48.501,
+        48.49,
+        48.438,
+        47.992,
+        47.734,
+        47.668,
+        47.647,
+        47.638,
+        47.629,
+        47.618,
+        47.569,
+        47.125,
+        46.862,
+        46.796,
+        46.775,
+        46.766,
+        46.757,
+        46.745,
+        46.713,
+        46.276,
+        46.008,
+        45.94,
+        45.92,
+        45.911,
+        45.903,
+        45.89,
+        45.881,
+        45.458,
+        45.192,
+        45.125,
+        45.106,
+        45.096,
+        45.089,
+        45.077,
+        45.1,
+        44.677,
+        44.407,
+        44.34,
+        44.321,
+        44.313,
+        44.305,
+        44.293,
+        44.281,
+        43.927,
+        43.668,
+        43.604,
+        43.585,
+        43.577,
+        43.57,
+        43.557,
+        43.545,
+        43.197,
+        42.938,
+        42.873,
+        42.854,
+        42.845,
+        42.839,
+        42.826,
+        42.814,
+        42.471,
+        42.212,
+        42.147,
+        42.128,
+        42.119,
+        42.113,
+        42.1,
+        42.089,
+        41.751,
+        41.493,
+        41.427,
+        41.408,
+        41.4,
+        41.393,
+        41.38,
+        41.369,
+        41.037
+      ]
+    },
+    "carry_and_place": {
+      "controls": 101,
+      "outcome": true,
+      "interventions": 1,
+      "first_grasp": 41,
+      "first_lift": 58,
+      "final_gap_cm": 0.2522934798998969,
+      "peak_gap_after_lift": [
+        67,
+        37.51843760073172
+      ],
+      "state_transitions": [
+        {
+          "frame": 0,
+          "grasped": false,
+          "on_target": false,
+          "success": false
+        },
+        {
+          "frame": 41,
+          "grasped": true,
+          "on_target": false,
+          "success": false
+        },
+        {
+          "frame": 99,
+          "grasped": true,
+          "on_target": true,
+          "success": false
+        },
+        {
+          "frame": 101,
+          "grasped": false,
+          "on_target": true,
+          "success": true
+        }
+      ],
+      "alerts": [
+        88
+      ],
+      "commands_by_active_action": [
+        [
+          0,
+          99,
+          null
+        ],
+        [
+          100,
+          100,
+          "carry_and_place"
+        ]
+      ],
+      "observed_gap_cm": [
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        33.174,
+        35.57,
+        37.275,
+        38.278,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.579,
+        38.478,
+        37.553,
+        37.498,
+        37.438,
+        37.393,
+        37.354,
+        37.296,
+        37.221,
+        37.152,
+        37.085,
+        37.015,
+        36.968,
+        36.968,
+        36.994,
+        37.021,
+        37.05,
+        37.097,
+        37.099,
+        37.072,
+        37.063,
+        37.097,
+        37.162,
+        37.239,
+        37.333,
+        37.442,
+        37.481,
+        37.503,
+        37.518,
+        36.686,
+        35.042,
+        33.215,
+        31.347,
+        29.468,
+        27.589,
+        25.71,
+        23.832,
+        21.954,
+        20.079,
+        18.204,
+        16.331,
+        14.459,
+        12.588,
+        10.719,
+        8.852,
+        6.985,
+        5.121,
+        3.362,
+        1.951,
+        1.009,
+        0.46,
+        0.129,
+        0.031,
+        0.048,
+        0.049,
+        0.039,
+        0.028,
+        0.023,
+        0.051,
+        0.102,
+        0.129,
+        0.132,
+        0.252
+      ]
+    }
+  },
+  "carry_attempt": {
+    "name": "carry_and_place",
+    "start_step": 64,
+    "trigger": "stalled_after_lift",
+    "duration": 37,
+    "stage": "release",
+    "stage_controls": 1,
+    "stages": {
+      "raise": 64,
+      "carry": 67,
+      "lower": 89,
+      "release": 100
+    },
+    "target_anchor": [
+      0.012915482744574547,
+      0.24639077484607697,
+      0.01999993436038494
+    ],
+    "grasp_offset": [
+      -0.007028631865978241,
+      0.0004757046699523926,
+      0.01663658767938614
+    ],
+    "height": 0.12,
+    "release_source": [
+      0.011694587767124176,
+      0.24589554965496063,
+      0.06251614540815353
+    ],
+    "end_step": 101,
+    "primitive_completed": true,
+    "reason": "aligned_release",
+    "return_to_policy": false,
+    "cost": 0.087
+  },
+  "source_motion_after_push": {
+    "frame": 27,
+    "delta_metres": [
+      -0.006289355456829071,
+      -0.05618683248758316,
+      2.60770320892334e-08
+    ],
+    "horizontal_metres": 0.05653774365782738,
+    "window_control_steps": 5,
+    "grasp_contact_at_measurement": false
+  },
+  "milestones": [
+    [
+      22,
+      "Push"
+    ],
+    [
+      41,
+      "Grasp"
+    ],
+    [
+      58,
+      "Lift"
+    ],
+    [
+      64,
+      "Recovery"
+    ],
+    [
+      89,
+      "Lower"
+    ],
+    [
+      100,
+      "Release command"
+    ],
+    [
+      101,
+      "Stack complete"
+    ]
+  ],
+  "command_windows": [
+    {
+      "control_window": [
+        41,
+        58
+      ],
+      "gap_cm": [
+        37.552886879706065,
+        37.07185886895881
+      ],
+      "tcp_delta_m": [
+        -0.005479999999999999,
+        0.003920000000000007,
+        0.0405
+      ],
+      "command_delta_sum_m": [
+        -0.010278178125736304,
+        0.012810639440431261,
+        0.11100784409791231
+      ],
+      "towards_target_tcp_delta_m": 0.0047751929318890175,
+      "towards_target_command_delta_sum_m": 0.014338910500826443
+    },
+    {
+      "control_window": [
+        58,
+        64
+      ],
+      "gap_cm": [
+        37.07185886895881,
+        37.442182762226885
+      ],
+      "tcp_delta_m": [
+        0.0003399999999999931,
+        -0.003689999999999999,
+        0.03832000000000001
+      ],
+      "command_delta_sum_m": [
+        -0.001230260092415847,
+        -0.011515365610830487,
+        0.09556617513298989
+      ],
+      "towards_target_tcp_delta_m": -0.003698599535692796,
+      "towards_target_command_delta_sum_m": -0.011191880660238
+    },
+    {
+      "control_window": [
+        64,
+        75
+      ],
+      "gap_cm": [
+        37.442182762226885,
+        39.87345890438901
+      ],
+      "tcp_delta_m": [
+        0.010970000000000008,
+        -0.02292000000000001,
+        0.016579999999999984
+      ],
+      "command_delta_sum_m": [
+        0.026696906983852388,
+        -0.06446042200550438,
+        0.04289352260529995
+      ],
+      "towards_target_tcp_delta_m": -0.02432386102550593,
+      "towards_target_command_delta_sum_m": -0.06777552972196536
+    },
+    {
+      "control_window": [
+        75,
+        96
+      ],
+      "gap_cm": [
+        39.87345890438901,
+        43.60141029829196
+      ],
+      "tcp_delta_m": [
+        0.029189999999999994,
+        -0.03212999999999999,
+        0.016210000000000002
+      ],
+      "command_delta_sum_m": [
+        0.08007220621220767,
+        -0.06425613183528185,
+        0.05003730496391654
+      ],
+      "towards_target_tcp_delta_m": -0.036638555824892144,
+      "towards_target_command_delta_sum_m": -0.07697376637656048
+    },
+    {
+      "control_window": [
+        96,
+        116
+      ],
+      "gap_cm": [
+        43.60141029829196,
+        49.37551697957197
+      ],
+      "tcp_delta_m": [
+        0.05198,
+        -0.04572000000000001,
+        0.03789000000000001
+      ],
+      "command_delta_sum_m": [
+        0.1882014547009021,
+        -0.24699705410748723,
+        0.1842090593650937
+      ],
+      "towards_target_tcp_delta_m": -0.05614965349173365,
+      "towards_target_command_delta_sum_m": -0.2827126284589675
+    },
+    {
+      "control_window": [
+        116,
+        136
+      ],
+      "gap_cm": [
+        49.37551697957197,
+        47.12549120168404
+      ],
+      "tcp_delta_m": [
+        0.00384000000000001,
+        0.024690000000000017,
+        0.01308999999999999
+      ],
+      "command_delta_sum_m": [
+        0.22971029565669598,
+        -0.22106476724147797,
+        0.3610011883080006
+      ],
+      "towards_target_tcp_delta_m": 0.022380421868943436,
+      "towards_target_command_delta_sum_m": -0.280075174784212
+    },
+    {
+      "control_window": [
+        136,
+        156
+      ],
+      "gap_cm": [
+        47.12549120168404,
+        45.09647015011264
+      ],
+      "tcp_delta_m": [
+        0.006379999999999997,
+        0.023889999999999995,
+        0.013340000000000019
+      ],
+      "command_delta_sum_m": [
+        0.3077683655661531,
+        -0.376016890257597,
+        0.5001731418073178
+      ],
+      "towards_target_tcp_delta_m": 0.020535623190818156,
+      "towards_target_command_delta_sum_m": -0.4554326933651093
+    },
+    {
+      "control_window": [
+        156,
+        176
+      ],
+      "gap_cm": [
+        45.09647015011264,
+        43.19651027571556
+      ],
+      "tcp_delta_m": [
+        0.0023100000000000065,
+        0.02099999999999999,
+        0.0066799999999999915
+      ],
+      "command_delta_sum_m": [
+        0.2933024542406202,
+        -0.25504444241523744,
+        0.558482925593853
+      ],
+      "towards_target_tcp_delta_m": 0.018837887692145186,
+      "towards_target_command_delta_sum_m": -0.3420605054025103
+    },
+    {
+      "control_window": [
+        176,
+        196
+      ],
+      "gap_cm": [
+        43.19651027571556,
+        41.39952192960687
+      ],
+      "tcp_delta_m": [
+        0.0009399999999999964,
+        0.0199,
+        0.0023299999999999987
+      ],
+      "command_delta_sum_m": [
+        0.3473997918888927,
+        -0.3907606236636639,
+        0.6416323199868202
+      ],
+      "towards_target_tcp_delta_m": 0.01811369934760404,
+      "towards_target_command_delta_sum_m": -0.4921299500372096
+    },
+    {
+      "control_window": [
+        196,
+        200
+      ],
+      "gap_cm": [
+        41.39952192960687,
+        41.037386917297745
+      ],
+      "tcp_delta_m": [
+        -0.0008700000000000097,
+        0.003370000000000012,
+        -0.00026999999999999247
+      ],
+      "command_delta_sum_m": [
+        0.040794548206031324,
+        0.0073024529963731785,
+        0.09510852321982384
+      ],
+      "towards_target_tcp_delta_m": 0.0034417672803632223,
+      "towards_target_command_delta_sum_m": -0.009238875855460814
+    }
+  ],
+  "retry_gate": [
+    {
+      "control": 96,
+      "source_z_m": 0.13134,
+      "within_workspace": true,
+      "remaining": 104,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 97,
+      "source_z_m": 0.13291,
+      "within_workspace": true,
+      "remaining": 103,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 98,
+      "source_z_m": 0.13482,
+      "within_workspace": true,
+      "remaining": 102,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 99,
+      "source_z_m": 0.13683,
+      "within_workspace": true,
+      "remaining": 101,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 100,
+      "source_z_m": 0.13902,
+      "within_workspace": true,
+      "remaining": 100,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 101,
+      "source_z_m": 0.14144,
+      "within_workspace": true,
+      "remaining": 99,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 102,
+      "source_z_m": 0.14346,
+      "within_workspace": true,
+      "remaining": 98,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 103,
+      "source_z_m": 0.14461,
+      "within_workspace": true,
+      "remaining": 97,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 104,
+      "source_z_m": 0.14471,
+      "within_workspace": true,
+      "remaining": 96,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 105,
+      "source_z_m": 0.14807,
+      "within_workspace": true,
+      "remaining": 95,
+      "grasped_native": true,
+      "logged_active_action": "continue",
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 106,
+      "source_z_m": 0.15147,
+      "within_workspace": true,
+      "remaining": 94,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 107,
+      "source_z_m": 0.15511,
+      "within_workspace": true,
+      "remaining": 93,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 108,
+      "source_z_m": 0.1591,
+      "within_workspace": true,
+      "remaining": 92,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 109,
+      "source_z_m": 0.16334,
+      "within_workspace": true,
+      "remaining": 91,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 110,
+      "source_z_m": 0.16666,
+      "within_workspace": true,
+      "remaining": 90,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 111,
+      "source_z_m": 0.16827,
+      "within_workspace": true,
+      "remaining": 89,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 112,
+      "source_z_m": 0.1682,
+      "within_workspace": true,
+      "remaining": 88,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 113,
+      "source_z_m": 0.16943,
+      "within_workspace": true,
+      "remaining": 87,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 114,
+      "source_z_m": 0.16956,
+      "within_workspace": true,
+      "remaining": 86,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 115,
+      "source_z_m": 0.1694,
+      "within_workspace": true,
+      "remaining": 85,
+      "grasped_native": true,
+      "logged_active_action": "continue",
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 116,
+      "source_z_m": 0.16917,
+      "within_workspace": true,
+      "remaining": 84,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 117,
+      "source_z_m": 0.16892,
+      "within_workspace": true,
+      "remaining": 83,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 118,
+      "source_z_m": 0.16868,
+      "within_workspace": true,
+      "remaining": 82,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 119,
+      "source_z_m": 0.17106,
+      "within_workspace": true,
+      "remaining": 81,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 120,
+      "source_z_m": 0.17199,
+      "within_workspace": true,
+      "remaining": 80,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 121,
+      "source_z_m": 0.17374,
+      "within_workspace": true,
+      "remaining": 79,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 122,
+      "source_z_m": 0.174,
+      "within_workspace": true,
+      "remaining": 78,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 123,
+      "source_z_m": 0.17387,
+      "within_workspace": true,
+      "remaining": 77,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 124,
+      "source_z_m": 0.17364,
+      "within_workspace": true,
+      "remaining": 76,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 125,
+      "source_z_m": 0.1734,
+      "within_workspace": true,
+      "remaining": 75,
+      "grasped_native": true,
+      "logged_active_action": "continue",
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 126,
+      "source_z_m": 0.17316,
+      "within_workspace": true,
+      "remaining": 74,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 127,
+      "source_z_m": 0.17573,
+      "within_workspace": true,
+      "remaining": 73,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 128,
+      "source_z_m": 0.17685,
+      "within_workspace": true,
+      "remaining": 72,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 129,
+      "source_z_m": 0.17868,
+      "within_workspace": true,
+      "remaining": 71,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 130,
+      "source_z_m": 0.17897,
+      "within_workspace": true,
+      "remaining": 70,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 131,
+      "source_z_m": 0.17885,
+      "within_workspace": true,
+      "remaining": 69,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 132,
+      "source_z_m": 0.17862,
+      "within_workspace": true,
+      "remaining": 68,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 133,
+      "source_z_m": 0.17838,
+      "within_workspace": true,
+      "remaining": 67,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 134,
+      "source_z_m": 0.17814,
+      "within_workspace": true,
+      "remaining": 66,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 135,
+      "source_z_m": 0.18097,
+      "within_workspace": true,
+      "remaining": 65,
+      "grasped_native": true,
+      "logged_active_action": "continue",
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 136,
+      "source_z_m": 0.18222,
+      "within_workspace": true,
+      "remaining": 64,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 137,
+      "source_z_m": 0.18406,
+      "within_workspace": true,
+      "remaining": 63,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 138,
+      "source_z_m": 0.18435,
+      "within_workspace": true,
+      "remaining": 62,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 139,
+      "source_z_m": 0.18423,
+      "within_workspace": true,
+      "remaining": 61,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 140,
+      "source_z_m": 0.18401,
+      "within_workspace": true,
+      "remaining": 60,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 141,
+      "source_z_m": 0.18377,
+      "within_workspace": true,
+      "remaining": 59,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 142,
+      "source_z_m": 0.18353,
+      "within_workspace": true,
+      "remaining": 58,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "source_not_grounded"
+    },
+    {
+      "control": 143,
+      "source_z_m": 0.18672,
+      "within_workspace": true,
+      "remaining": 57,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 144,
+      "source_z_m": 0.1879,
+      "within_workspace": true,
+      "remaining": 56,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 145,
+      "source_z_m": 0.18962,
+      "within_workspace": true,
+      "remaining": 55,
+      "grasped_native": true,
+      "logged_active_action": "continue",
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 146,
+      "source_z_m": 0.18988,
+      "within_workspace": true,
+      "remaining": 54,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 147,
+      "source_z_m": 0.18976,
+      "within_workspace": true,
+      "remaining": 53,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 148,
+      "source_z_m": 0.18953,
+      "within_workspace": true,
+      "remaining": 52,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 149,
+      "source_z_m": 0.18929,
+      "within_workspace": true,
+      "remaining": 51,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 150,
+      "source_z_m": 0.18905,
+      "within_workspace": true,
+      "remaining": 50,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 151,
+      "source_z_m": 0.19281,
+      "within_workspace": true,
+      "remaining": 49,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 152,
+      "source_z_m": 0.19393,
+      "within_workspace": true,
+      "remaining": 48,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 153,
+      "source_z_m": 0.19559,
+      "within_workspace": true,
+      "remaining": 47,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 154,
+      "source_z_m": 0.19584,
+      "within_workspace": true,
+      "remaining": 46,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 155,
+      "source_z_m": 0.19572,
+      "within_workspace": true,
+      "remaining": 45,
+      "grasped_native": true,
+      "logged_active_action": "continue",
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 156,
+      "source_z_m": 0.19549,
+      "within_workspace": true,
+      "remaining": 44,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 157,
+      "source_z_m": 0.19524,
+      "within_workspace": true,
+      "remaining": 43,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 158,
+      "source_z_m": 0.19501,
+      "within_workspace": true,
+      "remaining": 42,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 159,
+      "source_z_m": 0.19979,
+      "within_workspace": true,
+      "remaining": 41,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 160,
+      "source_z_m": 0.20049,
+      "within_workspace": true,
+      "remaining": 40,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 161,
+      "source_z_m": 0.2021,
+      "within_workspace": true,
+      "remaining": 39,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 162,
+      "source_z_m": 0.20235,
+      "within_workspace": true,
+      "remaining": 38,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 163,
+      "source_z_m": 0.20222,
+      "within_workspace": true,
+      "remaining": 37,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 164,
+      "source_z_m": 0.20199,
+      "within_workspace": true,
+      "remaining": 36,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 165,
+      "source_z_m": 0.20174,
+      "within_workspace": true,
+      "remaining": 35,
+      "grasped_native": true,
+      "logged_active_action": "continue",
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 166,
+      "source_z_m": 0.20151,
+      "within_workspace": true,
+      "remaining": 34,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 167,
+      "source_z_m": 0.20127,
+      "within_workspace": true,
+      "remaining": 33,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 168,
+      "source_z_m": 0.20145,
+      "within_workspace": true,
+      "remaining": 32,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 169,
+      "source_z_m": 0.20281,
+      "within_workspace": true,
+      "remaining": 31,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 170,
+      "source_z_m": 0.20299,
+      "within_workspace": true,
+      "remaining": 30,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 171,
+      "source_z_m": 0.20284,
+      "within_workspace": true,
+      "remaining": 29,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 172,
+      "source_z_m": 0.20262,
+      "within_workspace": true,
+      "remaining": 28,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 173,
+      "source_z_m": 0.20237,
+      "within_workspace": true,
+      "remaining": 27,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 174,
+      "source_z_m": 0.20213,
+      "within_workspace": true,
+      "remaining": 26,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 175,
+      "source_z_m": 0.2019,
+      "within_workspace": true,
+      "remaining": 25,
+      "grasped_native": true,
+      "logged_active_action": "continue",
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 176,
+      "source_z_m": 0.20217,
+      "within_workspace": true,
+      "remaining": 24,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 177,
+      "source_z_m": 0.20345,
+      "within_workspace": true,
+      "remaining": 23,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 178,
+      "source_z_m": 0.20361,
+      "within_workspace": true,
+      "remaining": 22,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 179,
+      "source_z_m": 0.20346,
+      "within_workspace": true,
+      "remaining": 21,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 180,
+      "source_z_m": 0.20323,
+      "within_workspace": true,
+      "remaining": 20,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 181,
+      "source_z_m": 0.20298,
+      "within_workspace": true,
+      "remaining": 19,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 182,
+      "source_z_m": 0.20275,
+      "within_workspace": true,
+      "remaining": 18,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 183,
+      "source_z_m": 0.20251,
+      "within_workspace": true,
+      "remaining": 17,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 184,
+      "source_z_m": 0.20285,
+      "within_workspace": true,
+      "remaining": 16,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "source_not_grounded",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 185,
+      "source_z_m": 0.20407,
+      "within_workspace": true,
+      "remaining": 15,
+      "grasped_native": true,
+      "logged_active_action": "continue",
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 186,
+      "source_z_m": 0.20421,
+      "within_workspace": true,
+      "remaining": 14,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 187,
+      "source_z_m": 0.20406,
+      "within_workspace": true,
+      "remaining": 13,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 188,
+      "source_z_m": 0.20383,
+      "within_workspace": true,
+      "remaining": 12,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 189,
+      "source_z_m": 0.20358,
+      "within_workspace": true,
+      "remaining": 11,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 190,
+      "source_z_m": 0.20335,
+      "within_workspace": true,
+      "remaining": 10,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 191,
+      "source_z_m": 0.20312,
+      "within_workspace": true,
+      "remaining": 9,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 192,
+      "source_z_m": 0.20352,
+      "within_workspace": true,
+      "remaining": 8,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 193,
+      "source_z_m": 0.20467,
+      "within_workspace": true,
+      "remaining": 7,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 194,
+      "source_z_m": 0.20479,
+      "within_workspace": true,
+      "remaining": 6,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 195,
+      "source_z_m": 0.20464,
+      "within_workspace": true,
+      "remaining": 5,
+      "grasped_native": true,
+      "logged_active_action": "continue",
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 196,
+      "source_z_m": 0.20441,
+      "within_workspace": true,
+      "remaining": 4,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 197,
+      "source_z_m": 0.20416,
+      "within_workspace": true,
+      "remaining": 3,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 198,
+      "source_z_m": 0.20393,
+      "within_workspace": true,
+      "remaining": 2,
+      "grasped_native": true,
+      "logged_active_action": null,
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    },
+    {
+      "control": 199,
+      "source_z_m": 0.2037,
+      "within_workspace": true,
+      "remaining": 1,
+      "grasped_native": true,
+      "logged_active_action": "continue",
+      "realign": "insufficient_budget",
+      "regrasp": "insufficient_budget"
+    }
+  ],
+  "key_frames": [
+    {
+      "method": "no_recovery",
+      "frame": 0,
+      "seconds": 0.0,
+      "gap_cm": 33.174,
+      "source_x": 0.08227,
+      "source_y": -0.07802,
+      "source_z": 0.02,
+      "tcp_x": 0.0151,
+      "tcp_y": -0.00163,
+      "tcp_z": 0.18668,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.02241658791899681,
+        -0.03964139148592949,
+        -0.052211396396160126
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 20,
+      "seconds": 1.0,
+      "gap_cm": 33.174,
+      "source_x": 0.08227,
+      "source_y": -0.07802,
+      "source_z": 0.02,
+      "tcp_x": 0.06396,
+      "tcp_y": -0.06577,
+      "tcp_z": 0.09493,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.06969667226076126,
+        -0.07538574188947678,
+        -0.13846270740032196
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 22,
+      "seconds": 1.1,
+      "gap_cm": 33.174,
+      "source_x": 0.08227,
+      "source_y": -0.07802,
+      "source_z": 0.02,
+      "tcp_x": 0.06895,
+      "tcp_y": -0.07173,
+      "tcp_z": 0.08397,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.057703711092472076,
+        -0.05489179491996765,
+        -0.11005377024412155
+      ],
+      "gripper_command": 0.9954436421394348,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 23,
+      "seconds": 1.15,
+      "gap_cm": 35.5701,
+      "source_x": 0.07947,
+      "source_y": -0.10303,
+      "source_z": 0.02,
+      "tcp_x": 0.07104,
+      "tcp_y": -0.07413,
+      "tcp_z": 0.07931,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.05145944282412529,
+        -0.04742671921849251,
+        -0.08806588500738144
+      ],
+      "gripper_command": 0.9566109776496887,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 25,
+      "seconds": 1.25,
+      "gap_cm": 38.2779,
+      "source_x": 0.07633,
+      "source_y": -0.1311,
+      "source_z": 0.02,
+      "tcp_x": 0.07217,
+      "tcp_y": -0.08039,
+      "tcp_z": 0.07204,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.021384427323937416,
+        -0.16827991604804993,
+        -0.06793347746133804
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 30,
+      "seconds": 1.5,
+      "gap_cm": 38.5789,
+      "source_x": 0.07598,
+      "source_y": -0.13421,
+      "source_z": 0.02,
+      "tcp_x": 0.06896,
+      "tcp_y": -0.10536,
+      "tcp_z": 0.06145,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0007025230443105102,
+        -0.04476417228579521,
+        -0.01873834617435932
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 35,
+      "seconds": 1.75,
+      "gap_cm": 38.5789,
+      "source_x": 0.07598,
+      "source_y": -0.13421,
+      "source_z": 0.02,
+      "tcp_x": 0.06951,
+      "tcp_y": -0.11711,
+      "tcp_z": 0.04938,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0006195611786097288,
+        -0.042416106909513474,
+        -0.08893588930368423
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 40,
+      "seconds": 2.0,
+      "gap_cm": 38.4782,
+      "source_x": 0.07592,
+      "source_y": -0.1332,
+      "source_z": 0.02,
+      "tcp_x": 0.06849,
+      "tcp_y": -0.12336,
+      "tcp_z": 0.03697,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.01305342186242342,
+        0.03547028824687004,
+        -0.026667393743991852
+      ],
+      "gripper_command": -0.8368025422096252,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 41,
+      "seconds": 2.05,
+      "gap_cm": 37.5529,
+      "source_x": 0.07525,
+      "source_y": -0.12393,
+      "source_z": 0.01999,
+      "tcp_x": 0.06808,
+      "tcp_y": -0.12341,
+      "tcp_z": 0.03639,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.008289900608360767,
+        0.035714101046323776,
+        -0.02757076919078827
+      ],
+      "gripper_command": -0.7222768664360046,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 45,
+      "seconds": 2.25,
+      "gap_cm": 37.354,
+      "source_x": 0.07556,
+      "source_y": -0.12186,
+      "source_z": 0.02001,
+      "tcp_x": 0.06841,
+      "tcp_y": -0.1213,
+      "tcp_z": 0.03659,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.0007510550785809755,
+        0.019075708463788033,
+        0.011907476931810379
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 47,
+      "seconds": 2.35,
+      "gap_cm": 37.221,
+      "source_x": 0.07486,
+      "source_y": -0.12063,
+      "source_z": 0.02104,
+      "tcp_x": 0.06772,
+      "tcp_y": -0.12012,
+      "tcp_z": 0.03763,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0067716483026742935,
+        0.015877127647399902,
+        0.08106882125139236
+      ],
+      "gripper_command": -0.8942148685455322,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 50,
+      "seconds": 2.5,
+      "gap_cm": 37.0154,
+      "source_x": 0.07346,
+      "source_y": -0.11878,
+      "source_z": 0.02731,
+      "tcp_x": 0.06635,
+      "tcp_y": -0.11826,
+      "tcp_z": 0.04391,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.01177634671330452,
+        8.870934834703803e-06,
+        0.06756362318992615
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 55,
+      "seconds": 2.75,
+      "gap_cm": 37.0496,
+      "source_x": 0.07027,
+      "source_y": -0.11964,
+      "source_z": 0.04311,
+      "tcp_x": 0.06322,
+      "tcp_y": -0.11914,
+      "tcp_z": 0.05974,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0019411769462749362,
+        -0.017068006098270416,
+        0.13398900628089905
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 57,
+      "seconds": 2.85,
+      "gap_cm": 37.0989,
+      "source_x": 0.06969,
+      "source_y": -0.12023,
+      "source_z": 0.05368,
+      "tcp_x": 0.06268,
+      "tcp_y": -0.11974,
+      "tcp_z": 0.07032,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.000290257012238726,
+        0.004928295034915209,
+        0.17481790482997894
+      ],
+      "gripper_command": -0.9020996689796448,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 58,
+      "seconds": 2.9,
+      "gap_cm": 37.0719,
+      "source_x": 0.0696,
+      "source_y": -0.11997,
+      "source_z": 0.06025,
+      "tcp_x": 0.0626,
+      "tcp_y": -0.11949,
+      "tcp_z": 0.07689,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.00012339939712546766,
+        -0.003426664276048541,
+        0.187262162566185
+      ],
+      "gripper_command": -0.9955422282218933,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 60,
+      "seconds": 3.0,
+      "gap_cm": 37.0971,
+      "source_x": 0.06944,
+      "source_y": -0.12025,
+      "source_z": 0.0745,
+      "tcp_x": 0.06246,
+      "tcp_y": -0.11977,
+      "tcp_z": 0.09116,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.0011206535855308175,
+        -0.01547892577946186,
+        0.18139183521270752
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 64,
+      "seconds": 3.2,
+      "gap_cm": 37.4422,
+      "source_x": 0.06997,
+      "source_y": -0.12366,
+      "source_z": 0.09857,
+      "tcp_x": 0.06294,
+      "tcp_y": -0.12318,
+      "tcp_z": 0.11521,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.03304858133196831,
+        -0.11193440854549408,
+        0.10394589602947235
+      ],
+      "gripper_command": -0.7187350392341614,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 65,
+      "seconds": 3.25,
+      "gap_cm": 37.7148,
+      "source_x": 0.07163,
+      "source_y": -0.12616,
+      "source_z": 0.10276,
+      "tcp_x": 0.0646,
+      "tcp_y": -0.12577,
+      "tcp_z": 0.11938,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.024322079494595528,
+        -0.09720808267593384,
+        0.07612507790327072
+      ],
+      "gripper_command": -0.7186965942382812,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 67,
+      "seconds": 3.35,
+      "gap_cm": 38.4669,
+      "source_x": 0.07387,
+      "source_y": -0.13342,
+      "source_z": 0.10869,
+      "tcp_x": 0.06682,
+      "tcp_y": -0.13301,
+      "tcp_z": 0.12531,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.018433822318911552,
+        -0.05693628638982773,
+        0.043389707803726196
+      ],
+      "gripper_command": -0.915775716304779,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 70,
+      "seconds": 3.5,
+      "gap_cm": 38.984,
+      "source_x": 0.07565,
+      "source_y": -0.13837,
+      "source_z": 0.11213,
+      "tcp_x": 0.06859,
+      "tcp_y": -0.13787,
+      "tcp_z": 0.12875,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0033993544057011604,
+        0.023815548047423363,
+        -0.021315570920705795
+      ],
+      "gripper_command": -0.9074771404266357,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 75,
+      "seconds": 3.75,
+      "gap_cm": 39.8735,
+      "source_x": 0.08094,
+      "source_y": -0.1465,
+      "source_z": 0.11516,
+      "tcp_x": 0.07391,
+      "tcp_y": -0.1461,
+      "tcp_z": 0.13179,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.03482818230986595,
+        -0.06979898363351822,
+        0.0373510867357254
+      ],
+      "gripper_command": -0.9877533316612244,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 80,
+      "seconds": 4.0,
+      "gap_cm": 40.0407,
+      "source_x": 0.08393,
+      "source_y": -0.14767,
+      "source_z": 0.11626,
+      "tcp_x": 0.07689,
+      "tcp_y": -0.14721,
+      "tcp_z": 0.13287,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.06547022610902786,
+        -0.18522976338863373,
+        0.062312737107276917
+      ],
+      "gripper_command": -0.8298618197441101,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 85,
+      "seconds": 4.25,
+      "gap_cm": 42.0723,
+      "source_x": 0.09474,
+      "source_y": -0.1663,
+      "source_z": 0.1232,
+      "tcp_x": 0.08776,
+      "tcp_y": -0.16584,
+      "tcp_z": 0.13987,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.02993745170533657,
+        0.023865826427936554,
+        0.01743156462907791
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 88,
+      "seconds": 4.4,
+      "gap_cm": 41.6187,
+      "source_x": 0.09561,
+      "source_y": -0.1615,
+      "source_z": 0.12287,
+      "tcp_x": 0.08862,
+      "tcp_y": -0.16105,
+      "tcp_z": 0.1395,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.07817675918340683,
+        -0.21466490626335144,
+        0.05289076268672943
+      ],
+      "gripper_command": -0.8865928053855896,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 89,
+      "seconds": 4.45,
+      "gap_cm": 41.786,
+      "source_x": 0.09984,
+      "source_y": -0.16233,
+      "source_z": 0.12375,
+      "tcp_x": 0.09287,
+      "tcp_y": -0.16195,
+      "tcp_z": 0.14041,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.07491961866617203,
+        -0.1930733621120453,
+        0.04655677080154419
+      ],
+      "gripper_command": -0.7439637184143066,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 90,
+      "seconds": 4.5,
+      "gap_cm": 42.4639,
+      "source_x": 0.10316,
+      "source_y": -0.16855,
+      "source_z": 0.12537,
+      "tcp_x": 0.0962,
+      "tcp_y": -0.16822,
+      "tcp_z": 0.14202,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.06710873544216156,
+        -0.15789785981178284,
+        0.04706956818699837
+      ],
+      "gripper_command": -0.8709477186203003,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 95,
+      "seconds": 4.75,
+      "gap_cm": 44.0492,
+      "source_x": 0.11071,
+      "source_y": -0.18311,
+      "source_z": 0.13185,
+      "tcp_x": 0.10377,
+      "tcp_y": -0.18264,
+      "tcp_z": 0.14853,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.006404517684131861,
+        0.16841281950473785,
+        -0.014058965258300304
+      ],
+      "gripper_command": -0.6542697548866272,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 96,
+      "seconds": 4.8,
+      "gap_cm": 43.6014,
+      "source_x": 0.11004,
+      "source_y": -0.17867,
+      "source_z": 0.13134,
+      "tcp_x": 0.1031,
+      "tcp_y": -0.17823,
+      "tcp_z": 0.148,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.0998711884021759,
+        -0.24151422083377838,
+        0.053541652858257294
+      ],
+      "gripper_command": -0.9512364864349365,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 100,
+      "seconds": 5.0,
+      "gap_cm": 46.1182,
+      "source_x": 0.12645,
+      "source_y": -0.2006,
+      "source_z": 0.13902,
+      "tcp_x": 0.11955,
+      "tcp_y": -0.2002,
+      "tcp_z": 0.15572,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.07176332175731659,
+        -0.04693789780139923,
+        0.07683438807725906
+      ],
+      "gripper_command": -0.9918989539146423,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 101,
+      "seconds": 5.05,
+      "gap_cm": 46.5283,
+      "source_x": 0.12865,
+      "source_y": -0.20427,
+      "source_z": 0.14144,
+      "tcp_x": 0.12177,
+      "tcp_y": -0.20385,
+      "tcp_z": 0.15814,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.04548153653740883,
+        0.013109315186738968,
+        0.05503324046730995
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 105,
+      "seconds": 5.25,
+      "gap_cm": 46.4543,
+      "source_x": 0.13799,
+      "source_y": -0.201,
+      "source_z": 0.14807,
+      "tcp_x": 0.13109,
+      "tcp_y": -0.20064,
+      "tcp_z": 0.16477,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.13665251433849335,
+        -0.2700969874858856,
+        0.08528739213943481
+      ],
+      "gripper_command": -0.9609742760658264,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 110,
+      "seconds": 5.5,
+      "gap_cm": 50.3034,
+      "source_x": 0.16069,
+      "source_y": -0.23445,
+      "source_z": 0.16666,
+      "tcp_x": 0.15384,
+      "tcp_y": -0.23406,
+      "tcp_z": 0.18338,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.03779510781168938,
+        0.08014410734176636,
+        0.054355837404727936
+      ],
+      "gripper_command": -0.7317554354667664,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 115,
+      "seconds": 5.75,
+      "gap_cm": 49.385,
+      "source_x": 0.16197,
+      "source_y": -0.22443,
+      "source_z": 0.1694,
+      "tcp_x": 0.15514,
+      "tcp_y": -0.22403,
+      "tcp_z": 0.18612,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.1525782346725464,
+        -0.19798237085342407,
+        0.21800479292869568
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 116,
+      "seconds": 5.8,
+      "gap_cm": 49.3755,
+      "source_x": 0.16191,
+      "source_y": -0.22435,
+      "source_z": 0.16917,
+      "tcp_x": 0.15508,
+      "tcp_y": -0.22395,
+      "tcp_z": 0.18589,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.13859233260154724,
+        -0.11698514223098755,
+        0.22499094903469086
+      ],
+      "gripper_command": -0.8770089149475098,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 120,
+      "seconds": 6.0,
+      "gap_cm": 48.8618,
+      "source_x": 0.16203,
+      "source_y": -0.21892,
+      "source_z": 0.17199,
+      "tcp_x": 0.15529,
+      "tcp_y": -0.21864,
+      "tcp_z": 0.18871,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.18133102357387543,
+        -0.3720585107803345,
+        0.1600014716386795
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 130,
+      "seconds": 6.5,
+      "gap_cm": 47.6679,
+      "source_x": 0.16532,
+      "source_y": -0.20527,
+      "source_z": 0.17897,
+      "tcp_x": 0.15858,
+      "tcp_y": -0.20492,
+      "tcp_z": 0.19573,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.1723896712064743,
+        -0.29760581254959106,
+        0.25975799560546875
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 135,
+      "seconds": 6.75,
+      "gap_cm": 47.5694,
+      "source_x": 0.1665,
+      "source_y": -0.20383,
+      "source_z": 0.18097,
+      "tcp_x": 0.15983,
+      "tcp_y": -0.20364,
+      "tcp_z": 0.19773,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.0033860839903354645,
+        0.1856328547000885,
+        0.06393920630216599
+      ],
+      "gripper_command": -0.279430627822876,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 136,
+      "seconds": 6.8,
+      "gap_cm": 47.1255,
+      "source_x": 0.16556,
+      "source_y": -0.19946,
+      "source_z": 0.18222,
+      "tcp_x": 0.15892,
+      "tcp_y": -0.19926,
+      "tcp_z": 0.19898,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.19614571332931519,
+        -0.3924407362937927,
+        0.20594950020313263
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 140,
+      "seconds": 7.0,
+      "gap_cm": 46.7659,
+      "source_x": 0.16708,
+      "source_y": -0.19513,
+      "source_z": 0.18401,
+      "tcp_x": 0.1604,
+      "tcp_y": -0.19482,
+      "tcp_z": 0.2008,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.1585412174463272,
+        -0.12161881476640701,
+        0.29199331998825073
+      ],
+      "gripper_command": -0.9071106314659119,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 150,
+      "seconds": 7.5,
+      "gap_cm": 45.8902,
+      "source_x": 0.16912,
+      "source_y": -0.18511,
+      "source_z": 0.18905,
+      "tcp_x": 0.1625,
+      "tcp_y": -0.18492,
+      "tcp_z": 0.20584,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0626550167798996,
+        0.05224406346678734,
+        0.13996513187885284
+      ],
+      "gripper_command": -0.3417789041996002,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 155,
+      "seconds": 7.75,
+      "gap_cm": 45.1061,
+      "source_x": 0.17194,
+      "source_y": -0.17571,
+      "source_z": 0.19572,
+      "tcp_x": 0.16535,
+      "tcp_y": -0.17545,
+      "tcp_z": 0.21254,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.19014835357666016,
+        -0.2108938992023468,
+        0.36156490445137024
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 156,
+      "seconds": 7.8,
+      "gap_cm": 45.0965,
+      "source_x": 0.17188,
+      "source_y": -0.17563,
+      "source_z": 0.19549,
+      "tcp_x": 0.1653,
+      "tcp_y": -0.17537,
+      "tcp_z": 0.21232,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.17796984314918518,
+        -0.1279710829257965,
+        0.34836143255233765
+      ],
+      "gripper_command": -0.9463415741920471,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 160,
+      "seconds": 8.0,
+      "gap_cm": 44.6767,
+      "source_x": 0.17397,
+      "source_y": -0.17034,
+      "source_z": 0.20049,
+      "tcp_x": 0.16746,
+      "tcp_y": -0.17024,
+      "tcp_z": 0.2173,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.22350122034549713,
+        -0.43802884221076965,
+        0.28501901030540466
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 170,
+      "seconds": 8.5,
+      "gap_cm": 43.6043,
+      "source_x": 0.1752,
+      "source_y": -0.15833,
+      "source_z": 0.20299,
+      "tcp_x": 0.1687,
+      "tcp_y": -0.15811,
+      "tcp_z": 0.21985,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.20835918188095093,
+        -0.32536470890045166,
+        0.4091338813304901
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 175,
+      "seconds": 8.75,
+      "gap_cm": 43.5452,
+      "source_x": 0.17496,
+      "source_y": -0.15779,
+      "source_z": 0.2019,
+      "tcp_x": 0.16849,
+      "tcp_y": -0.15775,
+      "tcp_z": 0.21873,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.00797192007303238,
+        0.1913137137889862,
+        0.06678737699985504
+      ],
+      "gripper_command": -0.09334780275821686,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 176,
+      "seconds": 8.8,
+      "gap_cm": 43.1965,
+      "source_x": 0.17402,
+      "source_y": -0.15441,
+      "source_z": 0.20217,
+      "tcp_x": 0.16761,
+      "tcp_y": -0.15437,
+      "tcp_z": 0.219,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.22538010776042938,
+        -0.4359375536441803,
+        0.2965453267097473
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 180,
+      "seconds": 9.0,
+      "gap_cm": 42.8454,
+      "source_x": 0.17506,
+      "source_y": -0.1502,
+      "source_z": 0.20323,
+      "tcp_x": 0.16862,
+      "tcp_y": -0.15002,
+      "tcp_z": 0.22012,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.19053980708122253,
+        -0.12804311513900757,
+        0.3920806050300598
+      ],
+      "gripper_command": -0.9852809309959412,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 190,
+      "seconds": 9.5,
+      "gap_cm": 42.1003,
+      "source_x": 0.17484,
+      "source_y": -0.14223,
+      "source_z": 0.20335,
+      "tcp_x": 0.16847,
+      "tcp_y": -0.14215,
+      "tcp_z": 0.22024,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0697704404592514,
+        0.051892589777708054,
+        0.16905002295970917
+      ],
+      "gripper_command": -0.35289356112480164,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 195,
+      "seconds": 9.75,
+      "gap_cm": 41.4079,
+      "source_x": 0.17493,
+      "source_y": -0.13468,
+      "source_z": 0.20464,
+      "tcp_x": 0.16859,
+      "tcp_y": -0.13454,
+      "tcp_z": 0.22156,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.2045261263847351,
+        -0.20332346856594086,
+        0.4247664511203766
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 196,
+      "seconds": 9.8,
+      "gap_cm": 41.3995,
+      "source_x": 0.17488,
+      "source_y": -0.13461,
+      "source_z": 0.20441,
+      "tcp_x": 0.16855,
+      "tcp_y": -0.13447,
+      "tcp_z": 0.22133,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.1929245889186859,
+        -0.12439269572496414,
+        0.40049850940704346
+      ],
+      "gripper_command": -0.9985859990119934,
+      "active_action": null
+    },
+    {
+      "method": "no_recovery",
+      "frame": 200,
+      "seconds": 10.0,
+      "gap_cm": 41.0374,
+      "source_x": 0.17395,
+      "source_y": -0.13107,
+      "source_z": 0.20416,
+      "tcp_x": 0.16768,
+      "tcp_y": -0.1311,
+      "tcp_z": 0.22106,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": null,
+      "gripper_command": null,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 0,
+      "seconds": 0.0,
+      "gap_cm": 33.174,
+      "source_x": 0.08227,
+      "source_y": -0.07802,
+      "source_z": 0.02,
+      "tcp_x": 0.0151,
+      "tcp_y": -0.00163,
+      "tcp_z": 0.18668,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.02241658791899681,
+        -0.03964139148592949,
+        -0.052211396396160126
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 20,
+      "seconds": 1.0,
+      "gap_cm": 33.174,
+      "source_x": 0.08227,
+      "source_y": -0.07802,
+      "source_z": 0.02,
+      "tcp_x": 0.06396,
+      "tcp_y": -0.06577,
+      "tcp_z": 0.09493,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.06969667226076126,
+        -0.07538574188947678,
+        -0.13846270740032196
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 22,
+      "seconds": 1.1,
+      "gap_cm": 33.174,
+      "source_x": 0.08227,
+      "source_y": -0.07802,
+      "source_z": 0.02,
+      "tcp_x": 0.06895,
+      "tcp_y": -0.07173,
+      "tcp_z": 0.08397,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.057703711092472076,
+        -0.05489179491996765,
+        -0.11005377024412155
+      ],
+      "gripper_command": 0.9954436421394348,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 23,
+      "seconds": 1.15,
+      "gap_cm": 35.5701,
+      "source_x": 0.07947,
+      "source_y": -0.10303,
+      "source_z": 0.02,
+      "tcp_x": 0.07104,
+      "tcp_y": -0.07413,
+      "tcp_z": 0.07931,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.05145944282412529,
+        -0.04742671921849251,
+        -0.08806588500738144
+      ],
+      "gripper_command": 0.9566109776496887,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 25,
+      "seconds": 1.25,
+      "gap_cm": 38.2779,
+      "source_x": 0.07633,
+      "source_y": -0.1311,
+      "source_z": 0.02,
+      "tcp_x": 0.07217,
+      "tcp_y": -0.08039,
+      "tcp_z": 0.07204,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.021384427323937416,
+        -0.16827991604804993,
+        -0.06793347746133804
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 30,
+      "seconds": 1.5,
+      "gap_cm": 38.5789,
+      "source_x": 0.07598,
+      "source_y": -0.13421,
+      "source_z": 0.02,
+      "tcp_x": 0.06896,
+      "tcp_y": -0.10536,
+      "tcp_z": 0.06145,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0007025230443105102,
+        -0.04476417228579521,
+        -0.01873834617435932
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 35,
+      "seconds": 1.75,
+      "gap_cm": 38.5789,
+      "source_x": 0.07598,
+      "source_y": -0.13421,
+      "source_z": 0.02,
+      "tcp_x": 0.06951,
+      "tcp_y": -0.11711,
+      "tcp_z": 0.04938,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0006195611786097288,
+        -0.042416106909513474,
+        -0.08893588930368423
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 40,
+      "seconds": 2.0,
+      "gap_cm": 38.4782,
+      "source_x": 0.07592,
+      "source_y": -0.1332,
+      "source_z": 0.02,
+      "tcp_x": 0.06849,
+      "tcp_y": -0.12336,
+      "tcp_z": 0.03697,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.01305342186242342,
+        0.03547028824687004,
+        -0.026667393743991852
+      ],
+      "gripper_command": -0.8368025422096252,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 41,
+      "seconds": 2.05,
+      "gap_cm": 37.5529,
+      "source_x": 0.07525,
+      "source_y": -0.12393,
+      "source_z": 0.01999,
+      "tcp_x": 0.06808,
+      "tcp_y": -0.12341,
+      "tcp_z": 0.03639,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.008289900608360767,
+        0.035714101046323776,
+        -0.02757076919078827
+      ],
+      "gripper_command": -0.7222768664360046,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 45,
+      "seconds": 2.25,
+      "gap_cm": 37.354,
+      "source_x": 0.07556,
+      "source_y": -0.12186,
+      "source_z": 0.02001,
+      "tcp_x": 0.06841,
+      "tcp_y": -0.1213,
+      "tcp_z": 0.03659,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.0007510550785809755,
+        0.019075708463788033,
+        0.011907476931810379
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 47,
+      "seconds": 2.35,
+      "gap_cm": 37.221,
+      "source_x": 0.07486,
+      "source_y": -0.12063,
+      "source_z": 0.02104,
+      "tcp_x": 0.06772,
+      "tcp_y": -0.12012,
+      "tcp_z": 0.03763,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0067716483026742935,
+        0.015877127647399902,
+        0.08106882125139236
+      ],
+      "gripper_command": -0.8942148685455322,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 50,
+      "seconds": 2.5,
+      "gap_cm": 37.0154,
+      "source_x": 0.07346,
+      "source_y": -0.11878,
+      "source_z": 0.02731,
+      "tcp_x": 0.06635,
+      "tcp_y": -0.11826,
+      "tcp_z": 0.04391,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.01177634671330452,
+        8.870934834703803e-06,
+        0.06756362318992615
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 55,
+      "seconds": 2.75,
+      "gap_cm": 37.0496,
+      "source_x": 0.07027,
+      "source_y": -0.11964,
+      "source_z": 0.04311,
+      "tcp_x": 0.06322,
+      "tcp_y": -0.11914,
+      "tcp_z": 0.05974,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0019411769462749362,
+        -0.017068006098270416,
+        0.13398900628089905
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 57,
+      "seconds": 2.85,
+      "gap_cm": 37.0989,
+      "source_x": 0.06969,
+      "source_y": -0.12023,
+      "source_z": 0.05368,
+      "tcp_x": 0.06268,
+      "tcp_y": -0.11974,
+      "tcp_z": 0.07032,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.000290257012238726,
+        0.004928295034915209,
+        0.17481790482997894
+      ],
+      "gripper_command": -0.9020996689796448,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 58,
+      "seconds": 2.9,
+      "gap_cm": 37.0719,
+      "source_x": 0.0696,
+      "source_y": -0.11997,
+      "source_z": 0.06025,
+      "tcp_x": 0.0626,
+      "tcp_y": -0.11949,
+      "tcp_z": 0.07689,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.00012339939712546766,
+        -0.003426664276048541,
+        0.187262162566185
+      ],
+      "gripper_command": -0.9955422282218933,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 60,
+      "seconds": 3.0,
+      "gap_cm": 37.0971,
+      "source_x": 0.06944,
+      "source_y": -0.12025,
+      "source_z": 0.0745,
+      "tcp_x": 0.06246,
+      "tcp_y": -0.11977,
+      "tcp_z": 0.09116,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.0011206535855308175,
+        -0.01547892577946186,
+        0.18139183521270752
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 64,
+      "seconds": 3.2,
+      "gap_cm": 37.4422,
+      "source_x": 0.06997,
+      "source_y": -0.12366,
+      "source_z": 0.09857,
+      "tcp_x": 0.06294,
+      "tcp_y": -0.12318,
+      "tcp_z": 0.11521,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.03304858133196831,
+        -0.11193440854549408,
+        0.10394589602947235
+      ],
+      "gripper_command": -0.7187350392341614,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 65,
+      "seconds": 3.25,
+      "gap_cm": 37.7148,
+      "source_x": 0.07163,
+      "source_y": -0.12616,
+      "source_z": 0.10276,
+      "tcp_x": 0.0646,
+      "tcp_y": -0.12577,
+      "tcp_z": 0.11938,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.024322079494595528,
+        -0.09720808267593384,
+        0.07612507790327072
+      ],
+      "gripper_command": -0.7186965942382812,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 67,
+      "seconds": 3.35,
+      "gap_cm": 38.4669,
+      "source_x": 0.07387,
+      "source_y": -0.13342,
+      "source_z": 0.10869,
+      "tcp_x": 0.06682,
+      "tcp_y": -0.13301,
+      "tcp_z": 0.12531,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.018433822318911552,
+        -0.05693628638982773,
+        0.043389707803726196
+      ],
+      "gripper_command": -0.915775716304779,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 70,
+      "seconds": 3.5,
+      "gap_cm": 38.984,
+      "source_x": 0.07565,
+      "source_y": -0.13837,
+      "source_z": 0.11213,
+      "tcp_x": 0.06859,
+      "tcp_y": -0.13787,
+      "tcp_z": 0.12875,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0033993544057011604,
+        0.023815548047423363,
+        -0.021315570920705795
+      ],
+      "gripper_command": -0.9074771404266357,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 75,
+      "seconds": 3.75,
+      "gap_cm": 39.8735,
+      "source_x": 0.08094,
+      "source_y": -0.1465,
+      "source_z": 0.11516,
+      "tcp_x": 0.07391,
+      "tcp_y": -0.1461,
+      "tcp_z": 0.13179,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.03482818230986595,
+        -0.06979898363351822,
+        0.0373510867357254
+      ],
+      "gripper_command": -0.9877533316612244,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 80,
+      "seconds": 4.0,
+      "gap_cm": 40.0407,
+      "source_x": 0.08393,
+      "source_y": -0.14767,
+      "source_z": 0.11626,
+      "tcp_x": 0.07689,
+      "tcp_y": -0.14721,
+      "tcp_z": 0.13287,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.06547022610902786,
+        -0.18522976338863373,
+        0.062312737107276917
+      ],
+      "gripper_command": -0.8298618197441101,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 85,
+      "seconds": 4.25,
+      "gap_cm": 42.0723,
+      "source_x": 0.09474,
+      "source_y": -0.1663,
+      "source_z": 0.1232,
+      "tcp_x": 0.08776,
+      "tcp_y": -0.16584,
+      "tcp_z": 0.13987,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.02993745170533657,
+        0.023865826427936554,
+        0.01743156462907791
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 88,
+      "seconds": 4.4,
+      "gap_cm": 41.6187,
+      "source_x": 0.09561,
+      "source_y": -0.1615,
+      "source_z": 0.12287,
+      "tcp_x": 0.08862,
+      "tcp_y": -0.16105,
+      "tcp_z": 0.1395,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.07817675918340683,
+        -0.21466490626335144,
+        0.05289076268672943
+      ],
+      "gripper_command": -0.8865928053855896,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 89,
+      "seconds": 4.45,
+      "gap_cm": 41.786,
+      "source_x": 0.09984,
+      "source_y": -0.16233,
+      "source_z": 0.12375,
+      "tcp_x": 0.09287,
+      "tcp_y": -0.16195,
+      "tcp_z": 0.14041,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.07491961866617203,
+        -0.1930733621120453,
+        0.04655677080154419
+      ],
+      "gripper_command": -0.7439637184143066,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 90,
+      "seconds": 4.5,
+      "gap_cm": 42.4639,
+      "source_x": 0.10316,
+      "source_y": -0.16855,
+      "source_z": 0.12537,
+      "tcp_x": 0.0962,
+      "tcp_y": -0.16822,
+      "tcp_z": 0.14202,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.06710873544216156,
+        -0.15789785981178284,
+        0.04706956818699837
+      ],
+      "gripper_command": -0.8709477186203003,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 95,
+      "seconds": 4.75,
+      "gap_cm": 44.0492,
+      "source_x": 0.11071,
+      "source_y": -0.18311,
+      "source_z": 0.13185,
+      "tcp_x": 0.10377,
+      "tcp_y": -0.18264,
+      "tcp_z": 0.14853,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.006404517684131861,
+        0.16841281950473785,
+        -0.014058965258300304
+      ],
+      "gripper_command": -0.6542697548866272,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 96,
+      "seconds": 4.8,
+      "gap_cm": 43.6014,
+      "source_x": 0.11004,
+      "source_y": -0.17867,
+      "source_z": 0.13134,
+      "tcp_x": 0.1031,
+      "tcp_y": -0.17823,
+      "tcp_z": 0.148,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.0998711884021759,
+        -0.24151422083377838,
+        0.053541652858257294
+      ],
+      "gripper_command": -0.9512364864349365,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 100,
+      "seconds": 5.0,
+      "gap_cm": 46.1182,
+      "source_x": 0.12645,
+      "source_y": -0.2006,
+      "source_z": 0.13902,
+      "tcp_x": 0.11955,
+      "tcp_y": -0.2002,
+      "tcp_z": 0.15572,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.07176332175731659,
+        -0.04693789780139923,
+        0.07683438807725906
+      ],
+      "gripper_command": -0.9918989539146423,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 101,
+      "seconds": 5.05,
+      "gap_cm": 46.5283,
+      "source_x": 0.12865,
+      "source_y": -0.20427,
+      "source_z": 0.14144,
+      "tcp_x": 0.12177,
+      "tcp_y": -0.20385,
+      "tcp_z": 0.15814,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.04548153653740883,
+        0.013109315186738968,
+        0.05503324046730995
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 105,
+      "seconds": 5.25,
+      "gap_cm": 46.4543,
+      "source_x": 0.13799,
+      "source_y": -0.201,
+      "source_z": 0.14807,
+      "tcp_x": 0.13109,
+      "tcp_y": -0.20064,
+      "tcp_z": 0.16477,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.13665251433849335,
+        -0.2700969874858856,
+        0.08528739213943481
+      ],
+      "gripper_command": -0.9609742760658264,
+      "active_action": "continue"
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 110,
+      "seconds": 5.5,
+      "gap_cm": 50.3034,
+      "source_x": 0.16069,
+      "source_y": -0.23445,
+      "source_z": 0.16666,
+      "tcp_x": 0.15384,
+      "tcp_y": -0.23406,
+      "tcp_z": 0.18338,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.03779510781168938,
+        0.08014410734176636,
+        0.054355837404727936
+      ],
+      "gripper_command": -0.7317554354667664,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 115,
+      "seconds": 5.75,
+      "gap_cm": 49.385,
+      "source_x": 0.16197,
+      "source_y": -0.22443,
+      "source_z": 0.1694,
+      "tcp_x": 0.15514,
+      "tcp_y": -0.22403,
+      "tcp_z": 0.18612,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.1525782346725464,
+        -0.19798237085342407,
+        0.21800479292869568
+      ],
+      "gripper_command": -1.0,
+      "active_action": "continue"
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 116,
+      "seconds": 5.8,
+      "gap_cm": 49.3755,
+      "source_x": 0.16191,
+      "source_y": -0.22435,
+      "source_z": 0.16917,
+      "tcp_x": 0.15508,
+      "tcp_y": -0.22395,
+      "tcp_z": 0.18589,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.13859233260154724,
+        -0.11698514223098755,
+        0.22499094903469086
+      ],
+      "gripper_command": -0.8770089149475098,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 120,
+      "seconds": 6.0,
+      "gap_cm": 48.8618,
+      "source_x": 0.16203,
+      "source_y": -0.21892,
+      "source_z": 0.17199,
+      "tcp_x": 0.15529,
+      "tcp_y": -0.21864,
+      "tcp_z": 0.18871,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.18133102357387543,
+        -0.3720585107803345,
+        0.1600014716386795
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 130,
+      "seconds": 6.5,
+      "gap_cm": 47.6679,
+      "source_x": 0.16532,
+      "source_y": -0.20527,
+      "source_z": 0.17897,
+      "tcp_x": 0.15858,
+      "tcp_y": -0.20492,
+      "tcp_z": 0.19573,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.1723896712064743,
+        -0.29760581254959106,
+        0.25975799560546875
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 135,
+      "seconds": 6.75,
+      "gap_cm": 47.5694,
+      "source_x": 0.1665,
+      "source_y": -0.20383,
+      "source_z": 0.18097,
+      "tcp_x": 0.15983,
+      "tcp_y": -0.20364,
+      "tcp_z": 0.19773,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.0033860839903354645,
+        0.1856328547000885,
+        0.06393920630216599
+      ],
+      "gripper_command": -0.279430627822876,
+      "active_action": "continue"
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 136,
+      "seconds": 6.8,
+      "gap_cm": 47.1255,
+      "source_x": 0.16556,
+      "source_y": -0.19946,
+      "source_z": 0.18222,
+      "tcp_x": 0.15892,
+      "tcp_y": -0.19926,
+      "tcp_z": 0.19898,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.19614571332931519,
+        -0.3924407362937927,
+        0.20594950020313263
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 140,
+      "seconds": 7.0,
+      "gap_cm": 46.7659,
+      "source_x": 0.16708,
+      "source_y": -0.19513,
+      "source_z": 0.18401,
+      "tcp_x": 0.1604,
+      "tcp_y": -0.19482,
+      "tcp_z": 0.2008,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.1585412174463272,
+        -0.12161881476640701,
+        0.29199331998825073
+      ],
+      "gripper_command": -0.9071106314659119,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 150,
+      "seconds": 7.5,
+      "gap_cm": 45.8902,
+      "source_x": 0.16912,
+      "source_y": -0.18511,
+      "source_z": 0.18905,
+      "tcp_x": 0.1625,
+      "tcp_y": -0.18492,
+      "tcp_z": 0.20584,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0626550167798996,
+        0.05224406346678734,
+        0.13996513187885284
+      ],
+      "gripper_command": -0.3417789041996002,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 155,
+      "seconds": 7.75,
+      "gap_cm": 45.1061,
+      "source_x": 0.17194,
+      "source_y": -0.17571,
+      "source_z": 0.19572,
+      "tcp_x": 0.16535,
+      "tcp_y": -0.17545,
+      "tcp_z": 0.21254,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.19014835357666016,
+        -0.2108938992023468,
+        0.36156490445137024
+      ],
+      "gripper_command": -1.0,
+      "active_action": "continue"
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 156,
+      "seconds": 7.8,
+      "gap_cm": 45.0965,
+      "source_x": 0.17188,
+      "source_y": -0.17563,
+      "source_z": 0.19549,
+      "tcp_x": 0.1653,
+      "tcp_y": -0.17537,
+      "tcp_z": 0.21232,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.17796984314918518,
+        -0.1279710829257965,
+        0.34836143255233765
+      ],
+      "gripper_command": -0.9463415741920471,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 160,
+      "seconds": 8.0,
+      "gap_cm": 44.6767,
+      "source_x": 0.17397,
+      "source_y": -0.17034,
+      "source_z": 0.20049,
+      "tcp_x": 0.16746,
+      "tcp_y": -0.17024,
+      "tcp_z": 0.2173,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.22350122034549713,
+        -0.43802884221076965,
+        0.28501901030540466
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 170,
+      "seconds": 8.5,
+      "gap_cm": 43.6043,
+      "source_x": 0.1752,
+      "source_y": -0.15833,
+      "source_z": 0.20299,
+      "tcp_x": 0.1687,
+      "tcp_y": -0.15811,
+      "tcp_z": 0.21985,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.20835918188095093,
+        -0.32536470890045166,
+        0.4091338813304901
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 175,
+      "seconds": 8.75,
+      "gap_cm": 43.5452,
+      "source_x": 0.17496,
+      "source_y": -0.15779,
+      "source_z": 0.2019,
+      "tcp_x": 0.16849,
+      "tcp_y": -0.15775,
+      "tcp_z": 0.21873,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.00797192007303238,
+        0.1913137137889862,
+        0.06678737699985504
+      ],
+      "gripper_command": -0.09334780275821686,
+      "active_action": "continue"
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 176,
+      "seconds": 8.8,
+      "gap_cm": 43.1965,
+      "source_x": 0.17402,
+      "source_y": -0.15441,
+      "source_z": 0.20217,
+      "tcp_x": 0.16761,
+      "tcp_y": -0.15437,
+      "tcp_z": 0.219,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.22538010776042938,
+        -0.4359375536441803,
+        0.2965453267097473
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 180,
+      "seconds": 9.0,
+      "gap_cm": 42.8454,
+      "source_x": 0.17506,
+      "source_y": -0.1502,
+      "source_z": 0.20323,
+      "tcp_x": 0.16862,
+      "tcp_y": -0.15002,
+      "tcp_z": 0.22012,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.19053980708122253,
+        -0.12804311513900757,
+        0.3920806050300598
+      ],
+      "gripper_command": -0.9852809309959412,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 190,
+      "seconds": 9.5,
+      "gap_cm": 42.1003,
+      "source_x": 0.17484,
+      "source_y": -0.14223,
+      "source_z": 0.20335,
+      "tcp_x": 0.16847,
+      "tcp_y": -0.14215,
+      "tcp_z": 0.22024,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0697704404592514,
+        0.051892589777708054,
+        0.16905002295970917
+      ],
+      "gripper_command": -0.35289356112480164,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 195,
+      "seconds": 9.75,
+      "gap_cm": 41.4079,
+      "source_x": 0.17493,
+      "source_y": -0.13468,
+      "source_z": 0.20464,
+      "tcp_x": 0.16859,
+      "tcp_y": -0.13454,
+      "tcp_z": 0.22156,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.2045261263847351,
+        -0.20332346856594086,
+        0.4247664511203766
+      ],
+      "gripper_command": -1.0,
+      "active_action": "continue"
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 196,
+      "seconds": 9.8,
+      "gap_cm": 41.3995,
+      "source_x": 0.17488,
+      "source_y": -0.13461,
+      "source_z": 0.20441,
+      "tcp_x": 0.16855,
+      "tcp_y": -0.13447,
+      "tcp_z": 0.22133,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        0.1929245889186859,
+        -0.12439269572496414,
+        0.40049850940704346
+      ],
+      "gripper_command": -0.9985859990119934,
+      "active_action": null
+    },
+    {
+      "method": "fixed_retry",
+      "frame": 200,
+      "seconds": 10.0,
+      "gap_cm": 41.0374,
+      "source_x": 0.17395,
+      "source_y": -0.13107,
+      "source_z": 0.20416,
+      "tcp_x": 0.16768,
+      "tcp_y": -0.1311,
+      "tcp_z": 0.22106,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": null,
+      "gripper_command": null,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 0,
+      "seconds": 0.0,
+      "gap_cm": 33.174,
+      "source_x": 0.08227,
+      "source_y": -0.07802,
+      "source_z": 0.02,
+      "tcp_x": 0.0151,
+      "tcp_y": -0.00163,
+      "tcp_z": 0.18668,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.02241658791899681,
+        -0.03964139148592949,
+        -0.052211396396160126
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 20,
+      "seconds": 1.0,
+      "gap_cm": 33.174,
+      "source_x": 0.08227,
+      "source_y": -0.07802,
+      "source_z": 0.02,
+      "tcp_x": 0.06396,
+      "tcp_y": -0.06577,
+      "tcp_z": 0.09493,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.06969667226076126,
+        -0.07538574188947678,
+        -0.13846270740032196
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 22,
+      "seconds": 1.1,
+      "gap_cm": 33.174,
+      "source_x": 0.08227,
+      "source_y": -0.07802,
+      "source_z": 0.02,
+      "tcp_x": 0.06895,
+      "tcp_y": -0.07173,
+      "tcp_z": 0.08397,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.057703711092472076,
+        -0.05489179491996765,
+        -0.11005377024412155
+      ],
+      "gripper_command": 0.9954436421394348,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 23,
+      "seconds": 1.15,
+      "gap_cm": 35.5701,
+      "source_x": 0.07947,
+      "source_y": -0.10303,
+      "source_z": 0.02,
+      "tcp_x": 0.07104,
+      "tcp_y": -0.07413,
+      "tcp_z": 0.07931,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.05145944282412529,
+        -0.04742671921849251,
+        -0.08806588500738144
+      ],
+      "gripper_command": 0.9566109776496887,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 25,
+      "seconds": 1.25,
+      "gap_cm": 38.2779,
+      "source_x": 0.07633,
+      "source_y": -0.1311,
+      "source_z": 0.02,
+      "tcp_x": 0.07217,
+      "tcp_y": -0.08039,
+      "tcp_z": 0.07204,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.021384427323937416,
+        -0.16827991604804993,
+        -0.06793347746133804
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 30,
+      "seconds": 1.5,
+      "gap_cm": 38.5789,
+      "source_x": 0.07598,
+      "source_y": -0.13421,
+      "source_z": 0.02,
+      "tcp_x": 0.06896,
+      "tcp_y": -0.10536,
+      "tcp_z": 0.06145,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0007025230443105102,
+        -0.04476417228579521,
+        -0.01873834617435932
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 35,
+      "seconds": 1.75,
+      "gap_cm": 38.5789,
+      "source_x": 0.07598,
+      "source_y": -0.13421,
+      "source_z": 0.02,
+      "tcp_x": 0.06951,
+      "tcp_y": -0.11711,
+      "tcp_z": 0.04938,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0006195611786097288,
+        -0.042416106909513474,
+        -0.08893588930368423
+      ],
+      "gripper_command": 1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 40,
+      "seconds": 2.0,
+      "gap_cm": 38.4782,
+      "source_x": 0.07592,
+      "source_y": -0.1332,
+      "source_z": 0.02,
+      "tcp_x": 0.06849,
+      "tcp_y": -0.12336,
+      "tcp_z": 0.03697,
+      "grasped": false,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.01305342186242342,
+        0.03547028824687004,
+        -0.026667393743991852
+      ],
+      "gripper_command": -0.8368025422096252,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 41,
+      "seconds": 2.05,
+      "gap_cm": 37.5529,
+      "source_x": 0.07525,
+      "source_y": -0.12393,
+      "source_z": 0.01999,
+      "tcp_x": 0.06808,
+      "tcp_y": -0.12341,
+      "tcp_z": 0.03639,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.008289900608360767,
+        0.035714101046323776,
+        -0.02757076919078827
+      ],
+      "gripper_command": -0.7222768664360046,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 45,
+      "seconds": 2.25,
+      "gap_cm": 37.354,
+      "source_x": 0.07556,
+      "source_y": -0.12186,
+      "source_z": 0.02001,
+      "tcp_x": 0.06841,
+      "tcp_y": -0.1213,
+      "tcp_z": 0.03659,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.0007510550785809755,
+        0.019075708463788033,
+        0.011907476931810379
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 47,
+      "seconds": 2.35,
+      "gap_cm": 37.221,
+      "source_x": 0.07486,
+      "source_y": -0.12063,
+      "source_z": 0.02104,
+      "tcp_x": 0.06772,
+      "tcp_y": -0.12012,
+      "tcp_z": 0.03763,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0067716483026742935,
+        0.015877127647399902,
+        0.08106882125139236
+      ],
+      "gripper_command": -0.8942148685455322,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 50,
+      "seconds": 2.5,
+      "gap_cm": 37.0154,
+      "source_x": 0.07346,
+      "source_y": -0.11878,
+      "source_z": 0.02731,
+      "tcp_x": 0.06635,
+      "tcp_y": -0.11826,
+      "tcp_z": 0.04391,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.01177634671330452,
+        8.870934834703803e-06,
+        0.06756362318992615
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 55,
+      "seconds": 2.75,
+      "gap_cm": 37.0496,
+      "source_x": 0.07027,
+      "source_y": -0.11964,
+      "source_z": 0.04311,
+      "tcp_x": 0.06322,
+      "tcp_y": -0.11914,
+      "tcp_z": 0.05974,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0019411769462749362,
+        -0.017068006098270416,
+        0.13398900628089905
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 57,
+      "seconds": 2.85,
+      "gap_cm": 37.0989,
+      "source_x": 0.06969,
+      "source_y": -0.12023,
+      "source_z": 0.05368,
+      "tcp_x": 0.06268,
+      "tcp_y": -0.11974,
+      "tcp_z": 0.07032,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.000290257012238726,
+        0.004928295034915209,
+        0.17481790482997894
+      ],
+      "gripper_command": -0.9020996689796448,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 58,
+      "seconds": 2.9,
+      "gap_cm": 37.0719,
+      "source_x": 0.0696,
+      "source_y": -0.11997,
+      "source_z": 0.06025,
+      "tcp_x": 0.0626,
+      "tcp_y": -0.11949,
+      "tcp_z": 0.07689,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.00012339939712546766,
+        -0.003426664276048541,
+        0.187262162566185
+      ],
+      "gripper_command": -0.9955422282218933,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 60,
+      "seconds": 3.0,
+      "gap_cm": 37.0971,
+      "source_x": 0.06944,
+      "source_y": -0.12025,
+      "source_z": 0.0745,
+      "tcp_x": 0.06246,
+      "tcp_y": -0.11977,
+      "tcp_z": 0.09116,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.0011206535855308175,
+        -0.01547892577946186,
+        0.18139183521270752
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 64,
+      "seconds": 3.2,
+      "gap_cm": 37.4422,
+      "source_x": 0.06997,
+      "source_y": -0.12366,
+      "source_z": 0.09857,
+      "tcp_x": 0.06294,
+      "tcp_y": -0.12318,
+      "tcp_z": 0.11521,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0,
+        0.0,
+        0.1714206486940384
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 65,
+      "seconds": 3.25,
+      "gap_cm": 37.4812,
+      "source_x": 0.06928,
+      "source_y": -0.12416,
+      "source_z": 0.10396,
+      "tcp_x": 0.06229,
+      "tcp_y": -0.12367,
+      "tcp_z": 0.12061,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0,
+        0.0,
+        0.12834115326404572
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 67,
+      "seconds": 3.35,
+      "gap_cm": 37.5184,
+      "source_x": 0.06998,
+      "source_y": -0.12443,
+      "source_z": 0.1137,
+      "tcp_x": 0.06295,
+      "tcp_y": -0.12393,
+      "tcp_z": 0.13033,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.07147577404975891,
+        0.4644662141799927,
+        0.007897257804870605
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 70,
+      "seconds": 3.5,
+      "gap_cm": 33.215,
+      "source_x": 0.06176,
+      "source_y": -0.08215,
+      "source_z": 0.11565,
+      "tcp_x": 0.05472,
+      "tcp_y": -0.08147,
+      "tcp_z": 0.13228,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.06911024451255798,
+        0.46485042572021484,
+        0.006149768829345703
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 75,
+      "seconds": 3.75,
+      "gap_cm": 23.8319,
+      "source_x": 0.04966,
+      "source_y": 0.01092,
+      "source_z": 0.11642,
+      "tcp_x": 0.04264,
+      "tcp_y": 0.01158,
+      "tcp_z": 0.13305,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.072459876537323,
+        0.46432703733444214,
+        0.007066488265991211
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 80,
+      "seconds": 4.0,
+      "gap_cm": 14.4586,
+      "source_x": 0.03662,
+      "source_y": 0.10376,
+      "source_z": 0.11734,
+      "tcp_x": 0.02962,
+      "tcp_y": 0.10439,
+      "tcp_z": 0.13399,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.07703365385532379,
+        0.4635637402534485,
+        0.008632898330688477
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 85,
+      "seconds": 4.25,
+      "gap_cm": 5.1206,
+      "source_x": 0.02235,
+      "source_y": 0.19606,
+      "source_z": 0.11865,
+      "tcp_x": 0.01537,
+      "tcp_y": 0.19666,
+      "tcp_z": 0.1353,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.07549293339252472,
+        0.40267109870910645,
+        0.010836124420166016
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 88,
+      "seconds": 4.4,
+      "gap_cm": 1.009,
+      "source_x": 0.01392,
+      "source_y": 0.23635,
+      "source_z": 0.1193,
+      "tcp_x": 0.00695,
+      "tcp_y": 0.23684,
+      "tcp_z": 0.13597,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": true,
+      "command_xyz": [
+        -0.008007608354091644,
+        0.08030819892883301,
+        0.005560755729675293
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 89,
+      "seconds": 4.45,
+      "gap_cm": 0.4597,
+      "source_x": 0.01266,
+      "source_y": 0.2418,
+      "source_z": 0.11939,
+      "tcp_x": 0.00571,
+      "tcp_y": 0.24225,
+      "tcp_z": 0.13606,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0020072609186172485,
+        0.036754488945007324,
+        -0.15999996662139893
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 90,
+      "seconds": 4.5,
+      "gap_cm": 0.129,
+      "source_x": 0.01361,
+      "source_y": 0.2453,
+      "source_z": 0.11613,
+      "tcp_x": 0.00657,
+      "tcp_y": 0.24569,
+      "tcp_z": 0.13277,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        -0.005584463477134705,
+        0.008750677108764648,
+        -0.15999996662139893
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 95,
+      "seconds": 4.75,
+      "gap_cm": 0.0283,
+      "source_x": 0.01272,
+      "source_y": 0.24659,
+      "source_z": 0.08403,
+      "tcp_x": 0.0057,
+      "tcp_y": 0.24697,
+      "tcp_z": 0.10068,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0016016885638237,
+        -0.0016041994094848633,
+        -0.1600000262260437
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 96,
+      "seconds": 4.8,
+      "gap_cm": 0.0228,
+      "source_x": 0.01271,
+      "source_y": 0.24648,
+      "source_z": 0.07754,
+      "tcp_x": 0.00571,
+      "tcp_y": 0.24686,
+      "tcp_z": 0.09419,
+      "grasped": true,
+      "on_target": false,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0016276910901069641,
+        -0.0007090568542480469,
+        -0.1322978138923645
+      ],
+      "gripper_command": -1.0,
+      "active_action": null
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 100,
+      "seconds": 5.0,
+      "gap_cm": 0.1324,
+      "source_x": 0.01169,
+      "source_y": 0.2459,
+      "source_z": 0.06252,
+      "tcp_x": 0.00479,
+      "tcp_y": 0.24632,
+      "tcp_z": 0.07921,
+      "grasped": true,
+      "on_target": true,
+      "success": false,
+      "alert": false,
+      "command_xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gripper_command": 1.0,
+      "active_action": "carry_and_place"
+    },
+    {
+      "method": "carry_and_place",
+      "frame": 101,
+      "seconds": 5.05,
+      "gap_cm": 0.2523,
+      "source_x": 0.01046,
+      "source_y": 0.24582,
+      "source_z": 0.06,
+      "tcp_x": 0.00449,
+      "tcp_y": 0.24618,
+      "tcp_z": 0.07858,
+      "grasped": false,
+      "on_target": true,
+      "success": true,
+      "alert": false,
+      "command_xyz": null,
+      "gripper_command": null,
+      "active_action": null
+    }
+  ],
+  "retained": [
+    {
+      "label": "A3",
+      "path": "<LOCAL_PATH>\\Desktop\\FailGuard-Review\\M2N-R4-Outputs\\20261204-195326\\native-a3\\A3-native-response.json",
+      "sha256": "09d3af5e497057bc9ae6d9296cb21af44a1332f21f45adcbe1fc1abdc347d97b",
+      "run_id": "6098f3830e5f",
+      "source_cm": [
+        6.123,
+        -11.237
+      ],
+      "push_enabled": false,
+      "surfaces": [
+        {
+          "surface": "original",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": true,
+              "controls": 144,
+              "interventions": 0,
+              "first_lift": 53,
+              "alerts": [],
+              "start_carry": null,
+              "final_gap_cm": 0.269
+            },
+            {
+              "method": "fixed_retry",
+              "success": true,
+              "controls": 144,
+              "interventions": 0,
+              "first_lift": 53,
+              "alerts": [],
+              "start_carry": null,
+              "final_gap_cm": 0.269
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 95,
+              "interventions": 1,
+              "first_lift": 53,
+              "alerts": [
+                81
+              ],
+              "start_carry": 59,
+              "final_gap_cm": 0.232
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "A2",
+      "path": "<LOCAL_PATH>\\Desktop\\FailGuard-Review\\M2N-R3-Outputs\\20261204-192458\\live-remaining\\A2-native-response.json",
+      "sha256": "57dc5c925f5c54dc33be8d6b4ebf2f7c65a2049c9592021cd06edd6c4fdd58a7",
+      "run_id": "66d348542478",
+      "source_cm": [
+        9,
+        -14
+      ],
+      "push_enabled": true,
+      "surfaces": [
+        {
+          "surface": "original",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": null,
+              "alerts": [
+                39,
+                59,
+                79,
+                99,
+                119,
+                139,
+                159,
+                179,
+                199
+              ],
+              "start_carry": null,
+              "final_gap_cm": 43.075
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200,
+              "interventions": 1,
+              "first_lift": 90,
+              "alerts": [
+                39,
+                80,
+                121,
+                141,
+                161,
+                181
+              ],
+              "start_carry": null,
+              "final_gap_cm": 43.197
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 135,
+              "interventions": 2,
+              "first_lift": 90,
+              "alerts": [
+                39,
+                80,
+                121
+              ],
+              "start_carry": 97,
+              "final_gap_cm": 0.231
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "baseline",
+      "path": "<LOCAL_PATH>\\Desktop\\FailGuard-Review\\M2X-Outputs\\20261204-141015\\candidate\\rescue-lab\\public\\experiment-fixtures\\baseline.json",
+      "sha256": "ad588432b70e8cdc899d0d0a318b6c35023afb888475f7df1564b4702c2cc687",
+      "run_id": "1090d969e89e",
+      "source_cm": [
+        9,
+        -14
+      ],
+      "push_enabled": true,
+      "surfaces": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": null,
+              "alerts": [
+                37,
+                57,
+                77,
+                97,
+                117,
+                137,
+                157,
+                177,
+                197
+              ],
+              "start_carry": null,
+              "final_gap_cm": 48.967
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200,
+              "interventions": 1,
+              "first_lift": 88,
+              "alerts": [
+                37,
+                89,
+                111,
+                131,
+                151,
+                171
+              ],
+              "start_carry": null,
+              "final_gap_cm": 47.039
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 135,
+              "interventions": 2,
+              "first_lift": 88,
+              "alerts": [
+                37,
+                89
+              ],
+              "start_carry": 95,
+              "final_gap_cm": 0.224
+            }
+          ]
+        },
+        {
+          "surface": "original",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": null,
+              "alerts": [
+                39,
+                59,
+                79,
+                99,
+                119,
+                139,
+                159,
+                179,
+                199
+              ],
+              "start_carry": null,
+              "final_gap_cm": 43.075
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200,
+              "interventions": 1,
+              "first_lift": 90,
+              "alerts": [
+                39,
+                80,
+                121,
+                141,
+                161,
+                181
+              ],
+              "start_carry": null,
+              "final_gap_cm": 43.197
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 135,
+              "interventions": 2,
+              "first_lift": 90,
+              "alerts": [
+                39,
+                80,
+                121
+              ],
+              "start_carry": 97,
+              "final_gap_cm": 0.231
+            }
+          ]
+        },
+        {
+          "surface": "high",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": 58,
+              "alerts": [
+                96,
+                116,
+                136,
+                156,
+                176,
+                196
+              ],
+              "start_carry": null,
+              "final_gap_cm": 41.504
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": 58,
+              "alerts": [
+                96,
+                116,
+                136,
+                156,
+                176,
+                196
+              ],
+              "start_carry": null,
+              "final_gap_cm": 41.504
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 102,
+              "interventions": 1,
+              "first_lift": 58,
+              "alerts": [
+                88
+              ],
+              "start_carry": 63,
+              "final_gap_cm": 0.245
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "clean",
+      "path": "<LOCAL_PATH>\\Desktop\\FailGuard-Review\\M2X-Outputs\\20261204-141015\\candidate\\rescue-lab\\public\\experiment-fixtures\\clean.json",
+      "sha256": "27fcccd6b2351fe8b3f45369b1d6fa6e448e55838eaab61ebc422e6328343356",
+      "run_id": "103bbfd967f1",
+      "source_cm": [
+        9,
+        -14
+      ],
+      "push_enabled": false,
+      "surfaces": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": 60,
+              "alerts": [
+                120,
+                140,
+                160,
+                180
+              ],
+              "start_carry": null,
+              "final_gap_cm": 39.483
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": 60,
+              "alerts": [
+                120,
+                140,
+                160,
+                180
+              ],
+              "start_carry": null,
+              "final_gap_cm": 39.483
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 103,
+              "interventions": 1,
+              "first_lift": 60,
+              "alerts": [],
+              "start_carry": 66,
+              "final_gap_cm": 0.231
+            }
+          ]
+        },
+        {
+          "surface": "original",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": 60,
+              "alerts": [
+                120,
+                140,
+                160,
+                180
+              ],
+              "start_carry": null,
+              "final_gap_cm": 38.832
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": 60,
+              "alerts": [
+                120,
+                140,
+                160,
+                180
+              ],
+              "start_carry": null,
+              "final_gap_cm": 38.832
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 103,
+              "interventions": 1,
+              "first_lift": 60,
+              "alerts": [],
+              "start_carry": 66,
+              "final_gap_cm": 0.233
+            }
+          ]
+        },
+        {
+          "surface": "high",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": 60,
+              "alerts": [
+                120,
+                140,
+                160,
+                180
+              ],
+              "start_carry": null,
+              "final_gap_cm": 38.658
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": 60,
+              "alerts": [
+                120,
+                140,
+                160,
+                180
+              ],
+              "start_carry": null,
+              "final_gap_cm": 38.658
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 103,
+              "interventions": 1,
+              "first_lift": 60,
+              "alerts": [],
+              "start_carry": 66,
+              "final_gap_cm": 0.231
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "corner-1",
+      "path": "<LOCAL_PATH>\\Desktop\\FailGuard-Review\\M2X-Outputs\\20261204-141015\\candidate\\rescue-lab\\public\\experiment-fixtures\\corner-1.json",
+      "sha256": "ac42e3a351264beeb47965b521e8fd2a35fd89c435e8661b35efafad60be0f90",
+      "run_id": "e271257d1a30",
+      "source_cm": [
+        11.5,
+        -19.5
+      ],
+      "push_enabled": true,
+      "surfaces": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": null,
+              "alerts": [
+                32
+              ],
+              "start_carry": null,
+              "final_gap_cm": 48.626
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200,
+              "interventions": 2,
+              "first_lift": null,
+              "alerts": [
+                32,
+                135,
+                155,
+                175,
+                195
+              ],
+              "start_carry": null,
+              "final_gap_cm": 48.626
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 140,
+              "interventions": 2,
+              "first_lift": 83,
+              "alerts": [
+                32
+              ],
+              "start_carry": 100,
+              "final_gap_cm": 0.184
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "corner-15",
+      "path": "<LOCAL_PATH>\\Desktop\\FailGuard-Review\\M2X-Outputs\\20261204-141015\\candidate\\rescue-lab\\public\\experiment-fixtures\\corner-15.json",
+      "sha256": "1852ef6c40df2de157b76cce8104ce1c366b63433a1576974e501d0de68b0ae0",
+      "run_id": "f4423a04cbd0",
+      "source_cm": [
+        11.5,
+        -19.5
+      ],
+      "push_enabled": true,
+      "surfaces": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": null,
+              "alerts": [
+                29,
+                49,
+                69,
+                89,
+                109,
+                129,
+                149,
+                169,
+                189
+              ],
+              "start_carry": null,
+              "final_gap_cm": 55.337
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200,
+              "interventions": 1,
+              "first_lift": null,
+              "alerts": [
+                29,
+                49
+              ],
+              "start_carry": null,
+              "final_gap_cm": 55.337
+            },
+            {
+              "method": "carry_and_place",
+              "success": false,
+              "controls": 200,
+              "interventions": 1,
+              "first_lift": null,
+              "alerts": [
+                29,
+                49
+              ],
+              "start_carry": null,
+              "final_gap_cm": 55.337
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "corner-2",
+      "path": "<LOCAL_PATH>\\Desktop\\FailGuard-Review\\M2X-Outputs\\20261204-141015\\candidate\\rescue-lab\\public\\experiment-fixtures\\corner-2.json",
+      "sha256": "fb3109a7372362274227a0d963f081f922250dc7249d2c4d9ef1dc40ca624e14",
+      "run_id": "fe16ca2ee5a3",
+      "source_cm": [
+        11.5,
+        -19.5
+      ],
+      "push_enabled": true,
+      "surfaces": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": null,
+              "alerts": [
+                28,
+                48,
+                68,
+                88,
+                108,
+                128,
+                148,
+                168,
+                188
+              ],
+              "start_carry": null,
+              "final_gap_cm": 79.282
+            },
+            {
+              "method": "fixed_retry",
+              "success": false,
+              "controls": 200,
+              "interventions": 1,
+              "first_lift": null,
+              "alerts": [
+                28,
+                48,
+                68,
+                88,
+                108,
+                128,
+                148,
+                168,
+                188
+              ],
+              "start_carry": null,
+              "final_gap_cm": 79.282
+            },
+            {
+              "method": "carry_and_place",
+              "success": false,
+              "controls": 200,
+              "interventions": 1,
+              "first_lift": null,
+              "alerts": [
+                28,
+                48,
+                68,
+                88,
+                108,
+                128,
+                148,
+                168,
+                188
+              ],
+              "start_carry": null,
+              "final_gap_cm": 79.282
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "realign",
+      "path": "<LOCAL_PATH>\\Desktop\\FailGuard-Review\\M2X-Outputs\\20261204-141015\\candidate\\rescue-lab\\public\\experiment-fixtures\\realign.json",
+      "sha256": "42f03be5f122a1ef740e0b3ba550998ab789f6a54eb8b7c4a736886fc8eb3f71",
+      "run_id": "becc5ae96dba",
+      "source_cm": [
+        8,
+        0
+      ],
+      "push_enabled": true,
+      "surfaces": [
+        {
+          "surface": "low",
+          "methods": [
+            {
+              "method": "no_recovery",
+              "success": false,
+              "controls": 200,
+              "interventions": 0,
+              "first_lift": null,
+              "alerts": [
+                38,
+                58,
+                78,
+                98,
+                118,
+                138,
+                163,
+                183
+              ],
+              "start_carry": null,
+              "final_gap_cm": 35.527
+            },
+            {
+              "method": "fixed_retry",
+              "success": true,
+              "controls": 150,
+              "interventions": 1,
+              "first_lift": 89,
+              "alerts": [
+                38
+              ],
+              "start_carry": null,
+              "final_gap_cm": 0.628
+            },
+            {
+              "method": "carry_and_place",
+              "success": true,
+              "controls": 122,
+              "interventions": 2,
+              "first_lift": 82,
+              "alerts": [],
+              "start_carry": 89,
+              "final_gap_cm": 0.199
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "identity": {
+    "checkpoint": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+    "detector": "3c8541a772b0577a7ac596127cdb00aa2ef06acf052d722fc790c15bc61ea21e",
+    "recovery": "cb7189b705243d36a63b89673f00e9e0af454d383b34ad88fa9be136fddb9ad7",
+    "worker": "2742816ad1bb7d1847dd814def012faf99c5c1121bed95c75682e057f3bfe5ee",
+    "runtime": "d8d3e4ed11d5f593f1a5fe2a7c601c5fa5b5423f07964f774b8cf159604c6c1a"
+  },
+  "facts": {
+    "common_prefix_controls": 23,
+    "total_controls": 455,
+    "exact_pair_pose_equality": true,
+    "methods_match_through_frame": 64
+  }
+}

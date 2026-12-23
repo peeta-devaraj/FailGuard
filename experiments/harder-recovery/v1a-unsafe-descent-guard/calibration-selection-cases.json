@@ -1,0 +1,4046 @@
+{
+  "calibration": [
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200300-none-none",
+      "layout": "native",
+      "seed": 3200300,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200301-none-none",
+      "layout": "native",
+      "seed": 3200301,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200302-none-none",
+      "layout": "native",
+      "seed": 3200302,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200303-none-none",
+      "layout": "native",
+      "seed": 3200303,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200304-none-none",
+      "layout": "native",
+      "seed": 3200304,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200305-none-none",
+      "layout": "native",
+      "seed": 3200305,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200306-none-none",
+      "layout": "native",
+      "seed": 3200306,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200307-none-none",
+      "layout": "native",
+      "seed": 3200307,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200308-none-none",
+      "layout": "native",
+      "seed": 3200308,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200309-none-none",
+      "layout": "native",
+      "seed": 3200309,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200310-none-none",
+      "layout": "native",
+      "seed": 3200310,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200311-none-none",
+      "layout": "native",
+      "seed": 3200311,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200312-none-none",
+      "layout": "native",
+      "seed": 3200312,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200313-none-none",
+      "layout": "native",
+      "seed": 3200313,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200314-none-none",
+      "layout": "native",
+      "seed": 3200314,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200315-none-none",
+      "layout": "native",
+      "seed": 3200315,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200316-none-none",
+      "layout": "native",
+      "seed": 3200316,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200317-none-none",
+      "layout": "native",
+      "seed": 3200317,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200318-none-none",
+      "layout": "native",
+      "seed": 3200318,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200319-none-none",
+      "layout": "native",
+      "seed": 3200319,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200320-none-none",
+      "layout": "native",
+      "seed": 3200320,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200321-none-none",
+      "layout": "native",
+      "seed": 3200321,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200322-none-none",
+      "layout": "native",
+      "seed": 3200322,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200323-none-none",
+      "layout": "native",
+      "seed": 3200323,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200324-none-none",
+      "layout": "native",
+      "seed": 3200324,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200325-none-none",
+      "layout": "native",
+      "seed": 3200325,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200326-none-none",
+      "layout": "native",
+      "seed": 3200326,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200327-none-none",
+      "layout": "native",
+      "seed": 3200327,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200328-none-none",
+      "layout": "native",
+      "seed": 3200328,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200329-none-none",
+      "layout": "native",
+      "seed": 3200329,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200330-none-none",
+      "layout": "native",
+      "seed": 3200330,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200331-none-none",
+      "layout": "native",
+      "seed": 3200331,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200332-none-none",
+      "layout": "native",
+      "seed": 3200332,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200333-none-none",
+      "layout": "native",
+      "seed": 3200333,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200334-none-none",
+      "layout": "native",
+      "seed": 3200334,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200335-none-none",
+      "layout": "native",
+      "seed": 3200335,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200336-none-none",
+      "layout": "native",
+      "seed": 3200336,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200337-none-none",
+      "layout": "native",
+      "seed": 3200337,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200338-none-none",
+      "layout": "native",
+      "seed": 3200338,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200339-none-none",
+      "layout": "native",
+      "seed": 3200339,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200340-none-none",
+      "layout": "native",
+      "seed": 3200340,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200341-none-none",
+      "layout": "native",
+      "seed": 3200341,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200342-none-none",
+      "layout": "native",
+      "seed": 3200342,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200343-none-none",
+      "layout": "native",
+      "seed": 3200343,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200344-none-none",
+      "layout": "native",
+      "seed": 3200344,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200345-none-none",
+      "layout": "native",
+      "seed": 3200345,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200346-none-none",
+      "layout": "native",
+      "seed": 3200346,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200347-none-none",
+      "layout": "native",
+      "seed": 3200347,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200348-none-none",
+      "layout": "native",
+      "seed": 3200348,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200349-none-none",
+      "layout": "native",
+      "seed": 3200349,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200350-none-none",
+      "layout": "native",
+      "seed": 3200350,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200351-none-none",
+      "layout": "native",
+      "seed": 3200351,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200352-none-none",
+      "layout": "native",
+      "seed": 3200352,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200353-none-none",
+      "layout": "native",
+      "seed": 3200353,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200354-none-none",
+      "layout": "native",
+      "seed": 3200354,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200355-none-none",
+      "layout": "native",
+      "seed": 3200355,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200356-none-none",
+      "layout": "native",
+      "seed": 3200356,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200357-none-none",
+      "layout": "native",
+      "seed": 3200357,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200358-none-none",
+      "layout": "native",
+      "seed": 3200358,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200359-none-none",
+      "layout": "native",
+      "seed": 3200359,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200360-none-none",
+      "layout": "native",
+      "seed": 3200360,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200361-none-none",
+      "layout": "native",
+      "seed": 3200361,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200362-none-none",
+      "layout": "native",
+      "seed": 3200362,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200363-none-none",
+      "layout": "native",
+      "seed": 3200363,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200364-none-none",
+      "layout": "native",
+      "seed": 3200364,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200365-none-none",
+      "layout": "native",
+      "seed": 3200365,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200366-none-none",
+      "layout": "native",
+      "seed": 3200366,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200367-none-none",
+      "layout": "native",
+      "seed": 3200367,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200368-none-none",
+      "layout": "native",
+      "seed": 3200368,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200369-none-none",
+      "layout": "native",
+      "seed": 3200369,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200370-none-none",
+      "layout": "native",
+      "seed": 3200370,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200371-none-none",
+      "layout": "native",
+      "seed": 3200371,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200372-none-none",
+      "layout": "native",
+      "seed": 3200372,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200373-none-none",
+      "layout": "native",
+      "seed": 3200373,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200374-none-none",
+      "layout": "native",
+      "seed": 3200374,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200375-none-none",
+      "layout": "native",
+      "seed": 3200375,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200376-none-none",
+      "layout": "native",
+      "seed": 3200376,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200377-none-none",
+      "layout": "native",
+      "seed": 3200377,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200378-none-none",
+      "layout": "native",
+      "seed": 3200378,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200379-none-none",
+      "layout": "native",
+      "seed": 3200379,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200380-none-none",
+      "layout": "native",
+      "seed": 3200380,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200381-none-none",
+      "layout": "native",
+      "seed": 3200381,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200382-none-none",
+      "layout": "native",
+      "seed": 3200382,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200383-none-none",
+      "layout": "native",
+      "seed": 3200383,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200384-none-none",
+      "layout": "native",
+      "seed": 3200384,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200385-none-none",
+      "layout": "native",
+      "seed": 3200385,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200386-none-none",
+      "layout": "native",
+      "seed": 3200386,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200387-none-none",
+      "layout": "native",
+      "seed": 3200387,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200388-none-none",
+      "layout": "native",
+      "seed": 3200388,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200389-none-none",
+      "layout": "native",
+      "seed": 3200389,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200390-none-none",
+      "layout": "native",
+      "seed": 3200390,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200391-none-none",
+      "layout": "native",
+      "seed": 3200391,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200392-none-none",
+      "layout": "native",
+      "seed": 3200392,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200393-none-none",
+      "layout": "native",
+      "seed": 3200393,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200394-none-none",
+      "layout": "native",
+      "seed": 3200394,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200395-none-none",
+      "layout": "native",
+      "seed": 3200395,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200396-none-none",
+      "layout": "native",
+      "seed": 3200396,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200397-none-none",
+      "layout": "native",
+      "seed": 3200397,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200398-none-none",
+      "layout": "native",
+      "seed": 3200398,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200399-none-none",
+      "layout": "native",
+      "seed": 3200399,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200400-none-none",
+      "layout": "shifted",
+      "seed": 3200400,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200401-none-none",
+      "layout": "shifted",
+      "seed": 3200401,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200402-none-none",
+      "layout": "shifted",
+      "seed": 3200402,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200403-none-none",
+      "layout": "shifted",
+      "seed": 3200403,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200404-none-none",
+      "layout": "shifted",
+      "seed": 3200404,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200405-none-none",
+      "layout": "shifted",
+      "seed": 3200405,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200406-none-none",
+      "layout": "shifted",
+      "seed": 3200406,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200407-none-none",
+      "layout": "shifted",
+      "seed": 3200407,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200408-none-none",
+      "layout": "shifted",
+      "seed": 3200408,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200409-none-none",
+      "layout": "shifted",
+      "seed": 3200409,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200410-none-none",
+      "layout": "shifted",
+      "seed": 3200410,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200411-none-none",
+      "layout": "shifted",
+      "seed": 3200411,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200412-none-none",
+      "layout": "shifted",
+      "seed": 3200412,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200413-none-none",
+      "layout": "shifted",
+      "seed": 3200413,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200414-none-none",
+      "layout": "shifted",
+      "seed": 3200414,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200415-none-none",
+      "layout": "shifted",
+      "seed": 3200415,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200416-none-none",
+      "layout": "shifted",
+      "seed": 3200416,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200417-none-none",
+      "layout": "shifted",
+      "seed": 3200417,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200418-none-none",
+      "layout": "shifted",
+      "seed": 3200418,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200419-none-none",
+      "layout": "shifted",
+      "seed": 3200419,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200420-none-none",
+      "layout": "shifted",
+      "seed": 3200420,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200421-none-none",
+      "layout": "shifted",
+      "seed": 3200421,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200422-none-none",
+      "layout": "shifted",
+      "seed": 3200422,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200423-none-none",
+      "layout": "shifted",
+      "seed": 3200423,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200424-none-none",
+      "layout": "shifted",
+      "seed": 3200424,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200425-none-none",
+      "layout": "shifted",
+      "seed": 3200425,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200426-none-none",
+      "layout": "shifted",
+      "seed": 3200426,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200427-none-none",
+      "layout": "shifted",
+      "seed": 3200427,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200428-none-none",
+      "layout": "shifted",
+      "seed": 3200428,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200429-none-none",
+      "layout": "shifted",
+      "seed": 3200429,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200430-none-none",
+      "layout": "shifted",
+      "seed": 3200430,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200431-none-none",
+      "layout": "shifted",
+      "seed": 3200431,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200432-none-none",
+      "layout": "shifted",
+      "seed": 3200432,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200433-none-none",
+      "layout": "shifted",
+      "seed": 3200433,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200434-none-none",
+      "layout": "shifted",
+      "seed": 3200434,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200435-none-none",
+      "layout": "shifted",
+      "seed": 3200435,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200436-none-none",
+      "layout": "shifted",
+      "seed": 3200436,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200437-none-none",
+      "layout": "shifted",
+      "seed": 3200437,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200438-none-none",
+      "layout": "shifted",
+      "seed": 3200438,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200439-none-none",
+      "layout": "shifted",
+      "seed": 3200439,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200440-none-none",
+      "layout": "shifted",
+      "seed": 3200440,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200441-none-none",
+      "layout": "shifted",
+      "seed": 3200441,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200442-none-none",
+      "layout": "shifted",
+      "seed": 3200442,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200443-none-none",
+      "layout": "shifted",
+      "seed": 3200443,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200444-none-none",
+      "layout": "shifted",
+      "seed": 3200444,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200445-none-none",
+      "layout": "shifted",
+      "seed": 3200445,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200446-none-none",
+      "layout": "shifted",
+      "seed": 3200446,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200447-none-none",
+      "layout": "shifted",
+      "seed": 3200447,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200448-none-none",
+      "layout": "shifted",
+      "seed": 3200448,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200449-none-none",
+      "layout": "shifted",
+      "seed": 3200449,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200450-none-none",
+      "layout": "shifted",
+      "seed": 3200450,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200451-none-none",
+      "layout": "shifted",
+      "seed": 3200451,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200452-none-none",
+      "layout": "shifted",
+      "seed": 3200452,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200453-none-none",
+      "layout": "shifted",
+      "seed": 3200453,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200454-none-none",
+      "layout": "shifted",
+      "seed": 3200454,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200455-none-none",
+      "layout": "shifted",
+      "seed": 3200455,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200456-none-none",
+      "layout": "shifted",
+      "seed": 3200456,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200457-none-none",
+      "layout": "shifted",
+      "seed": 3200457,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200458-none-none",
+      "layout": "shifted",
+      "seed": 3200458,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200459-none-none",
+      "layout": "shifted",
+      "seed": 3200459,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200460-none-none",
+      "layout": "shifted",
+      "seed": 3200460,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200461-none-none",
+      "layout": "shifted",
+      "seed": 3200461,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200462-none-none",
+      "layout": "shifted",
+      "seed": 3200462,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200463-none-none",
+      "layout": "shifted",
+      "seed": 3200463,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200464-none-none",
+      "layout": "shifted",
+      "seed": 3200464,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200465-none-none",
+      "layout": "shifted",
+      "seed": 3200465,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200466-none-none",
+      "layout": "shifted",
+      "seed": 3200466,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200467-none-none",
+      "layout": "shifted",
+      "seed": 3200467,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200468-none-none",
+      "layout": "shifted",
+      "seed": 3200468,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200469-none-none",
+      "layout": "shifted",
+      "seed": 3200469,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200470-none-none",
+      "layout": "shifted",
+      "seed": 3200470,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200471-none-none",
+      "layout": "shifted",
+      "seed": 3200471,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200472-none-none",
+      "layout": "shifted",
+      "seed": 3200472,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200473-none-none",
+      "layout": "shifted",
+      "seed": 3200473,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200474-none-none",
+      "layout": "shifted",
+      "seed": 3200474,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200475-none-none",
+      "layout": "shifted",
+      "seed": 3200475,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200476-none-none",
+      "layout": "shifted",
+      "seed": 3200476,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200477-none-none",
+      "layout": "shifted",
+      "seed": 3200477,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200478-none-none",
+      "layout": "shifted",
+      "seed": 3200478,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200479-none-none",
+      "layout": "shifted",
+      "seed": 3200479,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200480-none-none",
+      "layout": "shifted",
+      "seed": 3200480,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200481-none-none",
+      "layout": "shifted",
+      "seed": 3200481,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200482-none-none",
+      "layout": "shifted",
+      "seed": 3200482,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200483-none-none",
+      "layout": "shifted",
+      "seed": 3200483,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200484-none-none",
+      "layout": "shifted",
+      "seed": 3200484,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200485-none-none",
+      "layout": "shifted",
+      "seed": 3200485,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200486-none-none",
+      "layout": "shifted",
+      "seed": 3200486,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200487-none-none",
+      "layout": "shifted",
+      "seed": 3200487,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200488-none-none",
+      "layout": "shifted",
+      "seed": 3200488,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200489-none-none",
+      "layout": "shifted",
+      "seed": 3200489,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200490-none-none",
+      "layout": "shifted",
+      "seed": 3200490,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200491-none-none",
+      "layout": "shifted",
+      "seed": 3200491,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200492-none-none",
+      "layout": "shifted",
+      "seed": 3200492,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200493-none-none",
+      "layout": "shifted",
+      "seed": 3200493,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200494-none-none",
+      "layout": "shifted",
+      "seed": 3200494,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200495-none-none",
+      "layout": "shifted",
+      "seed": 3200495,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200496-none-none",
+      "layout": "shifted",
+      "seed": 3200496,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200497-none-none",
+      "layout": "shifted",
+      "seed": 3200497,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200498-none-none",
+      "layout": "shifted",
+      "seed": 3200498,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200499-none-none",
+      "layout": "shifted",
+      "seed": 3200499,
+      "severity": "none",
+      "treatment": "none"
+    }
+  ],
+  "development": [
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200500-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200500,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200500-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200500,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200500-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200500,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200500-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200500,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200500-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200500,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200500-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200500,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200501-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200501,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200501-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200501,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200501-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200501,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200501-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200501,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200501-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200501,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200501-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200501,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200502-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200502,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200502-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200502,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200502-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200502,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200502-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200502,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200502-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200502,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200502-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200502,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200503-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200503,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200503-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200503,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200503-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200503,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200503-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200503,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200503-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200503,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200503-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200503,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200504-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200504,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200504-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200504,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200504-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200504,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200504-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200504,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200504-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200504,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200504-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200504,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200505-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200505,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200505-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200505,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200505-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200505,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200505-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200505,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200505-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200505,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200505-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200505,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200506-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200506,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200506-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200506,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200506-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200506,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200506-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200506,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200506-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200506,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200506-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200506,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200507-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200507,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200507-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200507,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200507-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200507,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200507-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200507,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200507-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200507,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200507-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200507,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200508-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200508,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200508-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200508,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200508-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200508,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200508-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200508,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200508-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200508,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200508-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200508,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200509-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200509,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200509-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200509,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200509-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200509,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200509-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200509,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200509-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200509,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200509-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200509,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200510-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200510,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200510-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200510,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200510-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200510,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200510-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200510,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200510-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200510,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200510-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200510,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200511-outward_workspace_displacement-low",
+      "layout": "native",
+      "seed": 3200511,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200511-outward_workspace_displacement-medium",
+      "layout": "native",
+      "seed": 3200511,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200511-outward_workspace_displacement-high",
+      "layout": "native",
+      "seed": 3200511,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200511-transport_grasp_disruption-low",
+      "layout": "native",
+      "seed": 3200511,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200511-transport_grasp_disruption-medium",
+      "layout": "native",
+      "seed": 3200511,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200511-transport_grasp_disruption-high",
+      "layout": "native",
+      "seed": 3200511,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200512-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200512,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200512-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200512,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200512-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200512,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200512-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200512,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200512-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200512,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200512-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200512,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200513-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200513,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200513-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200513,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200513-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200513,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200513-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200513,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200513-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200513,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200513-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200513,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200514-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200514,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200514-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200514,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200514-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200514,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200514-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200514,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200514-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200514,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200514-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200514,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200515-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200515,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200515-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200515,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200515-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200515,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200515-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200515,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200515-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200515,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200515-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200515,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200516-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200516,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200516-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200516,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200516-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200516,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200516-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200516,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200516-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200516,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200516-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200516,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200517-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200517,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200517-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200517,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200517-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200517,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200517-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200517,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200517-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200517,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200517-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200517,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200518-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200518,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200518-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200518,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200518-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200518,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200518-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200518,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200518-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200518,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200518-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200518,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200519-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200519,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200519-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200519,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200519-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200519,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200519-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200519,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200519-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200519,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200519-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200519,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200520-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200520,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200520-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200520,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200520-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200520,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200520-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200520,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200520-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200520,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200520-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200520,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200521-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200521,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200521-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200521,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200521-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200521,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200521-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200521,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200521-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200521,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200521-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200521,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200522-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200522,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200522-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200522,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200522-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200522,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200522-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200522,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200522-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200522,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200522-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200522,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 1.0,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200523-outward_workspace_displacement-low",
+      "layout": "shifted",
+      "seed": 3200523,
+      "severity": "low",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.25,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200523-outward_workspace_displacement-medium",
+      "layout": "shifted",
+      "seed": 3200523,
+      "severity": "medium",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1.5,
+      "dose_unit": "v1_high_impulse_multiplier",
+      "family": "source_impulse",
+      "id": "3200523-outward_workspace_displacement-high",
+      "layout": "shifted",
+      "seed": 3200523,
+      "severity": "high",
+      "treatment": "outward_workspace_displacement"
+    },
+    {
+      "dose": 1,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200523-transport_grasp_disruption-low",
+      "layout": "shifted",
+      "seed": 3200523,
+      "severity": "low",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 2,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200523-transport_grasp_disruption-medium",
+      "layout": "shifted",
+      "seed": 3200523,
+      "severity": "medium",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": 3,
+      "dose_unit": "controls",
+      "family": "grasp_disruption",
+      "id": "3200523-transport_grasp_disruption-high",
+      "layout": "shifted",
+      "seed": 3200523,
+      "severity": "high",
+      "treatment": "transport_grasp_disruption"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200600-none-none",
+      "layout": "native",
+      "seed": 3200600,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200601-none-none",
+      "layout": "native",
+      "seed": 3200601,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200602-none-none",
+      "layout": "native",
+      "seed": 3200602,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200603-none-none",
+      "layout": "native",
+      "seed": 3200603,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200604-none-none",
+      "layout": "native",
+      "seed": 3200604,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200605-none-none",
+      "layout": "native",
+      "seed": 3200605,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200606-none-none",
+      "layout": "native",
+      "seed": 3200606,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200607-none-none",
+      "layout": "native",
+      "seed": 3200607,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200608-none-none",
+      "layout": "native",
+      "seed": 3200608,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200609-none-none",
+      "layout": "native",
+      "seed": 3200609,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200610-none-none",
+      "layout": "native",
+      "seed": 3200610,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200611-none-none",
+      "layout": "native",
+      "seed": 3200611,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200612-none-none",
+      "layout": "native",
+      "seed": 3200612,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200613-none-none",
+      "layout": "native",
+      "seed": 3200613,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200614-none-none",
+      "layout": "native",
+      "seed": 3200614,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200615-none-none",
+      "layout": "native",
+      "seed": 3200615,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200616-none-none",
+      "layout": "native",
+      "seed": 3200616,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200617-none-none",
+      "layout": "native",
+      "seed": 3200617,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200618-none-none",
+      "layout": "native",
+      "seed": 3200618,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200619-none-none",
+      "layout": "native",
+      "seed": 3200619,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200620-none-none",
+      "layout": "native",
+      "seed": 3200620,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200621-none-none",
+      "layout": "native",
+      "seed": 3200621,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200622-none-none",
+      "layout": "native",
+      "seed": 3200622,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200623-none-none",
+      "layout": "native",
+      "seed": 3200623,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200624-none-none",
+      "layout": "native",
+      "seed": 3200624,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200625-none-none",
+      "layout": "native",
+      "seed": 3200625,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200626-none-none",
+      "layout": "native",
+      "seed": 3200626,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200627-none-none",
+      "layout": "native",
+      "seed": 3200627,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200628-none-none",
+      "layout": "native",
+      "seed": 3200628,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200629-none-none",
+      "layout": "native",
+      "seed": 3200629,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200630-none-none",
+      "layout": "shifted",
+      "seed": 3200630,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200631-none-none",
+      "layout": "shifted",
+      "seed": 3200631,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200632-none-none",
+      "layout": "shifted",
+      "seed": 3200632,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200633-none-none",
+      "layout": "shifted",
+      "seed": 3200633,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200634-none-none",
+      "layout": "shifted",
+      "seed": 3200634,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200635-none-none",
+      "layout": "shifted",
+      "seed": 3200635,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200636-none-none",
+      "layout": "shifted",
+      "seed": 3200636,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200637-none-none",
+      "layout": "shifted",
+      "seed": 3200637,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200638-none-none",
+      "layout": "shifted",
+      "seed": 3200638,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200639-none-none",
+      "layout": "shifted",
+      "seed": 3200639,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200640-none-none",
+      "layout": "shifted",
+      "seed": 3200640,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200641-none-none",
+      "layout": "shifted",
+      "seed": 3200641,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200642-none-none",
+      "layout": "shifted",
+      "seed": 3200642,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200643-none-none",
+      "layout": "shifted",
+      "seed": 3200643,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200644-none-none",
+      "layout": "shifted",
+      "seed": 3200644,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200645-none-none",
+      "layout": "shifted",
+      "seed": 3200645,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200646-none-none",
+      "layout": "shifted",
+      "seed": 3200646,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200647-none-none",
+      "layout": "shifted",
+      "seed": 3200647,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200648-none-none",
+      "layout": "shifted",
+      "seed": 3200648,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200649-none-none",
+      "layout": "shifted",
+      "seed": 3200649,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200650-none-none",
+      "layout": "shifted",
+      "seed": 3200650,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200651-none-none",
+      "layout": "shifted",
+      "seed": 3200651,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200652-none-none",
+      "layout": "shifted",
+      "seed": 3200652,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200653-none-none",
+      "layout": "shifted",
+      "seed": 3200653,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200654-none-none",
+      "layout": "shifted",
+      "seed": 3200654,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200655-none-none",
+      "layout": "shifted",
+      "seed": 3200655,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200656-none-none",
+      "layout": "shifted",
+      "seed": 3200656,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200657-none-none",
+      "layout": "shifted",
+      "seed": 3200657,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200658-none-none",
+      "layout": "shifted",
+      "seed": 3200658,
+      "severity": "none",
+      "treatment": "none"
+    },
+    {
+      "dose": null,
+      "dose_unit": "none",
+      "family": "none",
+      "id": "3200659-none-none",
+      "layout": "shifted",
+      "seed": 3200659,
+      "severity": "none",
+      "treatment": "none"
+    }
+  ]
+}

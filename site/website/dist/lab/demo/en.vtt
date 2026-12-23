@@ -1,0 +1,25 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:10.000
+Fixed retry finishes this high source-impulse case. The unprotected policy times out.
+
+2
+00:00:10.000 --> 00:00:20.000
+Replay of the same case: the DQN completes two realign actions but does not finish stacking.
+
+3
+00:00:20.000 --> 00:00:30.000
+After the medium grasp disruption, fixed retry regrasps and finishes in 159 controls.
+
+4
+00:00:30.000 --> 00:00:40.000
+Replay from source time 2.00s: the DQN realigns, resumes the base policy, and completes the task in 199 controls.
+
+5
+00:00:40.000 --> 00:00:50.000
+Replay: baseline failure onset is observation frame 41. The first alert is decision 42, too late for advance detection.
+
+6
+00:00:50.000 --> 00:01:00.000
+36 disturbed core cases: fixed retry 36 successes, DQN 19, no recovery 16. Six seed groups limit inference.

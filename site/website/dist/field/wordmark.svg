@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" fill="#1b2226">
+<title>FailGuard</title>
+<!-- Original cut-glyph geometry. Fractioned joins, a common 120-unit cap height and a 26-unit stroke. -->
+<path d="M0 0h96v25H28v95H0zm34 48h51v24H34z"/>
+<path transform="translate(106)" d="M0 120 34 0h25L27 120zm67-120 33 120H73L46 19l8-19zM34 78h32l6 22H29z"/>
+<path transform="translate(214)" d="M0 0h85v25H0zm29 31h27v58H29zM0 95h85v25H0z"/>
+<path transform="translate(309)" d="M0 0h27v120H0zm33 95h60v25H33z"/>
+<path transform="translate(414)" d="M0 21 21 0h82v25H32l-5 5v60l5 5h45v25H21L0 99zm84 34h22v65H84zM56 55h22v22H56z"/>
+<path transform="translate(530)" d="M0 0h27v87l8 8h51v25H23L0 97zm79 0h27v91H79z"/>
+<path transform="translate(646)" d="M0 120 34 0h26L28 120zm67-120 34 120H73L46 19l8-19zM34 78h32l6 22H29z"/>
+<path transform="translate(757)" d="M0 0h27v120H0zm33 0h51l19 19v41L84 79H33V55h40l5-5V30l-5-5H33zm20 85h32l28 35H79z"/>
+<path transform="translate(882)" d="M0 0h27v120H0zm33 0h57l28 28v64l-28 28H33V95h45l13-12V37L78 25H33z"/>
+</svg>

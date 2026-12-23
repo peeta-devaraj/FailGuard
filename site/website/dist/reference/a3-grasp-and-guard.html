@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A3 grasp flag, contact and the hold-geometry guard · FailGuard</title>
+  <link rel="icon" href="/field/mark.svg">
+  <link rel="stylesheet" href="/field/shared-clock/bench.css">
+  <link rel="stylesheet" href="/field/shared-clock/pages.css">
+  <link rel="stylesheet" href="/field/shared-clock/document.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mast">
+  <a class="brand" href="/"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+  <button class="btn menu-button" type="button" popovertarget="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" popover aria-label="Main navigation">
+    <a href="/decide.html">You decide</a>
+    <a href="/film.html">Film</a>
+    <a href="/live">Experimental Lab</a>
+    <a href="/study.html">Study</a>
+    <a href="/experiment.html">Placement Archive</a>
+    <a href="/research.html">Methods</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1" class="wrap document">
+<p class="document-source"><a href="/research.html">Methods</a> · Project document · <a href="a3-grasp-and-guard.md">View source text</a></p>
+<h1>A3 grasp flag, contact and the hold-geometry guard</h1>
+<p>The A3 pair shown on this site is <code>live-a945169e54dbdb9c</code>, recorded in FG-I1 on the Original surface with seed 61023. It supplies the film’s later-controller segment. A later FG-I6 run, <code>live-60c6dfc85cdf0529</code>, matches it frame for frame. The traces display observed poses on the native 20 Hz clock.</p>
+<div class="document-table" tabindex="0" role="region" aria-label="Data table"><table><thead><tr><th scope="col">Frame</th><th scope="col">Native grasp flag in both lanes</th><th scope="col">Finger-link separation</th><th scope="col">Cube below TCP</th><th scope="col">Cube drop during the preceding control</th><th scope="col">Logged finger–cube contacts during the preceding control</th></tr></thead><tbody><tr><td>F46</td><td>true</td><td>37.37 mm</td><td>0.17 mm</td><td>0.05 mm</td><td>10, both fingers during substeps 1–5</td></tr><tr><td>F47</td><td>false</td><td>54.47 mm</td><td>9.74 mm</td><td>9.60 mm</td><td>2, both fingers during substep 1</td></tr><tr><td>F48</td><td>true</td><td>37.15 mm</td><td>19.52 mm</td><td>9.64 mm</td><td>8, both fingers during substeps 2–5</td></tr></tbody></table></div>
+<p>The single 50 ms override at control 46 changed the closing jaw command from −1 to +1. The next control restored −1. Contact events are accumulated within each control. The native grasp flag is sampled at the resulting frame. At F48 the cube remained non-static and had moved down another 9.64 mm. The guarded lane recorded a 19.39 mm hold-offset error; the nominal lane terminated on hold geometry independently of the grasp flag.</p>
+<p>The left lane contains no pose, control or measurement after F48. Its last pose remains visible and hatched while the right lane continues. It cannot establish whether the nominal arm would have retained or recovered the cube if stepping had continued. The guarded trajectory withdrew, reapproached after settling, restacked at F137 and held through the recorded retreat at F145.</p>
+<p>This is the later demonstration controller at one placement. The frozen M9 benchmark assessed fixed retry, selected DQN and no recovery across 36 disturbed-core episodes. It used a separate detector and controller.</p>
+<p>Open the <a href="/live?run=live-a945169e54dbdb9c">A3 recorder</a>, <a href="/api/pair/live-a945169e54dbdb9c">download its sealed comparison</a>, or return to <a href="/research.html#a3-contact">Methods</a>.</p>
+</main>
+</body>
+</html>
