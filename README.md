@@ -48,7 +48,7 @@ Nothing on the site runs a simulation. Each page replays saved recordings. There
 
 | Level | What you need | Status |
 | --- | --- | --- |
-| Recount every published number | Python | Works on Windows and Linux, on one computer so far |
+| Recount every published number | Python | [Checked by GitHub](https://github.com/peeta-devaraj/FailGuard-recovery-data/actions) on clean Linux, Windows and Mac machines |
 | Replay the recordings | Node.js and a browser | Works in Chrome and Edge on Windows. No real phone has been tried |
 | Run the experiment again | Linux, ManiSkill 3.0.1, the saved policy | Not possible from this repository alone |
 
