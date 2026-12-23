@@ -10,3 +10,5 @@ experiments/v2/
 experiments/recovery-rl/
 releases/
 *.egg-info/
+site/static/
+.vercel/

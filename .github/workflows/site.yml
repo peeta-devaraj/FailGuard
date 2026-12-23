@@ -23,3 +23,5 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: node --test website/source/tests/*.test.mjs
       - run: node check-site.mjs
+      - run: node export-static.mjs
+      - run: node check-static.mjs
