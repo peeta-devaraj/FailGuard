@@ -12,13 +12,13 @@ The [release qualification](release_qualification.md) records the advisory triag
 
 ## Inspect Rescue Lab
 
-[Open the live Rescue Lab](https://failguard-zeta.vercel.app/). The static deployment preserves the approved M10 site and needs no Python or physics service.
+[Open the live Rescue Lab](https://failguard-zeta.vercel.app/lab.html). The static deployment preserves the approved M10 site and needs no Python or physics service.
 
 The inspector opens with a real fixed-retry success against an unprotected failure. Compare both with frozen DQN, seek synchronized recordings, and inspect monitor signals, thresholds, disturbances, alerts, recovery actions, and native outcomes. Physical action completion is separate from task success. Failed recovery and missed advance detection remain visible.
 
 [![Authentic fixed-retry task success beside an unprotected failure, with the complete held-out counts visible](../experiments/results/milestone10-rescue-lab-desktop.jpg)](../rescue-lab/public/lab/demo/rescue-lab-60s.mp4)
 
-The preview links to the authentic 60-second edit. You can also [watch the captioned demo on the live site](https://failguard-zeta.vercel.app/). Its examples do not estimate outcome frequencies.
+The preview links to the authentic 60-second edit. You can also [watch the captioned demo on the live site](https://failguard-zeta.vercel.app/lab/demo/rescue-lab-60s.mp4). Its examples do not estimate outcome frequencies.
 
 From `rescue-lab`, using Node.js 24 and npm 11:
 

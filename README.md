@@ -31,7 +31,7 @@ This needs Git, Python 3.9 or newer and nothing else. It takes about a minute. I
 
 ## Look at the recordings
 
-With Node.js 22 or newer, run this from the `site` folder and open http://127.0.0.1:8537:
+**[Open the live site](https://failguard-zeta.vercel.app/)**, or run it yourself. With Node.js 22 or newer, run this from the `site` folder and open http://127.0.0.1:8537:
 
 ```
 node viewer/server.mjs --serve 8537
