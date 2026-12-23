@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Milestone 6 passive detection · FailGuard</title>
+  <link rel="icon" href="/field/mark.svg">
+  <link rel="stylesheet" href="/field/shared-clock/bench.css">
+  <link rel="stylesheet" href="/field/shared-clock/pages.css">
+  <link rel="stylesheet" href="/field/shared-clock/document.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mast">
+  <a class="brand" href="/"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+  <button class="btn menu-button" type="button" popovertarget="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" popover aria-label="Main navigation">
+    <a href="/decide.html">You decide</a>
+    <a href="/film.html">Film</a>
+    <a href="/live">Experimental Lab</a>
+    <a href="/study.html">Study</a>
+    <a href="/experiment.html">Placement Archive</a>
+    <a href="/research.html">Methods</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1" class="wrap document">
+<p class="document-source"><a href="/research.html">Methods</a> · Project document · <a href="detection.md">View source text</a></p>
+<h1>Milestone 6 passive detection</h1>
+<p>M6 adds episode-level calibration, a fixed fusion rule, passive alert state, and held-out evaluation. Frozen M5 models, normalization, datasets, and score interfaces remain unchanged. No recovery actions are executed.</p>
+<h2>Frozen detector</h2>
+<p><code>configs/detector_protocol_v1.json</code> declares all choices before held-out evaluation. Each score is divided by the median of its validation episode maxima, over 175 complete validation episodes. Fusion takes the maximum of the three normalized scores once all are ready at control 9. Individual detectors retain their M5 warmup. No learned fusion weights or test-based selection are used.</p>
+<p>The fixed comparison threshold is 1 in these normalized units. Each calibrated threshold is the <code>ceil((n+1)*0.95)</code> order statistic of 93 clean calibration-reference episode maxima. Alerts require strict exceedance, including ties at the threshold as negatives. All 100 calibration-pool episodes are scored through their final control with <code>iter_causal_episodes</code>; only the existing reference eligibility flag selects threshold references. No supervised future mask truncates exposure. The 93 references have independent environment seeds. Each detector exceeds its calibrated threshold in 3/93 references, or 3.23%. This is an in-sample calibration diagnostic, not held-out evidence.</p>
+<p>An alert starts a 20-control cooldown. A sustained exceedance can alert again exactly 20 controls later; no below-threshold rearming is required. Missing warmup scores cannot alert. Reset clears every alert clock. <code>DetectorMonitor</code> composes the existing monitor and preserves its outputs. Its snapshot includes both the M5 state and cooldown clocks, with a detector fingerprint. The runtime field <code>alert_active</code> means an emitted alert pulse. <code>detector_states</code> also records unsuppressed exceedance. <code>calibrated_risk</code> contains the normalized combined ranking score, not a probability.</p>
+<p><code>configs/detector_v1.json</code> pins the saved detector bundle checksum. The CLI accepts <code>--detector-config configs/detector_v1.json</code> together with the existing frozen <code>--checkpoint</code>. It replaces <code>--monitor-config</code> and remains logging-only.</p>
+<h2>Evaluation definitions</h2>
+<p>All 246 held-out episodes retain complete score exposure. Core, nominal supplement, and geometry challenge remain separate. Ranking metrics use the same valid physical H=15 rows at control 9 onward as M5. AUPRC means average precision. Threshold decision sensitivity counts positive rows exceeding the threshold, before cooldown suppression; these rows are correlated.</p>
+<p>Episode sensitivity counts physical-failure episodes with an emitted alert after disturbance onset and strictly before first physical onset. When no disturbance occurs, eligibility starts at episode start. Unreached disturbances and all physical failures remain in the denominator. H=15 timely sensitivity additionally requires an alert in the preceding 15 controls. A first alert farther in advance does not establish H=15 prediction; its timing is reported separately. Pre-disturbance and post-onset alerts never count as advance detection.</p>
+<p>Lead time is first eligible alert to baseline physical onset, in controls and seconds at 0.05 seconds/control. Lead-time medians condition on detected episodes. Misses retain null leads and remain in sensitivity denominators. Physical onset retains the frozen operational annotation semantics, including deadline-sensitive grasp and placement attempts.</p>
+<p>Primary clean false-alarm rates count successful no-disturbance episodes without physical events, across every control. The calibration reference rule additionally excludes stall annotations; this selection difference is disclosed. All clean outcomes also have a separate alert rate. Timeout-only episodes are reported separately and never counted as physical positives. Geometry contains one timeout-only episode; the combined calibrated detector alerts on it.</p>
+<p>Uncertainty resamples whole environment seeds, retaining matched conditions and overlapping histories. Episode metrics use 1,000 draws; ranking uses 200. Reports retain undefined-draw counts. Zero-event and all-detected percentile intervals can degenerate; they do not establish zero risk or certain sensitivity.</p>
+<h2>Measured results</h2>
+<p>The calibrated combined detector has core AUROC/AP 0.8366/0.4596, nominal 0.7968/0.3457, and geometry 0.5991/0.0795. Individual ranking metrics reproduce M5 exactly. Full individual and combined results for both thresholds are in <code>experiments/results/milestone6-metrics.json</code>.</p>
+<p>Combined pre-onset detections are 20/62 core, 4/4 nominal, and 2/5 geometry. All these episodes also have an H=15 timely alert. Their first-alert median leads are 5, 37.5, and 11.5 controls, respectively; the nominal median exceeds H=15 because an earlier alert may precede another timely alert. Miss counts are 42, 0, and 3.</p>
+<p>Combined clean false alarms are 5/18 core, 1/96 nominal, and 1/14 geometry. Fixed-threshold false alarms are 15/18, 74/96, and 14/14; fixed pre-onset detections are 26/62, 4/4, and 5/5. Calibration reduces false alarms while losing detection sensitivity. The core 27.78% false-alarm rate misses the 5% aspiration. Its seed-bootstrap 95% interval is approximately 10.97–50%. No test-informed correction is applied.</p>
+<p>Nominal and geometry results have only four and five physical-failure episodes. The nominal 4/4 bootstrap interval degenerates to 100%; it is weak evidence for population sensitivity. Geometry's combined sensitivity interval spans 0–100%. Placement coverage remains six training, two validation, and one geometry-test example. Combined fusion does not consistently outperform the individual monitors. Neither calibrated volatility nor GRU detects any of the five geometry physical failures. These negative results remain part of the evidence.</p>
+<h2>Reproduction</h2>
+<p>Windows commands use <code>.venv/Scripts/python.exe</code> and <code>PYTHONPATH=src</code>. Scripts refuse to overwrite existing score directories. M6 inference commands use one PyTorch CPU thread, matching frozen M5 execution. Direct API callers must use the same setting for bitwise score reproduction.</p>
+<ol><li>Run <code>scripts/calibrate_monitor.py --output &lt;new-calibration-directory&gt;</code> to reproduce validation scales and calibration thresholds.</li><li>Run <code>scripts/evaluate_detection.py --detector &lt;new-calibration-directory&gt;/detector.json --output &lt;new-test-directory&gt;</code> to score the frozen detector. Do not change detector choices after reading held-out results.</li><li>Run <code>scripts/check_detection.py</code> to independently recompute pinned thresholds, alert times, leads, ranking metrics, misses, and false-alarm counts from saved records. It also checks actual adapter inference against saved scores.</li><li>Run <code>scripts/verify.ps1</code> for regression tests, M5 artifact/replay checks, M6 reproduction, and real WSL passive detector checks.</li><li>Run <code>scripts/summarize_milestone6.py --verification &lt;receipt&gt;</code> to assemble completion evidence and every calibrated combined clean false-alarm case.</li></ol>
+<p>Full traces and detector bundles live under ignored <code>experiments/detection/</code>. The small pointer, protocol, metrics, reproduction receipt, physics receipt, and consolidated milestone evidence are retained. Reproduction requires the existing frozen M5 artifacts and dataset manifests, as in M5. M7 has not begun.</p>
+<p>The single requested full verification run passed all 101 tests, then stopped because the new reproduction checker omitted the one-thread setting. Six-thread GRU scores differed by at most 1.19e-7; one-thread scores matched exactly. The checker now sets one thread and retains exact assertions. The corrected reproduction check and remaining replay/physics gates were run separately. <code>milestone6-verification.json</code> distinguishes that component completion from the original failed full-command receipt. The full command was not rerun.</p>
+<p>The corrected full command subsequently passed on 19 November 2026 before M7 began: all 101 tests and every artifact/replay/physics gate passed. <code>experiments/results/milestone6-gate-completed.json</code> records that completed gate; the earlier failure and targeted completion remain preserved.</p>
+</main>
+</body>
+</html>

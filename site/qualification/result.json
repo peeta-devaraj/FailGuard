@@ -1,0 +1,559 @@
+{
+  "status": "PASS",
+  "method_executions": 24,
+  "controls": 2171,
+  "workspace": [
+    {
+      "id": "w01",
+      "xy_cm": [
+        0,
+        0
+      ],
+      "extension": false,
+      "controls": 85,
+      "first_success": 77,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 575.4347571670779,
+      "source_path_mm": 402.6731602919378,
+      "retreat_z_mm": 36.34636104106903,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w02",
+      "xy_cm": [
+        -12,
+        0
+      ],
+      "extension": false,
+      "controls": 91,
+      "first_success": 83,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 659.2089271602528,
+      "source_path_mm": 427.09947671340643,
+      "retreat_z_mm": 36.34396940469742,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w03",
+      "xy_cm": [
+        12,
+        0
+      ],
+      "extension": false,
+      "controls": 92,
+      "first_success": 84,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 643.044893229342,
+      "source_path_mm": 425.3682812069274,
+      "retreat_z_mm": 36.34687513113022,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w04",
+      "xy_cm": [
+        0,
+        -20
+      ],
+      "extension": false,
+      "controls": 108,
+      "first_success": 100,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 888.9252090036676,
+      "source_path_mm": 595.488319089231,
+      "retreat_z_mm": 36.34904325008392,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w05",
+      "xy_cm": [
+        -8,
+        20
+      ],
+      "extension": false,
+      "controls": 85,
+      "first_success": 77,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 555.975962987378,
+      "source_path_mm": 246.66062639551464,
+      "retreat_z_mm": 36.34262830018997,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w06",
+      "xy_cm": [
+        -12,
+        -20
+      ],
+      "extension": false,
+      "controls": 109,
+      "first_success": 101,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 937.1243456277156,
+      "source_path_mm": 612.7643468066814,
+      "retreat_z_mm": 36.34867072105408,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w07",
+      "xy_cm": [
+        12,
+        -20
+      ],
+      "extension": false,
+      "controls": 111,
+      "first_success": 103,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 932.2795221347384,
+      "source_path_mm": 614.5007687960551,
+      "retreat_z_mm": 36.34919971227646,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w08",
+      "xy_cm": [
+        -12,
+        20
+      ],
+      "extension": false,
+      "controls": 88,
+      "first_success": 80,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 611.3411540784135,
+      "source_path_mm": 283.4185709759204,
+      "retreat_z_mm": 36.342620849609375,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w09",
+      "xy_cm": [
+        12,
+        20
+      ],
+      "extension": false,
+      "controls": 91,
+      "first_success": 83,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 587.3579522674214,
+      "source_path_mm": 267.50988512520354,
+      "retreat_z_mm": 36.345310509204865,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w10",
+      "xy_cm": [
+        -16,
+        0
+      ],
+      "extension": true,
+      "controls": 94,
+      "first_success": 86,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 710.2919988717753,
+      "source_path_mm": 446.2291155648738,
+      "retreat_z_mm": 36.34309023618698,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w11",
+      "xy_cm": [
+        16,
+        0
+      ],
+      "extension": true,
+      "controls": 95,
+      "first_success": 87,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 691.6326871314163,
+      "source_path_mm": 442.7210718686344,
+      "retreat_z_mm": 36.34769469499588,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w12",
+      "xy_cm": [
+        0,
+        -23
+      ],
+      "extension": true,
+      "controls": 111,
+      "first_success": 103,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 950.6842260926202,
+      "source_path_mm": 630.4208446014527,
+      "retreat_z_mm": 36.34927421808243,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w13",
+      "xy_cm": [
+        -9,
+        23
+      ],
+      "extension": true,
+      "controls": 87,
+      "first_success": 79,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 585.6131558610322,
+      "source_path_mm": 247.76069945188414,
+      "retreat_z_mm": 36.34299337863922,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w14",
+      "xy_cm": [
+        -16,
+        -23
+      ],
+      "extension": true,
+      "controls": 115,
+      "first_success": 107,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 1029.078823542997,
+      "source_path_mm": 659.62620235078,
+      "retreat_z_mm": 36.34846955537796,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w15",
+      "xy_cm": [
+        16,
+        -23
+      ],
+      "extension": true,
+      "controls": 118,
+      "first_success": 110,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 1015.9468982236348,
+      "source_path_mm": 653.385361663268,
+      "retreat_z_mm": 36.34890168905258,
+      "recovery": null,
+      "stall_controls": 0
+    },
+    {
+      "id": "w16",
+      "xy_cm": [
+        16,
+        23
+      ],
+      "extension": true,
+      "controls": 97,
+      "first_success": 89,
+      "terminal_reason": "success_retreat_observed",
+      "stack_after_retreat": true,
+      "tcp_path_mm": 664.0053321253951,
+      "source_path_mm": 299.37331037001144,
+      "retreat_z_mm": 36.34735941886902,
+      "recovery": null,
+      "stall_controls": 0
+    }
+  ],
+  "challenges": [
+    {
+      "id": "source-a1",
+      "xy_cm": [
+        8.227,
+        -7.802
+      ],
+      "experiment": "source_push",
+      "treatment_control": 11,
+      "controls": [
+        95,
+        104
+      ],
+      "first_success": [
+        87,
+        96
+      ],
+      "terminal": [
+        "success_retreat_observed",
+        "success_retreat_observed"
+      ],
+      "loss_frame": [
+        null,
+        null
+      ],
+      "recovery": null,
+      "recovery_gate_observation": null,
+      "treatment_detail": {
+        "kind": "source_push",
+        "frame": 11,
+        "eligible": true,
+        "applied_substeps": 1,
+        "applied_controls": 0,
+        "physical_state_sha256": "f0c5c7a7898662bebb5bceb9b06c156af826900bbb8edce7ce36ec3ba9726557",
+        "task_state_sha256": "dfb7af2523e36b98cac26873f1440c7735409e8f67061aee66143a90c2018bef",
+        "source_before_m": [
+          0.0822695642709732,
+          -0.07802115380764008,
+          0.019999919459223747
+        ],
+        "tcp_before_m": [
+          0.07911653816699982,
+          -0.07359211891889572,
+          0.0842965841293335
+        ],
+        "grasp_at_trigger": false,
+        "type": "source_impulse",
+        "step_index": 11,
+        "observation_frame": 11,
+        "phase": "approach",
+        "severity": "high",
+        "source_position": [
+          0.0822695642709732,
+          -0.07802115380764008,
+          0.019999919459223747
+        ],
+        "force_newtons": [
+          -0.4209950227578427,
+          -3.7624029093743605,
+          0.0
+        ],
+        "nominal_slide_metres": 0.03,
+        "mass_kg": 0.06400000303983688,
+        "force_physics_steps": 1,
+        "physics_dt": 0.01,
+        "impulse_newton_seconds": [
+          -0.004209950227578427,
+          -0.037624029093743606,
+          0.0
+        ],
+        "source_after_control_m": [
+          0.0794823095202446,
+          -0.10301201045513153,
+          0.020000120624899864
+        ],
+        "grasp_after_control": false
+      }
+    },
+    {
+      "id": "source-a3",
+      "xy_cm": [
+        6.123,
+        -11.237
+      ],
+      "experiment": "source_push",
+      "treatment_control": 12,
+      "controls": [
+        98,
+        107
+      ],
+      "first_success": [
+        90,
+        99
+      ],
+      "terminal": [
+        "success_retreat_observed",
+        "success_retreat_observed"
+      ],
+      "loss_frame": [
+        null,
+        null
+      ],
+      "recovery": null,
+      "recovery_gate_observation": null,
+      "treatment_detail": {
+        "kind": "source_push",
+        "frame": 12,
+        "eligible": true,
+        "applied_substeps": 1,
+        "applied_controls": 0,
+        "physical_state_sha256": "d5fde912dc5712661da7c34d5dd1a8370abd2cf2b747917049ed13f6b0fed70f",
+        "task_state_sha256": "df386188fe55099c95cd9ec87f0edfc9e3492b44e461c4ef0d4268e1fc7e62ac",
+        "source_before_m": [
+          0.061229705810546875,
+          -0.11237078905105591,
+          0.019999932497739792
+        ],
+        "tcp_before_m": [
+          0.05942055955529213,
+          -0.10608521103858948,
+          0.08414897322654724
+        ],
+        "grasp_at_trigger": false,
+        "type": "source_impulse",
+        "step_index": 12,
+        "observation_frame": 12,
+        "phase": "approach",
+        "severity": "high",
+        "source_position": [
+          0.061229705810546875,
+          -0.11237078905105591,
+          0.019999932497739792
+        ],
+        "force_newtons": [
+          -0.6205996849470716,
+          -3.734671135816261,
+          0.0
+        ],
+        "nominal_slide_metres": 0.03,
+        "mass_kg": 0.06400000303983688,
+        "force_physics_steps": 1,
+        "physics_dt": 0.01,
+        "impulse_newton_seconds": [
+          -0.006205996849470716,
+          -0.03734671135816261,
+          0.0
+        ],
+        "source_after_control_m": [
+          0.057104673236608505,
+          -0.13719305396080017,
+          0.020000118762254715
+        ],
+        "grasp_after_control": false
+      }
+    },
+    {
+      "id": "fault-a1",
+      "xy_cm": [
+        8.227,
+        -7.802
+      ],
+      "experiment": "jaw_fault",
+      "treatment_control": 45,
+      "controls": [
+        47,
+        47
+      ],
+      "first_success": [
+        null,
+        null
+      ],
+      "terminal": [
+        "geometric_hold_lost",
+        "geometric_hold_lost"
+      ],
+      "loss_frame": [
+        46,
+        46
+      ],
+      "recovery": null,
+      "recovery_gate_observation": {
+        "terminal_source_z_mm": 92.55608916282654,
+        "terminal_tcp_minus_source_z_mm": 19.639767706394196,
+        "terminal_offset_error_mm": 19.59382244674079,
+        "terminal_jaw_width_mm": 37.25629113614559
+      },
+      "treatment_detail": {
+        "kind": "jaw_fault",
+        "frame": 45,
+        "eligible": true,
+        "applied_substeps": 0,
+        "applied_controls": 1,
+        "physical_state_sha256": "efde0b34378a0177b74cec418602e3953963777d6148773f1f9cac1935876efa",
+        "task_state_sha256": "39a6eda64e7a2090da1b98193468abe9872f74de6bf1062b21a0bdbf0288270a",
+        "source_before_m": [
+          0.0726534053683281,
+          -0.03973374515771866,
+          0.11199475079774857
+        ],
+        "tcp_before_m": [
+          0.07135804742574692,
+          -0.03980187326669693,
+          0.11206203699111938
+        ],
+        "grasp_at_trigger": true,
+        "nominal_jaw": -1.0,
+        "executed_jaw": 1.0,
+        "duration_seconds": 0.05,
+        "source_after_control_m": [
+          0.0691651776432991,
+          -0.023822573944926262,
+          0.10246557742357254
+        ],
+        "grasp_after_control": false
+      }
+    },
+    {
+      "id": "fault-a3",
+      "xy_cm": [
+        6.123,
+        -11.237
+      ],
+      "experiment": "jaw_fault",
+      "treatment_control": 46,
+      "controls": [
+        48,
+        48
+      ],
+      "first_success": [
+        null,
+        null
+      ],
+      "terminal": [
+        "geometric_hold_lost",
+        "geometric_hold_lost"
+      ],
+      "loss_frame": [
+        47,
+        47
+      ],
+      "recovery": null,
+      "recovery_gate_observation": {
+        "terminal_source_z_mm": 92.7186980843544,
+        "terminal_tcp_minus_source_z_mm": 19.518382847309113,
+        "terminal_offset_error_mm": 19.387700646740356,
+        "terminal_jaw_width_mm": 37.158215418457985
+      },
+      "treatment_detail": {
+        "kind": "jaw_fault",
+        "frame": 46,
+        "eligible": true,
+        "applied_substeps": 0,
+        "applied_controls": 1,
+        "physical_state_sha256": "1212f6d3b1311e88060f22b53873165852ec30f1739a3978240e3a473259de13",
+        "task_state_sha256": "dc15124206449b032738e07b9b40f23ca64e91d0c7ff0fe24e78a897f039ed32",
+        "source_before_m": [
+          0.054843343794345856,
+          -0.07325394451618195,
+          0.11196190863847733
+        ],
+        "tcp_before_m": [
+          0.053597599267959595,
+          -0.07332484424114227,
+          0.11213035881519318
+        ],
+        "grasp_at_trigger": true,
+        "nominal_jaw": -1.0,
+        "executed_jaw": 1.0,
+        "duration_seconds": 0.05,
+        "source_after_control_m": [
+          0.052639976143836975,
+          -0.05749069154262543,
+          0.10236362367868423
+        ],
+        "grasp_after_control": false
+      }
+    }
+  ],
+  "fault_recovery_qualified": false,
+  "preserved_lq2_files": 1580
+}

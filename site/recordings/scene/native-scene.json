@@ -1,0 +1,803 @@
+{
+  "status": "PASS",
+  "phases": [
+    {
+      "stage": "guest-ready",
+      "epoch_seconds": 1796391434.7791953,
+      "rss_kib": 13696,
+      "peak_rss_kib": 13696,
+      "cpu_user_seconds": 0.017063,
+      "cpu_system_seconds": 0.027301
+    },
+    {
+      "stage": "native-imports-complete",
+      "epoch_seconds": 1796391442.3420298,
+      "rss_kib": 374824,
+      "peak_rss_kib": 374824,
+      "cpu_user_seconds": 2.180956,
+      "cpu_system_seconds": 1.149959
+    },
+    {
+      "stage": "worker-modules-imported",
+      "epoch_seconds": 1796391443.0197477,
+      "rss_kib": 386856,
+      "peak_rss_kib": 386856,
+      "cpu_user_seconds": 2.24746,
+      "cpu_system_seconds": 1.201023
+    },
+    {
+      "stage": "scene-initialized",
+      "epoch_seconds": 1796391447.9089723,
+      "rss_kib": 486628,
+      "peak_rss_kib": 490976,
+      "cpu_user_seconds": 3.344129,
+      "cpu_system_seconds": 1.647948
+    },
+    {
+      "stage": "cleanup",
+      "epoch_seconds": 1796391448.064157,
+      "rss_kib": 488292,
+      "peak_rss_kib": 490976,
+      "cpu_user_seconds": 3.474337,
+      "cpu_system_seconds": 1.652722
+    }
+  ],
+  "control_requests": 0,
+  "controls": 0,
+  "expected_implementation": "2742816ad1bb7d1847dd814def012faf99c5c1121bed95c75682e057f3bfe5ee",
+  "worker_implementation": "2742816ad1bb7d1847dd814def012faf99c5c1121bed95c75682e057f3bfe5ee",
+  "environment": {
+    "schema_version": 1,
+    "task": "StackCube-v1",
+    "robot": "panda",
+    "controller": "pd_ee_delta_pos",
+    "obs_mode": "state",
+    "observation_fields_in_flatten_order": [
+      {
+        "name": "agent.qpos",
+        "shape": [
+          9
+        ],
+        "size": 9,
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "agent.qvel",
+        "shape": [
+          9
+        ],
+        "size": 9,
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "extra.tcp_pose",
+        "shape": [
+          7
+        ],
+        "size": 7,
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "extra.cubeA_pose",
+        "shape": [
+          7
+        ],
+        "size": 7,
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "extra.cubeB_pose",
+        "shape": [
+          7
+        ],
+        "size": 7,
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "extra.tcp_to_cubeA_pos",
+        "shape": [
+          3
+        ],
+        "size": 3,
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "extra.tcp_to_cubeB_pos",
+        "shape": [
+          3
+        ],
+        "size": 3,
+        "dtype": "torch.float32"
+      },
+      {
+        "name": "extra.cubeA_to_cubeB_pos",
+        "shape": [
+          3
+        ],
+        "size": 3,
+        "dtype": "torch.float32"
+      }
+    ],
+    "action_shape": [
+      4
+    ],
+    "action_low": [
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "action_high": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "control_frequency_hz": 20,
+    "simulation_frequency_hz": 100,
+    "episode_limit": 200,
+    "physics": "physx_cpu",
+    "physics_configuration": {
+      "spacing": 5,
+      "sim_freq": 100,
+      "control_freq": 20,
+      "gpu_memory_config": {
+        "temp_buffer_capacity": 16777216,
+        "max_rigid_contact_count": 524288,
+        "max_rigid_patch_count": 262144,
+        "heap_capacity": 67108864,
+        "found_lost_pairs_capacity": 33554432,
+        "found_lost_aggregate_pairs_capacity": 1024,
+        "total_aggregate_pairs_capacity": 1024,
+        "collision_stack_size": 4194304
+      },
+      "scene_config": {
+        "gravity": [
+          0.0,
+          0.0,
+          -9.81
+        ],
+        "bounce_threshold": 2.0,
+        "sleep_threshold": 0.005,
+        "contact_offset": 0.02,
+        "rest_offset": 0,
+        "solver_position_iterations": 15,
+        "solver_velocity_iterations": 1,
+        "enable_pcm": true,
+        "enable_tgs": true,
+        "enable_ccd": false,
+        "enable_enhanced_determinism": false,
+        "enable_friction_every_iteration": true,
+        "cpu_workers": 0
+      },
+      "default_materials_config": {
+        "static_friction": 0.3,
+        "dynamic_friction": 0.3,
+        "restitution": 0
+      }
+    },
+    "platform": "Linux",
+    "packages": {
+      "mani-skill": "3.0.1",
+      "sapien": "3.0.3",
+      "torch": "2.11.0+cpu",
+      "numpy": "1.26.4"
+    },
+    "id": "d8d3e4ed11d5f593f1a5fe2a7c601c5fa5b5423f07964f774b8cf159604c6c1a"
+  },
+  "setup": {
+    "seed": 61023,
+    "bounds": {
+      "x_cm": [
+        -12,
+        12
+      ],
+      "y_cm": [
+        -20,
+        20
+      ]
+    },
+    "default_cm": [
+      -10.172,
+      -5.133
+    ],
+    "clearance_cm": 6,
+    "initial_frame": {
+      "source": [
+        -0.10172,
+        -0.05133,
+        0.02
+      ],
+      "target": [
+        0.01292,
+        0.24639,
+        0.02
+      ],
+      "arm": [
+        [
+          -0.615,
+          0.0,
+          -0.0
+        ],
+        [
+          -0.615,
+          -0.0,
+          0.333
+        ],
+        [
+          -0.615,
+          -0.0,
+          0.333
+        ],
+        [
+          -0.49768,
+          0.00019,
+          0.62642
+        ],
+        [
+          -0.42108,
+          -5e-05,
+          0.59579
+        ],
+        [
+          -0.08581,
+          -0.00123,
+          0.3912
+        ],
+        [
+          -0.08581,
+          -0.00123,
+          0.3912
+        ],
+        [
+          0.00202,
+          -0.00159,
+          0.39667
+        ],
+        [
+          0.00867,
+          -0.00161,
+          0.28988
+        ]
+      ],
+      "fingers": [
+        [
+          0.01245,
+          -0.04162,
+          0.23161
+        ],
+        [
+          0.01215,
+          0.03838,
+          0.23157
+        ]
+      ],
+      "tcp": [
+        0.0151,
+        -0.00163,
+        0.18668
+      ],
+      "orientation_wxyz": {
+        "source": [
+          0.9995756,
+          0.0,
+          0.0,
+          -0.0291334
+        ],
+        "target": [
+          0.4341386,
+          0.0,
+          0.0,
+          0.9008461
+        ],
+        "arm": [
+          [
+            1.0000001,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.9999998,
+            0.0,
+            -1e-07,
+            0.0008095
+          ],
+          [
+            0.6942495,
+            -0.6944657,
+            0.1331069,
+            0.1342309
+          ],
+          [
+            0.9819692,
+            -0.0005725,
+            0.1890355,
+            -0.0013849
+          ],
+          [
+            0.2784446,
+            0.2796113,
+            0.6488402,
+            -0.6506093
+          ],
+          [
+            0.3946064,
+            0.0019041,
+            0.918848,
+            -0.0007874
+          ],
+          [
+            0.7067891,
+            0.7067379,
+            -0.0234416,
+            0.0205279
+          ],
+          [
+            -0.0117513,
+            0.9241486,
+            -0.3807661,
+            0.0287848
+          ],
+          [
+            0.0001587,
+            0.9995149,
+            0.0018743,
+            0.0310907
+          ]
+        ],
+        "fingers": [
+          [
+            0.0001587,
+            0.9995149,
+            0.0018743,
+            0.0310907
+          ],
+          [
+            0.0001587,
+            0.9995149,
+            0.0018743,
+            0.0310907
+          ]
+        ]
+      }
+    },
+    "surfaces": [
+      {
+        "id": "low",
+        "label": "Low friction",
+        "static_friction": 0.05,
+        "dynamic_friction": 0.04
+      },
+      {
+        "id": "original",
+        "label": "Original",
+        "static_friction": 0.3,
+        "dynamic_friction": 0.3
+      },
+      {
+        "id": "high",
+        "label": "High friction",
+        "static_friction": 0.9,
+        "dynamic_friction": 0.75
+      }
+    ],
+    "panda_rig": {
+      "arm": [
+        [
+          {
+            "asset": "panda-assets/link0.glb",
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "asset": "panda-assets/link1.glb",
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "asset": "panda-assets/link2.glb",
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "asset": "panda-assets/link3.glb",
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "asset": "panda-assets/link4.glb",
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "asset": "panda-assets/link5.glb",
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "asset": "panda-assets/link6.glb",
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "asset": "panda-assets/link7.glb",
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "asset": "panda-assets/hand.glb",
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      ],
+      "fingers": [
+        [
+          {
+            "asset": "panda-assets/finger.glb",
+            "xyz": [
+              0,
+              0,
+              0
+            ],
+            "rpy": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        [
+          {
+            "asset": "panda-assets/finger.glb",
+            "xyz": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rpy": [
+              0.0,
+              0.0,
+              3.141592653589793
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          }
+        ]
+      ],
+      "table": {
+        "asset": "panda-assets/table.glb",
+        "position": [
+          -0.12,
+          0.0,
+          -0.91964
+        ],
+        "yaw": 3.141592653589793,
+        "scale": 1.75
+      }
+    }
+  },
+  "identities": {
+    "detector": "3c8541a772b0577a7ac596127cdb00aa2ef06acf052d722fc790c15bc61ea21e",
+    "recovery": "cb7189b705243d36a63b89673f00e9e0af454d383b34ad88fa9be136fddb9ad7",
+    "base_policy_sha256": "8f4ae4910cb8e5e9fcd35483a58c3fb5777138496c845fb07be840261eb01b99",
+    "worker_source": "<LOCAL_PATH>/Desktop/FailGuard-Review/M2X-Outputs/20261204-141015/candidate/scripts/serve_cube_placement.py"
+  },
+  "linux_module_fingerprints": {
+    "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/sapien/pysapien_pinocchio.cpython-310-x86_64-linux-gnu.so": "dada569b8f080a6f8cce387f8f3a2ffe2b5849e8c2fb0dbc9e865279be204fcf",
+    "<LOCAL_PATH>/.local/share/failguard-setup/venv/lib/python3.10/site-packages/sapien/pysapien.cpython-310-x86_64-linux-gnu.so": "bdb8967f4fb2a9cedd1bbfaed0993cd4847a0f664b83d429c937cd0aeca0347c"
+  },
+  "lavapipe": {
+    "config": "<LOCAL_PATH>/.local/share/failguard-setup/vulkan/root/usr/share/vulkan/icd.d/lvp_icd.x86_64.json",
+    "config_sha256": "cf131d955645f4c78686a5e5e76e08640633b9e8d7c9f12611786352cc60cee5",
+    "library": "<LOCAL_PATH>/.local/share/failguard-setup/vulkan/root/usr/lib/x86_64-linux-gnu/libvulkan_lvp.so",
+    "library_sha256": "a31f463d511cb71b6fa4065022f103d013a4f2ba2076569cd3af259e1d7b4922"
+  },
+  "pinocchio": {
+    "link_index": 10,
+    "forward_kinematics_error_m": 1.043081283569336e-07,
+    "physics_calls": 0
+  },
+  "initial_physical_pose": {
+    "source": [
+      -0.10172,
+      -0.05133,
+      0.02
+    ],
+    "target": [
+      0.01292,
+      0.24639,
+      0.02
+    ],
+    "arm": [
+      [
+        -0.615,
+        0.0,
+        -0.0
+      ],
+      [
+        -0.615,
+        -0.0,
+        0.333
+      ],
+      [
+        -0.615,
+        -0.0,
+        0.333
+      ],
+      [
+        -0.49768,
+        0.00019,
+        0.62642
+      ],
+      [
+        -0.42108,
+        -5e-05,
+        0.59579
+      ],
+      [
+        -0.08581,
+        -0.00123,
+        0.3912
+      ],
+      [
+        -0.08581,
+        -0.00123,
+        0.3912
+      ],
+      [
+        0.00202,
+        -0.00159,
+        0.39667
+      ],
+      [
+        0.00867,
+        -0.00161,
+        0.28988
+      ]
+    ],
+    "fingers": [
+      [
+        0.01245,
+        -0.04162,
+        0.23161
+      ],
+      [
+        0.01215,
+        0.03838,
+        0.23157
+      ]
+    ],
+    "tcp": [
+      0.0151,
+      -0.00163,
+      0.18668
+    ],
+    "orientation_wxyz": {
+      "source": [
+        0.9995756,
+        0.0,
+        0.0,
+        -0.0291334
+      ],
+      "target": [
+        0.4341386,
+        0.0,
+        0.0,
+        0.9008461
+      ],
+      "arm": [
+        [
+          1.0000001,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.9999998,
+          0.0,
+          -1e-07,
+          0.0008095
+        ],
+        [
+          0.6942495,
+          -0.6944657,
+          0.1331069,
+          0.1342309
+        ],
+        [
+          0.9819692,
+          -0.0005725,
+          0.1890355,
+          -0.0013849
+        ],
+        [
+          0.2784446,
+          0.2796113,
+          0.6488402,
+          -0.6506093
+        ],
+        [
+          0.3946064,
+          0.0019041,
+          0.918848,
+          -0.0007874
+        ],
+        [
+          0.7067891,
+          0.7067379,
+          -0.0234416,
+          0.0205279
+        ],
+        [
+          -0.0117513,
+          0.9241486,
+          -0.3807661,
+          0.0287848
+        ],
+        [
+          0.0001587,
+          0.9995149,
+          0.0018743,
+          0.0310907
+        ]
+      ],
+      "fingers": [
+        [
+          0.0001587,
+          0.9995149,
+          0.0018743,
+          0.0310907
+        ],
+        [
+          0.0001587,
+          0.9995149,
+          0.0018743,
+          0.0310907
+        ]
+      ]
+    }
+  }
+}

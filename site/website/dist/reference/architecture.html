@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FailGuard architecture · FailGuard</title>
+  <link rel="icon" href="/field/mark.svg">
+  <link rel="stylesheet" href="/field/shared-clock/bench.css">
+  <link rel="stylesheet" href="/field/shared-clock/pages.css">
+  <link rel="stylesheet" href="/field/shared-clock/document.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mast">
+  <a class="brand" href="/"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+  <button class="btn menu-button" type="button" popovertarget="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" popover aria-label="Main navigation">
+    <a href="/decide.html">You decide</a>
+    <a href="/film.html">Film</a>
+    <a href="/live">Experimental Lab</a>
+    <a href="/study.html">Study</a>
+    <a href="/experiment.html">Placement Archive</a>
+    <a href="/research.html">Methods</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1" class="wrap document">
+<p class="document-source"><a href="/research.html">Methods</a> · Project document · <a href="architecture.md">View source text</a></p>
+<h1>FailGuard architecture</h1>
+<p>FailGuard separates a frozen manipulation policy, causal monitoring, calibrated alerting, physical recovery, and evaluation. Retrospective labels supervise and evaluate the monitors. They never enter deployed selector inputs.</p>
+<pre tabindex="0"><code>flowchart LR
+    State[48 causal state values] --&gt; BC[Frozen chunked BC policy]
+    BC --&gt; Queue[Pending base commands]
+    State --&gt; Monitor[Disagreement, volatility, GRU]
+    BC --&gt; Monitor
+    Monitor --&gt; Alert[Frozen scaling, fusion, thresholds]
+    Alert --&gt; Selector[Fixed retry or experimental DQN]
+    State --&gt; Mask[Geometry and budget eligibility]
+    Mask --&gt; Selector
+    Selector --&gt; Executor[Continue, abort, realign, regrasp]
+    Queue --&gt; Executor
+    Executor --&gt; Physics[Physical controller]
+    Physics --&gt; State
+    State --&gt; Labels[Retrospective annotations]
+    Labels --&gt; Evidence[Saved outcomes and traces]
+    Evidence --&gt; Lab[Static Rescue Lab]</code></pre>
+<p>The main contract is StackCube-v1, Panda, <code>pd_ee_delta_pos</code>, 48 flattened state values and four command dimensions. Translation and gripper commands remain bounded. Physics runs at 100 Hz, controls at 20 Hz, and the task horizon is 200 controls. Native task success is separate from an intermediate physical proxy.</p>
+<p><code>bc.py</code> implements supervised action regression, training-only normalization, gated task-relative features, two hidden layers and bounded decoded commands. The selected StackCube model executes eight-command chunks. Ensemble monitoring uses stateless first-command predictions at the same observation, preserving the base queue.</p>
+<p><code>monitors.py</code> combines three frozen BC replicas' disagreement, eight-control phase-normalized volatility, and a hidden-64 GRU over ten rows of 48 state values plus four base commands. Future labels remain separate targets. Incomplete windows, unresolved candidates and post-onset samples are explicitly censored. Stall and timeout are separate outcomes.</p>
+<p><code>detection.py</code> and <code>detector_runtime.py</code> apply validation-derived scaling, fixed max fusion, clean episode-maximum calibration and a 20-control cooldown. Ninety-three successful clean references supply thresholds. The observed 3/93 calibration alerts do not guarantee test false alarms under shift. Missing warmup scores remain unavailable. Scores are not failure probabilities.</p>
+<p><code>recovery.py</code> owns eligibility, stages, bounded commands, completion proxies and a two-physical-attempt limit. Realign reserves 16 controls, regrasp 58 and continue normally uses ten. Abort terminates without success. Raised sources, unsafe geometry, unreachable states and insufficient budgets can block physical actions. Return from a physical attempt clears the base queue. Failed attempts remain charged.</p>
+<p>Fixed retry chooses eligible regrasp, then realign, then continue. The experimental selector starts at the first detector alert and decides after each option. Its 72 features include normalized observation/base command, monitor scores and availability, phase, remaining budget, interventions, previous action/completion and cooldown. Rewards, evaluator outcomes, future states and disturbance identity are excluded.</p>
+<p><code>recovery_mdp.py</code> records actual option durations. <code>recovery_dqn.py</code> uses masked Double DQN, replay with replacement, Huber loss, target synchronization and optimizer updates. The online network selects the next valid action and the target network evaluates it. Terminal and finite-horizon truncated transitions never bootstrap. The <a href="rl_report.html">RL report</a> gives the exact target.</p>
+<p>Snapshots preserve simulator/controller state, elapsed controls, policy queue, monitor histories, detector cooldowns, executor, disturbances, RNGs and cached predictions. Restoration initializes matched experimental branches. Physical recovery never teleports objects or resets the horizon. The documented M9 correction preserves a captured causal observation when recomputation differs slightly, with rejection above 1e-6.</p>
+<p><code>evaluation_runtime.py</code> supports common-initial-state full episodes and strict common-prefix disturbance branches. Full-episode recovery can alter phase reachability. Oracle-assisted feasibility remains separate. Whole environment seeds are the uncertainty clusters. All planned failures, technical attempts and unreached cases remain recorded.</p>
+<p><code>demo_export.py</code> exports saved M9 traces and existing footage. Video frame t follows control t, while score t precedes it. The clock conventions <span class="archived-path">(project file docs/rescue_lab.md)</span> separate causal scores from retrospective events. Rescue Lab consumes static JSON and MP4, with no simulator backend.</p>
+<p>Archived V2 modules are experimental. <code>near_target_recovery.py</code> and <code>incremental_descent.py</code> are not deployed V1 actions. No V2 pilot trains DQN, retunes the frozen detector, or promotes a setting using held-out V1 results.</p>
+</main>
+</body>
+</html>

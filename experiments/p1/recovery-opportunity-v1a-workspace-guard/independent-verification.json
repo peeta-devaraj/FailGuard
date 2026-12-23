@@ -1,0 +1,72 @@
+{
+  "status": "verified",
+  "utc": "2026-12-01T14:13:36.930610+00:00",
+  "protected_files": 1813,
+  "blocked_run_files": 2435,
+  "blocked_run_tree_sha256": "19bcc2d851802dec5ab5b1624f457643a73b6ea44452b956ac6761c19ab83364",
+  "trace_files_verified": 2909,
+  "slots_by_stage": {
+    "engineering": 2,
+    "calibration": 200,
+    "development": 2040,
+    "opportunity": 720,
+    "opportunity-repeat": 8
+  },
+  "workspace_rejections_total": 17,
+  "workspace_rejections_scored": 8,
+  "selected": [
+    "frozen",
+    "fixed_priority"
+  ],
+  "reference_baseline": {
+    "clean_cases": 60,
+    "clean_success": 55,
+    "disturbed_cases": 144,
+    "disturbed_cost": 0.1791597222222222,
+    "disturbed_cost_units": 25799,
+    "disturbed_success": 119,
+    "eligible_clean": 52,
+    "false_alerts": 2,
+    "qualified": true
+  },
+  "repeat_count": 8,
+  "gates": {
+    "timing": {
+      "decision": "NO-GO",
+      "reference": 69,
+      "oracle": 69,
+      "gained": 0,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "winning_seeds": []
+    },
+    "action_selection": {
+      "decision": "NO-GO",
+      "reference": 69,
+      "oracle": 70,
+      "gained": 1,
+      "interval_95": [
+        0.0,
+        0.041666666666666664
+      ],
+      "winning_seeds": [
+        3100003
+      ]
+    }
+  },
+  "rerun_compute": {
+    "cpu_seconds": 2969.0028011040004,
+    "engineering_slots": 2,
+    "native_controls": 378780,
+    "primary_slots": 2968,
+    "retry_slots": 0,
+    "slots": 2970,
+    "wall_seconds": 3398.5396956829995
+  },
+  "read_only_verification_usage": {
+    "wall_seconds": 31.235184799999843,
+    "cpu_seconds": 30.703125
+  }
+}

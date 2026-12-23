@@ -1,0 +1,52 @@
+{
+ "what": "Six frozen M9 trials drawn from their saved poses in the Experimental Lab's scene. Not the original benchmark video. No physics was run.",
+ "timing": "Video frame t shows the observation after control t, at 20 frames a second",
+ "calculated_poses_against_saved_poses": {
+  "frames_with_saved_links": 5354,
+  "worst": {
+   "link_mm": 0.008682,
+   "link_degrees": 7.4e-05,
+   "gripper_mm": 0.00065,
+   "gripper_degrees": 6.6e-05
+  }
+ },
+ "code_sha256": {
+  "viewer/bench-scene.mjs": "0911b26c274fb599686f48eec162287e0789d1bd1936ea06ef4c56a8363fee4d",
+  "recordings/scene/native-scene.json": "e2b0c8d0568977177b13ebfac947d144de9c369dede43b6e792dcf08548cecb6",
+  "website/source/render-m9/poses.py": "c041d1961744ee5e1fb0bd12d0ec9b5a3778e78d0109f64401864cfc4a9ad946",
+  "website/source/render-m9/draw.mjs": "9ce81762747ccaea1f31d3b8a7342c168049b5feb3d165d7ff8dcea04c5adb04"
+ },
+ "clips": {
+  "core-70000-source_impulse-high--full--no_recovery": {
+   "frames": 200,
+   "episode_sha256": "b257abc9c49c12129963bd9ffd0954329db71c427d1787f510ce4a05e2de0bac",
+   "video_sha256": "daddf1c2d340c33fd0a814bbd1709d5602b8e9bf205c1a0d4d5738ea02ee0fbf"
+  },
+  "core-70000-source_impulse-high--full--fixed_retry": {
+   "frames": 147,
+   "episode_sha256": "88b1629109d2c9427b4bd7487c8686f81f5d444f10330c08386eddf314ba7302",
+   "video_sha256": "2245b1274eb3d4f4a72cdda6c9f916bc6c89d336694d5a0ce9878d418e5692ca"
+  },
+  "core-70000-source_impulse-high--full--dqn_seed_1": {
+   "frames": 200,
+   "episode_sha256": "7c5cd9effd800ad958bed4e1453c0d9882102959b5283f625d5b4b0bb5ffcf83",
+   "video_sha256": "7b469af63407ec63156faf44882b420d3b7eb1615892825e066d8885ee8c8590"
+  },
+  "core-70002-grasp_disruption-medium--full--no_recovery": {
+   "frames": 200,
+   "episode_sha256": "86bc6f761b17fbf0a3b356e54269a1e5b4c6118a7aec85285c5fee76c5081dc3",
+   "video_sha256": "d0b353630d8bd4ff64b2df9135e8eae714f78b16df2b97c8813eccffe23428d6"
+  },
+  "core-70002-grasp_disruption-medium--full--fixed_retry": {
+   "frames": 159,
+   "episode_sha256": "6ae87d80c356e76045e6201802965d0723efae97e0bcc9f4c5aa5e4b143ea3b1",
+   "video_sha256": "e525d9b1ed6799cbbe0e66f25b820392d34a903b96a9da279c0f7924bf4cc9b4"
+  },
+  "core-70002-grasp_disruption-medium--full--dqn_seed_1": {
+   "frames": 199,
+   "episode_sha256": "40642679f797198432047f6fff70f55e207193508f0319507d52e8c2245a6554",
+   "video_sha256": "792092a733cdf804b9a2af5807cf44b19a1618ac80fef2af75967dbe8ece478d"
+  }
+ },
+ "view": "The Experimental Lab's camera position, with a slightly wider view so the whole robot stays in the picture"
+}

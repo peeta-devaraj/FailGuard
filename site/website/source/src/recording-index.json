@@ -1,0 +1,1379 @@
+[
+ {
+  "id": "lq4-owner-fault",
+  "group": "comparison",
+  "comparison": "recovery_methods",
+  "condition": "jaw_fault",
+  "stored": "recordings/lq4",
+  "sha256": "f0ab84eb8e26864a78dee49ff5137e734072c98f4d0901dd5c7c9a030355d0f9",
+  "seed": 61023,
+  "sources": [
+   [
+    -14.897,
+    -18.609
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "jaw_fault",
+    "controls": 54,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   },
+   {
+    "condition": "jaw_fault",
+    "controls": 154,
+    "stacked": 146,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "live-a945169e54dbdb9c",
+  "group": "comparison",
+  "comparison": "recovery_methods",
+  "condition": "jaw_fault",
+  "stored": "native/owner-runs",
+  "sha256": "54ee5965ef428b658b09ddcb76b40f6e0f12c5ea9ec6a939098413edcbc46090",
+  "seed": 61023,
+  "sources": [
+   [
+    6.123,
+    -11.237
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "jaw_fault",
+    "controls": 48,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   },
+   {
+    "condition": "jaw_fault",
+    "controls": 145,
+    "stacked": 137,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "live-60c6dfc85cdf0529",
+  "group": "comparison",
+  "comparison": "recovery_methods",
+  "condition": "jaw_fault",
+  "stored": "native/owner-runs",
+  "sha256": "c87125dc55ed7221a1ebde34f7330f8392a86cc7f2d404be80e0c2b505f6c60d",
+  "seed": 61023,
+  "sources": [
+   [
+    6.123,
+    -11.237
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "jaw_fault",
+    "controls": 48,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   },
+   {
+    "condition": "jaw_fault",
+    "controls": 145,
+    "stacked": 137,
+    "held": true,
+    "reason": null
+   }
+  ],
+  "repeat": "live-a945169e54dbdb9c"
+ },
+ {
+  "id": "lq4-a1-fault",
+  "group": "comparison",
+  "comparison": "recovery_methods",
+  "condition": "jaw_fault",
+  "stored": "recordings/lq4",
+  "sha256": "52c35019c9e2499f324f0f8592c2f456d8def6b47a68fe2c2419aeaf61cb0597",
+  "seed": 61023,
+  "sources": [
+   [
+    8.227,
+    -7.802
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "jaw_fault",
+    "controls": 47,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   },
+   {
+    "condition": "jaw_fault",
+    "controls": 144,
+    "stacked": 136,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "live-bd8d46d3de115ac4",
+  "group": "comparison",
+  "comparison": "recovery_methods",
+  "condition": "jaw_fault",
+  "stored": "native/owner-runs",
+  "sha256": "138fd61b6c7d253eef2be01b5f44e616ad3ab25ec1292c638630d2989543573b",
+  "seed": 61023,
+  "sources": [
+   [
+    8.227,
+    -7.802
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "jaw_fault",
+    "controls": 47,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   },
+   {
+    "condition": "jaw_fault",
+    "controls": 144,
+    "stacked": 136,
+    "held": true,
+    "reason": null
+   }
+  ],
+  "repeat": "lq4-a1-fault"
+ },
+ {
+  "id": "live-636705caab9e9193",
+  "group": "comparison",
+  "comparison": "recovery_methods",
+  "condition": "jaw_fault",
+  "stored": "native/owner-runs",
+  "sha256": "6a0cd26713b79de315ac3a796308c458f957d414ec4f20434c5d788adf8cefdf",
+  "seed": 61023,
+  "sources": [
+   [
+    16,
+    17.137
+   ]
+  ],
+  "valid": false,
+  "delivered": false,
+  "lanes": [
+   {
+    "condition": "jaw_fault",
+    "controls": 94,
+    "stacked": 86,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "jaw_fault",
+    "controls": 94,
+    "stacked": 86,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "lq4-owner-clean",
+  "group": "comparison",
+  "comparison": "recovery_methods",
+  "condition": "clean",
+  "stored": "recordings/lq4",
+  "sha256": "c6103102c090c72917d0f5ccad225b8257b5bfa51a162ae71c254483da2975bc",
+  "seed": 61023,
+  "sources": [
+   [
+    -14.897,
+    -18.609
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 110,
+    "stacked": 102,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 110,
+    "stacked": 102,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "live-2db71b41981e78ef",
+  "group": "comparison",
+  "comparison": "recovery_methods",
+  "condition": "clean",
+  "stored": "native/owner-runs",
+  "sha256": "d11faa3422c34c0ae7ff673e3d6b9da2302e24b155b43d9b1295de00c0b80931",
+  "seed": 61023,
+  "sources": [
+   [
+    6.123,
+    -11.237
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 98,
+    "stacked": 90,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 98,
+    "stacked": 90,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "lq4-a1-clean",
+  "group": "comparison",
+  "comparison": "recovery_methods",
+  "condition": "clean",
+  "stored": "recordings/lq4",
+  "sha256": "ab29a4f47d6a723ae57a71275643391de2c057f2a4d646e4b3a2f3afe8d3f45b",
+  "seed": 61023,
+  "sources": [
+   [
+    8.227,
+    -7.802
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 95,
+    "stacked": 87,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 95,
+    "stacked": 87,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "live-47034310c97db612",
+  "group": "comparison",
+  "comparison": "recovery_methods",
+  "condition": "clean",
+  "stored": "native/owner-runs",
+  "sha256": "0e4b11493cca9418a3cc3eda1f8ebad398f27c3077babbf2c1dfe360eed8cf01",
+  "seed": 61023,
+  "sources": [
+   [
+    8.227,
+    -7.802
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 95,
+    "stacked": 87,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 95,
+    "stacked": 87,
+    "held": true,
+    "reason": null
+   }
+  ],
+  "repeat": "lq4-a1-clean"
+ },
+ {
+  "id": "live-4cb2f6dbe0bbccb0",
+  "group": "comparison",
+  "comparison": "live_condition",
+  "condition": "jaw_fault",
+  "stored": "recordings/lq3",
+  "sha256": "a26578ec96f37bd5e07407b2d069de5fa24bce5c66cef701a36e4aaf57daddb6",
+  "seed": 61023,
+  "sources": [
+   [
+    -14.897,
+    -18.609
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 110,
+    "stacked": 102,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "jaw_fault",
+    "controls": 54,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   }
+  ]
+ },
+ {
+  "id": "live-f1bcbb9d4b8162eb",
+  "group": "comparison",
+  "comparison": "live_condition",
+  "condition": "jaw_fault",
+  "stored": "recordings/lq4",
+  "sha256": "69e8817f7b0cca7bea5eb7354c04dc9daadd3e4832a9920187d24bf26ac19a3f",
+  "seed": 61023,
+  "sources": [
+   [
+    15.13,
+    -23
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 117,
+    "stacked": 109,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "jaw_fault",
+    "controls": 59,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   }
+  ]
+ },
+ {
+  "id": "live-70f249c998d5404e",
+  "group": "comparison",
+  "comparison": "live_condition",
+  "condition": "jaw_fault",
+  "stored": "recordings/lq5",
+  "sha256": "2867883f5e6dfd7208cc45a9a56de585c69a972ff691a114680fa0d7f50853fb",
+  "seed": 61023,
+  "sources": [
+   [
+    15.13,
+    -23
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 117,
+    "stacked": 109,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "jaw_fault",
+    "controls": 59,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   }
+  ],
+  "repeat": "live-f1bcbb9d4b8162eb"
+ },
+ {
+  "id": "source-a3",
+  "group": "comparison",
+  "comparison": "live_condition",
+  "condition": "source_push",
+  "stored": "recordings/lq3",
+  "sha256": "6bf50b48ffa0bf44db8d49005b99ecb9ee3c83c713ce4029ec6358637163ec94",
+  "seed": 61023,
+  "sources": [
+   [
+    6.123,
+    -11.237
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 98,
+    "stacked": 90,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "source_push",
+    "controls": 107,
+    "stacked": 99,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "source-a1",
+  "group": "comparison",
+  "comparison": "live_condition",
+  "condition": "source_push",
+  "stored": "recordings/lq3",
+  "sha256": "494bc67c7132d04d944bee99d87ba8fe3a321516f67b900dcca0b0776132448f",
+  "seed": 61023,
+  "sources": [
+   [
+    8.227,
+    -7.802
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 95,
+    "stacked": 87,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "source_push",
+    "controls": 104,
+    "stacked": 96,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "live-6b3c06c286890d80",
+  "group": "comparison",
+  "comparison": "live_condition",
+  "condition": "source_push",
+  "stored": "recordings/lq3",
+  "sha256": "192435797ef5798c55fb4d21030e3364a770ff1e88ae9a66ceed1b4efdd63033",
+  "seed": 61023,
+  "sources": [
+   [
+    14.532,
+    -9.246
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 101,
+    "stacked": 93,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "source_push",
+    "controls": 110,
+    "stacked": 102,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "live-0455b2d0189dcb8e",
+  "group": "comparison",
+  "comparison": "live_condition",
+  "condition": "held_tug",
+  "stored": "recordings/lq3",
+  "sha256": "d1cd829f881f9e3ece45ff0eb7112dca6cde3be06fcc578bf831bd03c0f3243d",
+  "seed": 61023,
+  "sources": [
+   [
+    -14.897,
+    -18.609
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 110,
+    "stacked": 102,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "held_tug",
+    "controls": 110,
+    "stacked": 102,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "live-6e1034faa76a551b",
+  "group": "comparison",
+  "comparison": "live_condition",
+  "condition": "held_tug",
+  "stored": "recordings/lq5",
+  "sha256": "ed36e429fe7ad29e1c2c1ef33f476b40b965a233248b4e8f72dedf167cb75f16",
+  "seed": 61023,
+  "sources": [
+   [
+    -14.897,
+    -18.609
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 110,
+    "stacked": 102,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "held_tug",
+    "controls": 110,
+    "stacked": 102,
+    "held": true,
+    "reason": null
+   }
+  ],
+  "repeat": "live-0455b2d0189dcb8e"
+ },
+ {
+  "id": "fault-a3",
+  "group": "comparison",
+  "comparison": "fault_recovery",
+  "condition": "jaw_fault",
+  "stored": "recordings/lq3",
+  "sha256": "195a7acde27dd073f5f555050b6aa129d764e6cb93879ec20e229d14e1cd5935",
+  "seed": 61023,
+  "sources": [
+   [
+    6.123,
+    -11.237
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "jaw_fault",
+    "controls": 48,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   },
+   {
+    "condition": "jaw_fault",
+    "controls": 48,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   }
+  ]
+ },
+ {
+  "id": "fault-a1",
+  "group": "comparison",
+  "comparison": "fault_recovery",
+  "condition": "jaw_fault",
+  "stored": "recordings/lq3",
+  "sha256": "0ffa7ff04c846cf55228089caacd5b6845ffb1471b8f4bb7c6cc8f8770d0c36f",
+  "seed": 61023,
+  "sources": [
+   [
+    8.227,
+    -7.802
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "jaw_fault",
+    "controls": 47,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   },
+   {
+    "condition": "jaw_fault",
+    "controls": 47,
+    "stacked": null,
+    "held": false,
+    "reason": "geometric_hold_lost"
+   }
+  ]
+ },
+ {
+  "id": "workspace-01",
+  "group": "comparison",
+  "comparison": "workspace",
+  "condition": "clean",
+  "stored": "recordings/lq3",
+  "sha256": "09b577c8bc3efddd8faeffc9c51af3910104d2c5123b09136a3a2f419537be4f",
+  "seed": 61023,
+  "sources": [
+   [
+    0,
+    0
+   ],
+   [
+    -12,
+    0
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 85,
+    "stacked": 77,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 91,
+    "stacked": 83,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "workspace-02",
+  "group": "comparison",
+  "comparison": "workspace",
+  "condition": "clean",
+  "stored": "recordings/lq3",
+  "sha256": "cfdf47edef40035b62d2f9881ec9828bb35c0a868ecb98791e791605dde6742d",
+  "seed": 61023,
+  "sources": [
+   [
+    12,
+    0
+   ],
+   [
+    0,
+    -20
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 92,
+    "stacked": 84,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 108,
+    "stacked": 100,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "workspace-03",
+  "group": "comparison",
+  "comparison": "workspace",
+  "condition": "clean",
+  "stored": "recordings/lq3",
+  "sha256": "52ed532f55a544e78c5e0b98f06900995fd6390c5cd852acf94c40d09ca09a4c",
+  "seed": 61023,
+  "sources": [
+   [
+    -8,
+    20
+   ],
+   [
+    -12,
+    -20
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 85,
+    "stacked": 77,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 109,
+    "stacked": 101,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "workspace-04",
+  "group": "comparison",
+  "comparison": "workspace",
+  "condition": "clean",
+  "stored": "recordings/lq3",
+  "sha256": "6338a8c70b42aec5d0026968ec6b131ad788c0b38421fe2482a8207b1bd9c792",
+  "seed": 61023,
+  "sources": [
+   [
+    12,
+    -20
+   ],
+   [
+    -12,
+    20
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 111,
+    "stacked": 103,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 88,
+    "stacked": 80,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "workspace-05",
+  "group": "comparison",
+  "comparison": "workspace",
+  "condition": "clean",
+  "stored": "recordings/lq3",
+  "sha256": "8259736f9c22ec339637ed9c75f1e858b63f5962f0c60a93ec0c2973a28ec2cb",
+  "seed": 61023,
+  "sources": [
+   [
+    12,
+    20
+   ],
+   [
+    -16,
+    0
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 91,
+    "stacked": 83,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 94,
+    "stacked": 86,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "workspace-06",
+  "group": "comparison",
+  "comparison": "workspace",
+  "condition": "clean",
+  "stored": "recordings/lq3",
+  "sha256": "1615563817613f3a5234d1fc0246f65cf04a4ea08a942671d59de6a969750b36",
+  "seed": 61023,
+  "sources": [
+   [
+    16,
+    0
+   ],
+   [
+    0,
+    -23
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 95,
+    "stacked": 87,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 111,
+    "stacked": 103,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "workspace-07",
+  "group": "comparison",
+  "comparison": "workspace",
+  "condition": "clean",
+  "stored": "recordings/lq3",
+  "sha256": "511d367fff555acacd4a6679c16d9ac0779c938dbdfd65cd941eac7a72514afd",
+  "seed": 61023,
+  "sources": [
+   [
+    -9,
+    23
+   ],
+   [
+    -16,
+    -23
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 87,
+    "stacked": 79,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 115,
+    "stacked": 107,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "workspace-08",
+  "group": "comparison",
+  "comparison": "workspace",
+  "condition": "clean",
+  "stored": "recordings/lq3",
+  "sha256": "00d5ba706ea5c304b2aa18af195abe46d4753666a9136736d78496fe0a3a2500",
+  "seed": 61023,
+  "sources": [
+   [
+    16,
+    -23
+   ],
+   [
+    16,
+    23
+   ]
+  ],
+  "valid": true,
+  "delivered": true,
+  "lanes": [
+   {
+    "condition": "clean",
+    "controls": 118,
+    "stacked": 110,
+    "held": true,
+    "reason": null
+   },
+   {
+    "condition": "clean",
+    "controls": 97,
+    "stacked": 89,
+    "held": true,
+    "reason": null
+   }
+  ]
+ },
+ {
+  "id": "103bbfd967f1",
+  "group": "demonstration",
+  "comparison": "learned_policy",
+  "label": "Stationary approach · push off",
+  "mode": "off",
+  "stored": "experiment-fixtures",
+  "file": "experiment-fixtures/clean.json",
+  "sha256": "27fcccd6b2351fe8b3f45369b1d6fa6e448e55838eaab61ebc422e6328343356",
+  "bytes": 1544143,
+  "seed": 61023,
+  "sources": [
+   [
+    9,
+    -14
+   ]
+  ],
+  "surfaces": [
+   "low",
+   "original",
+   "high"
+  ],
+  "impulse": null,
+  "outcomes": [
+   {
+    "surface": "low",
+    "methods": [
+     {
+      "method": "no_recovery",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "fixed_retry",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "carry_and_place",
+      "success": true,
+      "controls": 103
+     }
+    ]
+   },
+   {
+    "surface": "original",
+    "methods": [
+     {
+      "method": "no_recovery",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "fixed_retry",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "carry_and_place",
+      "success": true,
+      "controls": 103
+     }
+    ]
+   },
+   {
+    "surface": "high",
+    "methods": [
+     {
+      "method": "no_recovery",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "fixed_retry",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "carry_and_place",
+      "success": true,
+      "controls": 103
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1090d969e89e",
+  "group": "demonstration",
+  "comparison": "learned_policy",
+  "label": "Matched approach · baseline push",
+  "mode": "baseline",
+  "stored": "experiment-fixtures",
+  "file": "experiment-fixtures/baseline.json",
+  "sha256": "ad588432b70e8cdc899d0d0a318b6c35023afb888475f7df1564b4702c2cc687",
+  "bytes": 1609284,
+  "seed": 61023,
+  "sources": [
+   [
+    9,
+    -14
+   ]
+  ],
+  "surfaces": [
+   "low",
+   "original",
+   "high"
+  ],
+  "impulse": [
+   -0.007374173489295604,
+   -0.0371337152937236,
+   0
+  ],
+  "outcomes": [
+   {
+    "surface": "low",
+    "methods": [
+     {
+      "method": "no_recovery",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "fixed_retry",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "carry_and_place",
+      "success": true,
+      "controls": 135
+     }
+    ]
+   },
+   {
+    "surface": "original",
+    "methods": [
+     {
+      "method": "no_recovery",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "fixed_retry",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "carry_and_place",
+      "success": true,
+      "controls": 135
+     }
+    ]
+   },
+   {
+    "surface": "high",
+    "methods": [
+     {
+      "method": "no_recovery",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "fixed_retry",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "carry_and_place",
+      "success": true,
+      "controls": 102
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "becc5ae96dba",
+  "group": "demonstration",
+  "comparison": "learned_policy",
+  "label": "Low-friction regrasp · baseline push",
+  "mode": "baseline",
+  "stored": "experiment-fixtures",
+  "file": "experiment-fixtures/realign.json",
+  "sha256": "42f03be5f122a1ef740e0b3ba550998ab789f6a54eb8b7c4a736886fc8eb3f71",
+  "bytes": 483825,
+  "seed": 61023,
+  "sources": [
+   [
+    8,
+    0
+   ]
+  ],
+  "surfaces": [
+   "low"
+  ],
+  "impulse": [
+   -4.071249577207158e-8,
+   -0.037858833132624344,
+   0
+  ],
+  "outcomes": [
+   {
+    "surface": "low",
+    "methods": [
+     {
+      "method": "no_recovery",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "fixed_retry",
+      "success": true,
+      "controls": 150
+     },
+     {
+      "method": "carry_and_place",
+      "success": true,
+      "controls": 122
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "e271257d1a30",
+  "group": "demonstration",
+  "comparison": "learned_policy",
+  "label": "Corner stress · +X at 1×",
+  "mode": "corner-1",
+  "stored": "experiment-fixtures",
+  "file": "experiment-fixtures/corner-1.json",
+  "sha256": "ac42e3a351264beeb47965b521e8fd2a35fd89c435e8661b35efafad60be0f90",
+  "bytes": 561963,
+  "seed": 61023,
+  "sources": [
+   [
+    11.5,
+    -19.5
+   ]
+  ],
+  "surfaces": [
+   "low"
+  ],
+  "impulse": [
+   0.037858833132646236,
+   0,
+   0
+  ],
+  "outcomes": [
+   {
+    "surface": "low",
+    "methods": [
+     {
+      "method": "no_recovery",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "fixed_retry",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "carry_and_place",
+      "success": true,
+      "controls": 140
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "f4423a04cbd0",
+  "group": "demonstration",
+  "comparison": "learned_policy",
+  "label": "Corner stress · +X at 1.5×",
+  "mode": "corner-15",
+  "stored": "experiment-fixtures",
+  "file": "experiment-fixtures/corner-15.json",
+  "sha256": "1852ef6c40df2de157b76cce8104ce1c366b63433a1576974e501d0de68b0ae0",
+  "bytes": 620986,
+  "seed": 61023,
+  "sources": [
+   [
+    11.5,
+    -19.5
+   ]
+  ],
+  "surfaces": [
+   "low"
+  ],
+  "impulse": [
+   0.056788249698969354,
+   0,
+   0
+  ],
+  "outcomes": [
+   {
+    "surface": "low",
+    "methods": [
+     {
+      "method": "no_recovery",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "fixed_retry",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "carry_and_place",
+      "success": false,
+      "controls": 200
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fe16ca2ee5a3",
+  "group": "demonstration",
+  "comparison": "learned_policy",
+  "label": "Corner stress · +X at 2×",
+  "mode": "corner-2",
+  "stored": "experiment-fixtures",
+  "file": "experiment-fixtures/corner-2.json",
+  "sha256": "fb3109a7372362274227a0d963f081f922250dc7249d2c4d9ef1dc40ca624e14",
+  "bytes": 622980,
+  "seed": 61023,
+  "sources": [
+   [
+    11.5,
+    -19.5
+   ]
+  ],
+  "surfaces": [
+   "low"
+  ],
+  "impulse": [
+   0.07571766626529247,
+   0,
+   0
+  ],
+  "outcomes": [
+   {
+    "surface": "low",
+    "methods": [
+     {
+      "method": "no_recovery",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "fixed_retry",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "carry_and_place",
+      "success": false,
+      "controls": 200
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "9d1eda29c669",
+  "group": "demonstration",
+  "comparison": "learned_policy",
+  "label": "Owner run · baseline push",
+  "mode": "baseline",
+  "stored": "recordings/legacy",
+  "file": "owner-run.json",
+  "sha256": "d8d5a20c27c3d719a33a9a8b63bac604d5288c370e4a7131d73cb784ea988f6d",
+  "bytes": 524582,
+  "seed": 61023,
+  "sources": [
+   [
+    8.227,
+    -7.802
+   ]
+  ],
+  "surfaces": [
+   "original"
+  ],
+  "impulse": [
+   -0.004209929000338335,
+   -0.037624031468964925,
+   0
+  ],
+  "outcomes": [
+   {
+    "surface": "original",
+    "methods": [
+     {
+      "method": "no_recovery",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "fixed_retry",
+      "success": false,
+      "controls": 200
+     },
+     {
+      "method": "carry_and_place",
+      "success": true,
+      "controls": 101
+     }
+    ]
+   }
+  ]
+ }
+]

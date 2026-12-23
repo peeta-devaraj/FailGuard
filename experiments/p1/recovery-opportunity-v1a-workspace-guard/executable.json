@@ -1,0 +1,32 @@
+{
+  "status": "locked_before_native_controls",
+  "utc": "2026-12-01T13:12:57.682199+00:00",
+  "registration_sha256": "3ffaacef2acac53654f6d35b63c89dbb410a51bcd13fe7f2a974ad9f68b439d1",
+  "source_sha256": {
+    "experiments/p1/recovery-opportunity-v1a-workspace-guard/run.py": "a8e3b467a446633e91afa8812705806925fa96ceafa6bcb19349369b59a1d99d",
+    "experiments/p1/recovery-opportunity-v1a-workspace-guard/workspace_guard.py": "8ad574c7dfa89517c76513cf7c070d3359c905f32c9696632c9b1f6ad940c8d9",
+    "experiments/p1/recovery-opportunity-v1a-workspace-guard/test_workspace_guard.py": "39fbf764d5d069ef344fc7d32ce2806fc740429881c82c27382dfacca2853b96",
+    "scripts/pilot_v2_decisions.py": "299c381b339a903a5de2dccb46b5caa4e56815bd6d4c484b4f87b492a65a4dbf",
+    "src/failguard/snapshot.py": "fd5a1a8b9d058c69cb677b5f4c8557c2f376cd59323b488bf2fa1f21cb63991b",
+    "src/failguard/detection.py": "b39c1b485acbea862037a41ef712ebcd5f59d8339eaed1bdf8563135534d4c22",
+    "src/failguard/evaluation_runtime.py": "9763af05fd4544cc9f9af5ff78395ceb32094c990ff5343be24aae1e16dec543",
+    "src/failguard/recovery.py": "354f07911ae0c0a3603a2f4f31d149e9d07627002424b5c8ac059fc2f92142b0",
+    "src/failguard/opportunity_window.py": "64bfdcf7b54e5c0d5198189ff89fcf24070a5d517ada41956bf3e0c6440bc90a"
+  },
+  "regression_receipt_sha256": "38c36cae578d70b4b474e7d81219dbd97675d6c784fc2abfc0b3cbcbea9ca3d7",
+  "runtime_contract_sha256": "d8d3e4ed11d5f593f1a5fe2a7c601c5fa5b5423f07964f774b8cf159604c6c1a",
+  "analysis": {
+    "draws": 20000,
+    "rng": "NumPy PCG64",
+    "seed": 3100901,
+    "strata": "native and shifted layout",
+    "unit": "whole environment seed",
+    "interval_percentiles": [
+      2.5,
+      97.5
+    ]
+  },
+  "guard": "regrasp target_outside_workspace replaces only that command with [0,0,0,+1] before dispatch",
+  "guard_else": "inherit V1 and retain the previous stop for other rejected close commands",
+  "previous_source_sha256": "670620ed252ae1a0324f84e5171c684e79a3e246c3e4c82466ab76b9ee10868f"
+}

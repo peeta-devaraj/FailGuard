@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How FailGuard works, which record supports each step, and how to check the evidence yourself.">
+  <title>Methods and reproducibility · FailGuard</title>
+  <link rel="icon" href="/field/mark.svg">
+  <link rel="preload" href="/field/shared-clock/fonts/source-sans-3-400-750.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/field/shared-clock/bench.css">
+  <link rel="stylesheet" href="/field/shared-clock/pages.css">
+  <script type="module" src="/field/shared-clock/methods-page.mjs"></script>
+</head>
+<body class="pages">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mast">
+  <a class="brand" href="/"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+  <button class="btn menu-button" type="button" popovertarget="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" popover aria-label="Main navigation">
+    <a href="/decide.html">You decide</a>
+    <a href="/film.html">Film</a>
+    <a href="/live">Experimental Lab</a>
+    <a href="/study.html">Study</a>
+    <a href="/experiment.html">Placement Archive</a>
+    <a href="/research.html" aria-current="page">Methods</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="wrap methods-head">
+    <h1 class="title">Every claim, next to the record it came from.</h1>
+    <p class="lead">FailGuard studies whether a simulated robot can finish a two-cube stack after a disturbance. Two separate control paths answer two separate questions. Each step below sits beside its evidence and the file that holds it.</p>
+    <nav class="on-page" aria-label="On this page"><a href="#method">Two control paths</a><a href="#a3-contact">Why A3 stopped</a><a href="#limits">Evidence and limits</a><a href="#reproduction">Reproduce</a></nav>
+  </section>
+
+  <section id="method" class="wrap section" aria-labelledby="method-title">
+    <h2 id="method-title">Two control paths</h2>
+    <p class="note">A disturbance changes the trial. A detector alert reports evidence of a problem. A recovery action commands the robot to respond. The later demonstration has no learned detector. A geometry guard decides when to stop or attempt a regrasp.</p>
+    <div class="switch path-switch" id="path-switch" role="group" aria-label="Control path" hidden>
+      <button class="btn" type="button" data-path="research" aria-pressed="false">Lineage I · Frozen M9 benchmark</button>
+      <button class="btn" type="button" data-path="controller" aria-pressed="true">Lineage II · Later controller</button>
+    </div>
+    <article class="path controller" id="path-controller">
+      <h3 class="lineage lineage-controller">Lineage II · Later controller</h3>
+      <p>Matched starts and one jaw-open override for the same-fault comparison. These are individual pairs, with no benchmark score.</p>
+      <ol class="steps">
+        <li>
+          <div><small>Step 1</small><h3>Run the same start</h3><p>Both arms follow the nominal task controller up to the matched treatment, one jaw-open override.</p></div>
+          <div><small>Evidence</small><p>A3: both arms’ commands and poses match through control 46.</p><p class="source">pair.json · match</p></div>
+        </li>
+        <li>
+          <div><small>Step 2</small><h3>Check hold geometry</h3><p>The nominal arm can stop when the cube leaves its expected position, even when the simulator flags grasp contact.</p></div>
+          <div><small>Evidence</small><p>A3 lane A: stopped at F48. Relative to the tool centre point, the cube had shifted 19.39 mm from where it sat when the grasp was confirmed. The limit is 14 mm. The grasp flag was true.</p><p class="source">pair.json · runs[0].terminal_reason, runs[1].event.geometry</p></div>
+        </li>
+        <li>
+          <div><small>Step 3</small><h3>Clear and regrasp</h3><p>The guarded arm can withdraw and approach again if the cube settles and passes clearance and reach checks.</p></div>
+          <div><small>Evidence</small><p>A3 lane B: settle at F48, approach at F61, grasp at F83. The grasp flag stays true from F84 until release.</p><p class="source">pair.json · runs[1].stage_events</p></div>
+        </li>
+        <li>
+          <div><small>Step 4</small><h3>Verify through retreat</h3><p>The replay shows native stacking and whether the stack survives the recorded retreat.</p></div>
+          <div><small>Evidence</small><p>A3 lane B: first native success at F137. The cube is still stacked after retreat at F145.</p><p class="source">pair.json · runs[1].first_success, stack_after_retreat</p></div>
+        </li>
+      </ol>
+      <p class="links"><a href="/live?run=live-a945169e54dbdb9c">Replay the A3 pair in the Experimental Lab</a></p>
+    </article>
+    <article class="path research" id="path-research">
+      <h3 class="lineage lineage-research">Lineage I · Frozen M9 benchmark</h3>
+      <p>Matched StackCube trials with a frozen learned policy. The benchmark scores belong to this path only.</p>
+      <ol class="steps">
+        <li>
+          <div><small>Step 1</small><h3>Propose motion</h3><p>A behavior-cloned policy sends end-effector and jaw commands. It was frozen before the evaluation.</p></div>
+          <div><small>Evidence</small><p>With no disturbance, all three methods complete 6 of 6 core trials. In the separate nominal set of 30, fixed retry completes 29 and the other two complete 28.</p><p class="source">manifest.json · study.groups</p></div>
+        </li>
+        <li>
+          <div><small>Step 2</small><h3>Watch for failure</h3><p>Causal monitors measure ensemble disagreement, action volatility and temporal risk. A calibrated detector combines them.</p></div>
+          <div><small>Evidence</small><p>The calibrated combined detector warned before 6 of 20 eligible physical events. The median lead among those six was 175 ms.</p><p class="source">manifest.json · study.physical_failure_episodes, missed_advance_alerts, median_detected_lead_s</p></div>
+        </li>
+        <li>
+          <div><small>Step 3</small><h3>Select an intervention</h3><p>After an alert, fixed retry or the selected DQN can choose an eligible action. With no recovery, the policy carries on alone.</p></div>
+          <div><small>Evidence</small><p>Disturbed core: fixed retry 36 of 36, selected DQN 19 of 36, no recovery 16 of 36.</p><p class="source">manifest.json · study.groups · full/core/disturbed</p></div>
+        </li>
+        <li>
+          <div><small>Step 4</small><h3>Check the stack</h3><p>ManiSkill records task success separately from whether an intervention finished.</p></div>
+          <div><small>Evidence</small><p>In trial 70000 the DQN finishes two physical actions and the stack stays incomplete.</p><p class="source">scenarios/core-70000-source_impulse-high.json · dqn_seed_1.outcome</p></div>
+        </li>
+      </ol>
+      <p class="links"><a href="/lab.html#recordings">Open the recorded trials in Rescue Lab</a><a href="/reference/architecture.html">Full architecture notes</a><a href="/reference/evaluation.html">Evaluation methods</a><a href="/reference/detection.html">Detector methods</a></p>
+    </article>
+  </section>
+
+  <section id="a3-contact" class="exhibit dark band" aria-labelledby="a3-title">
+    <div class="wrap">
+      <h2 id="a3-title">Why the standard controller stopped in A3</h2>
+      <p class="lineage lineage-controller">Lineage II · Exhibit · A3 lane A</p>
+      <div class="exhibit-grid">
+        <div>
+          <div class="exhibit-table" tabindex="0" role="region" aria-label="Lane A measurements, frames 46 to 48">
+            <table>
+              <caption>Lane A, frames 46 to 48, read from pair.json</caption>
+              <thead><tr><th scope="col">Frame</th><th scope="col">Time</th><th scope="col">Native grasp flag</th><th scope="col">Cube centre to TCP</th><th scope="col">Cube height</th><th scope="col">Drop this step</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">F46</th><td>2.30 s</td><td>true</td><td>1.25 mm</td><td>111.96 mm</td><td>0.05 mm</td></tr>
+                <tr><th scope="row">F47</th><td>2.35 s</td><td>false</td><td>9.85 mm</td><td>102.36 mm</td><td>9.60 mm</td></tr>
+                <tr class="stop"><th scope="row">F48</th><td>2.40 s</td><td>true</td><td>19.56 mm</td><td>92.72 mm</td><td>9.64 mm</td></tr>
+                <tr><th scope="row">F49+</th><td colspan="5">No record. The run ended at F48 with reason <span class="mono">geometric_hold_lost</span>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="note"><span class="mono">native/owner-runs/live-a945169e54dbdb9c/pair.json</span>. Distances run from the centre of the cube to the tool centre point (TCP), the point between the fingertips. The stop rule uses a different measure: how far the cube has shifted relative to the TCP since the grasp was confirmed. That was 19.39 mm at F48, past the 14 mm limit. It is not the distance the cube travelled over the bench, which was about 103 mm because the arm was carrying it.</p>
+        </div>
+        <ol>
+          <li><span>At F48 the jaws had reclosed and the <strong>native grasp flag was true again</strong>.</span></li>
+          <li><span>The cube was <strong>still slipping</strong>. It fell another 9.64 mm in that one step.</span></li>
+          <li><span>The cube was outside the expected holding position, so the <strong>hold-geometry rule ended</strong> the nominal run.</span></li>
+          <li><span><strong>What the nominal arm would have done next is unknown.</strong> Nothing was recorded after F48, so it counts as neither a later failure nor a later success.</span></li>
+        </ol>
+      </div>
+      <p class="links"><a href="/live?run=live-a945169e54dbdb9c">Step through these frames in the Experimental Lab</a><a href="/reference/a3-grasp-and-guard.html">Read the measured sequence</a></p>
+    </div>
+  </section>
+
+  <section id="limits" class="wrap section" aria-labelledby="limits-title">
+    <h2 id="limits-title">Evidence and limits</h2>
+    <div class="evidence-cards">
+      <article class="research">
+        <h3>288 cases</h3>
+        <p>Planned faults, each run ten ways from the same moment. The fault struck in 279. The fixed rule stacked 234, and leaving the robot alone stacked 67. No other tested start time, first move or rule stacked any of the 54 it failed.</p>
+        <div><p class="lineage lineage-research">Lineage I · Recovery choices</p><p class="source">study-288/outcomes.csv</p></div>
+      </article>
+      <article class="research">
+        <h3>36 trials</h3>
+        <p>Paired disturbed-core trials. Fixed retry completed 36, the selected DQN 19 and no recovery 16. Six seed groups make the intervals coarse.</p>
+        <div><p class="lineage lineage-research">Lineage I · M9</p><p class="source">lab/manifest.json</p></div>
+      </article>
+      <article class="research">
+        <h3>6 of 20</h3>
+        <p>Eligible physical events where the calibrated combined detector warned in advance. The median lead among those six was 175 ms. Fourteen had no warning.</p>
+        <div><p class="lineage lineage-research">Lineage I · M9</p><p class="source">lab/manifest.json</p></div>
+      </article>
+      <article>
+        <h3>28 pairs</h3>
+        <p>Retained comparisons, each inspected on its own. 27 pass their technical check. In the other, the jaw fault was not delivered. They are demonstrations, not a benchmark score.</p>
+        <div><p class="lineage lineage-controller">Lineage II · Controller</p><p>28 <span class="mono">pair.json</span> files, listed in the <a href="/experiment.html">Placement Archive</a></p></div>
+      </article>
+    </div>
+    <ul class="facts">
+      <li>Everything here is simulation. No result is claimed for a physical robot.</li>
+      <li>The M9 and 288-case scores apply only to the frozen learned policy and the recovery choices tested with it. They cannot be compared with the later controller’s pairs.</li>
+      <li>A recorded case shows one outcome, at one placement. The five saved guarded-regrasp fault recordings cover three distinct cases, because two are frame-identical repeats. An earlier regrasp variant was recorded twice and never triggered.</li>
+      <li>The later controller has a fixed target and a screened source region. Admission estimates reach, and a new run can still stop or fail to stack.</li>
+    </ul>
+    <p class="links"><a href="/study.html">Both studies at a glance</a><a href="/reference/final_results.html">Full results and intervals</a><a href="/reference/v2_archive.html">Archived follow-up studies</a></p>
+  </section>
+
+  <section id="reproduction" class="wrap section" aria-labelledby="reproduction-title">
+    <h2 id="reproduction-title">Reproduce the evidence</h2>
+    <div class="reproduce">
+      <article>
+        <h3>Recorded inspection</h3>
+        <p>Plays the films, historical cases, Placement Archive and saved native comparisons. It runs no simulation.</p>
+        <pre tabindex="0"><code>node viewer/server.mjs --serve 8537</code></pre>
+      </article>
+      <article>
+        <h3>Recount both studies</h3>
+        <p>Reads all 3,721 raw recordings behind the 288-case and 36-trial studies, checks every file, and rebuilds the counts, intervals and charts. It needs Python 3.9 or newer, no simulator and no other packages. It is in the <a href="https://github.com/peeta-devaraj/FailGuard-recovery-data">recovery data repository</a>.</p>
+        <pre tabindex="0"><code>python recount.py</code></pre>
+      </article>
+      <article>
+        <h3>Saved-record verification</h3>
+        <p>The archived M11 verifier checks all 828 M9 native records, including trajectory digests and task outcomes. It needs the restored evidence archive, which is separate from the public V1 source.</p>
+        <p><a href="/reference/reproduction.html">Commands and requirements</a></p>
+      </article>
+      <article>
+        <h3>Local native comparison</h3>
+        <p>Not part of the public copy: it needs the full launcher on the development computer. There, save a CPU request in the Experimental Lab, close the browser, then run the command shown here. It runs on the pinned Ubuntu-22.04 worker, and the verified result is tied to the exact methods, starting placement and treatment you requested.</p>
+        <pre tabindex="0"><code>.\OPEN_FAILGUARD.cmd -ExecuteQueued</code></pre>
+      </article>
+    </div>
+    <p class="links"><a href="/reference/milestone9.json">M9 result receipt</a><a href="/lab/manifest.json">Demo manifest</a><a href="https://github.com/peeta-devaraj/FailGuard">Source on GitHub</a></p>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>This page runs nothing. Each figure names the file it was read from.</p>
+  <nav aria-label="Project links">
+    <a href="/lab.html">Rescue Lab</a>
+    <a href="/lab/manifest.json">Evidence manifest</a>
+  </nav>
+</footer>
+</body>
+</html>

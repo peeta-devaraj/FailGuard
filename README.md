@@ -1,91 +1,74 @@
 # FailGuard
 
-FailGuard studies failure monitoring and physical recovery around a frozen behavior-cloned robot policy. It uses ManiSkill StackCube-v1, calibrated causal monitors, bounded robot commands, and an experimental sequential Double DQN selector. Rescue Lab connects authentic paired recordings to their traces.
+**What actually limits robot recovery: noticing in time, choosing the right response, or having a response that works?**
 
-**Fixed retry is the strongest demonstrated baseline.** In the frozen M9 disturbed-core test, fixed retry succeeds in **36/36**, selected DQN seed 1 in **19/36**, and no recovery in **16/36**. DQN's paired lift over no recovery is +8.3 percentage points, with a 95% seed-cluster interval of **[0.0, 19.4]**. Its difference from fixed retry is **-47.2 points [-55.6, -38.9]**. These bounded results do not establish generalizable learned recovery improvement.
+FailGuard studies that question in one small simulated task. A Panda arm picks up a red cube and stacks it on a teal one. We plan 288 faults that knock the cube away or force the gripper open, 279 of which struck, then replay the same moment with different recovery choices.
 
-M0 through M11 are engineering-complete. Release qualification separates the independent static site, disclosed research source, and private byte-original evidence. V2-01 through V2-05 are archived development investigations. No V2 behavior, model, or detector setting was promoted into V1. The [public source repository](https://github.com/peeta-devaraj/FailGuard) contains the approved publication snapshot. Original evidence archives remain private.
+![Every one of the 288 cases under the fixed rule](paper/figures/atlas.svg)
 
-The [release qualification](docs/release_qualification.md) records the advisory triage and remaining owner decisions. Use the newly qualified source derivative rather than the initial M11 source-review snapshot, which retains workstation hostnames in test metadata. Original archives stay private.
+*Each square is one case. Filled: the fixed rule stacked it. Crossed: none of the ten recorded choices did.*
 
-## Inspect Rescue Lab
+## What we found
 
-[Open the live Rescue Lab](https://failguard-zeta.vercel.app/). The static deployment preserves the approved M10 site and needs no Python or physics service.
+- **A simple rule helped a lot.** Completed stacks rose from 67 to 234 of 288 when the robot regrasped if it could and otherwise realigned.
+- **No other recovery rescued the rest.** Other start times, another first move and another rule stacked none of the 54 cases the rule failed.
+- **That points at the moves.** In 28 of the 54, the robot ended still holding the cube, with no recovery move for carrying it to the target. This is a lead to test, not a settled result.
+- **Learning did not win.** In an earlier 36-trial study, a fixed retry stacked 36, a learned recovery policy 19 and no recovery 16.
 
-The inspector opens with a real fixed-retry success against an unprotected failure. Compare both with frozen DQN, seek synchronized recordings, and inspect monitor signals, thresholds, disturbances, alerts, recovery actions, and native outcomes. Physical action completion is separate from task success. Failed recovery and missed advance detection remain visible.
+The [two-page paper](paper/paper.pdf) has the method, the intervals and the limits.
 
-[![Authentic fixed-retry task success beside an unprotected failure, with the complete held-out counts visible](experiments/results/milestone10-rescue-lab-desktop.jpg)](rescue-lab/public/lab/demo/rescue-lab-60s.mp4)
+## Check the numbers yourself
 
-The preview links to the authentic 60-second edit. You can also [watch the captioned demo on the live site](https://failguard-zeta.vercel.app/). Its examples do not estimate outcome frequencies.
+The recordings are in their own repository, because they take about 290 MB:
 
-From `rescue-lab`, using Node.js 24 and npm 11:
-
-```text
-npm ci
-npm test
-npm run build
-npm run preview -- --port 4173 --strictPort
+```
+git clone --depth 1 https://github.com/peeta-devaraj/FailGuard-recovery-data.git
+cd FailGuard-recovery-data
+python recount.py
 ```
 
-Open `http://127.0.0.1:4173/`. Alternatively, extract the prepared `rescue-lab-static.zip` and serve its root over HTTP. The bundle uses relative URLs for static hosting. Its captioned, silent 60-second demo uses only existing M9 clips. Only two scenarios have all three recordings. They illustrate outcomes, not their frequency.
+This needs Git, Python 3.9 or newer and nothing else. It takes about a minute. It checks every file, rereads the outcome of all 3,721 recordings from their raw steps, and stops with an error if anything differs. That repository's README describes every field.
 
-## What is implemented
+## Look at the recordings
 
-- Behavioral cloning learns bounded action regression from official demonstrations. The StackCube policy executes eight-command chunks and snapshots its pending queue.
-- Monitoring combines same-observation ensemble disagreement, rolling action volatility, and a supervised temporal GRU. Scores are risk signals, not calibrated probabilities.
-- Calibration uses independent clean episode maxima and frozen max fusion. Its nominal false-alarm target is not guaranteed under distribution shift.
-- Physical recovery provides guarded realignment and regrasp, ordinary continuation, and terminal abort. All methods share 200 controls and at most two physical attempts.
-- Masked Double DQN selects sequential, variable-duration options. Gradient updates and reproducible checkpoints verify training. They do not prove policy improvement.
+With Node.js 22 or newer, run this from the `site` folder and open http://127.0.0.1:8537:
 
-```mermaid
-flowchart LR
-    State[Causal simulator observation] --> Policy[Frozen BC policy]
-    State --> Monitors[Three monitors and frozen calibration]
-    Monitors --> Selector[Fixed retry or experimental DQN]
-    Policy --> Recovery[Guarded physical executor]
-    Selector --> Recovery
-    Recovery --> State
+```
+node viewer/server.mjs --serve 8537
 ```
 
-Retrospective evaluator annotations are for analysis and display, not selector inputs. Full contracts and snapshot behavior are in the architecture guide.
+- **You decide:** a fault has just happened. Pick a response and watch the recorded result.
+- **Study:** every case as one square, with all ten outcomes.
+- **Experimental Lab:** step through matched recordings from a later controller.
+- **Methods:** the data, the definitions and the known limits.
 
-Read the [architecture](docs/architecture.md), [final results](docs/final_results.md), [Robotics report](docs/robotics_report.md), and [RL report](docs/rl_report.md). The [V2 archive](docs/v2_archive.md) retains preregistrations, failure evidence, and negative decisions separately from M9 held-out evidence.
+Nothing on the site runs a simulation. Each page replays saved recordings. There is nothing to install or build.
 
-## Reproduce the evidence
+## How far you can reproduce this
 
-Choose the tier you need:
+| Level | What you need | Status |
+| --- | --- | --- |
+| Recount every published number | Python | Works on Windows and Linux, on one computer so far |
+| Replay the recordings | Node.js and a browser | Works in Chrome and Edge on Windows. No real phone has been tried |
+| Run the experiment again | Linux, ManiSkill 3.0.1, the saved policy | Not possible from this repository alone |
 
-1. **Static inspection:** serve the prebuilt site with any static host. Python, checkpoints and the physics environment are unnecessary. Node is needed only to rebuild frontend source.
-2. **Saved-record verification:** obtain authorized access to the private original archives and restore them in an isolated checkout. No simulation or retraining is needed. These archives are not publicly available, so a source-only checkout cannot recompute all 828 records.
-3. **Fresh physics reproduction:** provision and validate the separate historical controller environment. This is not certified on a fresh machine. The [qualification plan](docs/release_qualification.md#fresh-machine-physics-verification) specifies the missing checks and scope limits.
+The study's code, plans and receipts are in `experiments/harder-recovery` so you can read exactly what ran. The runner checks itself against the original archive, and that archive and the policy file are not included, so it will stop if you start it here.
 
-The [reproduction guide](docs/reproduction.md) gives commands. Publication derivatives do not replace originals for frozen fingerprint checks. With the original evidence and original production site restored, run:
+## What is where
 
-```text
-python -B scripts/verify_release_evidence.py --output reproduction-check.json
-```
+| Folder | Contents |
+| --- | --- |
+| `paper/` | The two-page paper and its figures |
+| `site/` | The website and its recordings |
+| `experiments/` | Study code, plans and results. The first run stopped on a safety check, and the amendment that followed is kept |
+| `src/`, `configs/`, `tests/` | The policy, monitors and recovery moves |
+| `docs/` | Method notes. [V1 overview](docs/v1_overview.md) covers the earlier 36-trial study |
+| `rescue-lab/` | The V1 website, unchanged |
 
-The main task uses Panda, 48 state values, four `pd_ee_delta_pos` commands, 20 Hz control, and 100 Hz simulation. Verified physics uses Ubuntu 22.04, Python 3.10, CPU Torch, SAPIEN, and MPLib. Windows Python 3.11 supports analysis and CUDA workloads. `uv.lock` and `scripts/requirements-wsl.txt` describe these different environments. The measured laptop used an RTX 4050 with 6 GB VRAM. Windows joint-position smoke tests do not replace the Linux end-effector contract.
+## Limits
 
-## Project layout
+One simulated task, one learned policy, two recovery moves. Recovery in the 288-case study already started almost at once, so its timed choices mostly measure the cost of waiting. It says little about faults noticed late. A different first move was possible in only 25 of the 48 failures that had a fault. The 48 failures that had a fault come from 16 starting layouts, so they are not 48 independent results. Nothing here was tested on a physical robot, and this is not a safety system.
 
-```text
-src/failguard/       Policies, monitors, recovery, snapshots, evaluation
-configs/             Frozen V1 protocols and separate V2 registrations
-scripts/             Collection, training, verification, release preparation
-tests/               Behavioral and accounting checks
-docs/                Architecture, reproduction, reports, historical references
-experiments/results/ Milestone receipts and figures
-experiments/v2/      Archived development pilots and unsuccessful attempts
-data/                Local datasets and checkpoints, outside source Git history
-rescue-lab/           Frozen React/Vite inspector and authentic media
-releases/m11/         Prepared source, static-site, and original evidence archives
-```
+## Credits
 
-Original evidence remains private and separate from source Git files. SHA-256 manifests distinguish original bytes from publication derivatives. See the [release and deployment guide](docs/release.md).
-
-## Attribution and limitations
-
-FailGuard reuses ManiSkill, SAPIEN, official demonstrations, PyTorch, React, and Vite. Project contributions include evidence collection, causal monitoring, calibration, guarded recovery, sequential selection, paired evaluation, and Rescue Lab. [Third-party notices](THIRD_PARTY_NOTICES.md) distinguish reused work. Original project code uses [Apache-2.0](LICENSE), subject to upstream notices. AI assistance is disclosed in [NOTICE](NOTICE).
-
-This is simulation research. Sparse development data, six core test clusters, limited recovery choices, and separate nominal/geometry behavior constrain generalization. No sim-to-real safety, DQN superiority, or generalizable V2 improvement is demonstrated. Faculty approval for cross-course reuse remains a separate submission requirement.
+Built on [ManiSkill 3](https://arxiv.org/abs/2410.00425), SAPIEN, PyTorch, React and Three.js, with the task's official demonstrations. See [NOTICE](NOTICE) for licences. FailGuard's own code and data use Apache-2.0. The robot and table models in `site/recordings/scene/panda-assets` do not: ManiSkill licenses its assets under CC BY-NC 4.0, which does not allow commercial use. AI tools assisted with implementation, checks and writing.

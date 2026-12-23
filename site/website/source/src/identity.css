@@ -1,0 +1,42 @@
+:root {
+  --fg-paper: #f4f5f1;
+  --fg-aluminium: #e4e8e6;
+  --fg-ink: #1b2226;
+  --fg-muted: #47545a;
+  --fg-graphite: #171f24;
+  --fg-surface: #222c32;
+  --fg-light: #f0f4f2;
+  --fg-soft: #becbd0;
+  --fg-orange: #ff692b;
+  --fg-rust: #9f350e;
+  --fg-focus-light: #8d310f;
+  --fg-focus-dark: #ffc19d;
+  --fg-control-outline: #73878f;
+}
+
+
+:root {
+  --fg-sans: Geist, system-ui, sans-serif;
+  --fg-mono: "Geist Mono", Consolas, monospace;
+  --fg-read: 16px;
+  --fg-body: 14px;
+  --fg-meta: 12px;
+  --fg-hit: 44px;
+  --fg-gap: 12px;
+  --fg-gap-lg: 24px;
+  --fg-disabled: #abb7b7;
+  --fg-disabled-ink: #47545a;
+  --fg-plot: #1c262d;
+  --fg-grid: #53636a;
+  --fg-threshold: #becbd0;
+  --fg-success: #a4dfbd;
+  --fg-failure: #efb0ad;
+  --fg-warning: #ecc188;
+  --fg-series-ensemble: #8faeda;
+  --fg-series-volatility: #ddb27d;
+  --fg-series-classifier: #c1a8e5;
+  --fg-series-combined: #91e7c5;
+  --fg-cube-source: #f38472;
+  --fg-cube-target: #a4dfbd;
+}
+

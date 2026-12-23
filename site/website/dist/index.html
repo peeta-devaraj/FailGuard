@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Two simulated robot arms receive the same gripper fault. One stops. The other picks the cube up again and finishes the stack. Play the recording or step through it frame by frame.">
+  <title>FailGuard: Same fault. Two endings.</title>
+  <link rel="icon" href="/field/mark.svg">
+  <link rel="preload" href="/field/shared-clock/fonts/source-sans-3-400-750.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/field/shared-clock/bench.css">
+  <link rel="stylesheet" href="/field/shared-clock/home.css">
+  <script type="module" src="/managed-window.mjs"></script>
+  <script type="module" src="/field/shared-clock/opening.mjs"></script>
+  <script type="module" src="/field/shared-clock/film-start.mjs"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mast hero-mast">
+  <a class="brand" href="/" aria-current="page"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+  <button class="btn menu-button" type="button" popovertarget="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" popover aria-label="Main navigation">
+    <a href="/decide.html">You decide</a>
+    <a href="/film.html">Film</a>
+    <a href="/live">Experimental Lab</a>
+    <a href="/study.html">Study</a>
+    <a href="/experiment.html">Placement Archive</a>
+    <a href="/research.html">Methods</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="opening dark" id="opening" data-frame="145" aria-labelledby="cover-title">
+    <h1 class="sr" id="cover-title">Same fault. Two endings.</h1>
+    <div class="lanes">
+      <div class="lane" data-ended="true">
+        <div class="scene">
+          <p class="headline" aria-hidden="true">Same fault.</p>
+          <div class="picture">
+            <img src="/field/shared-clock/media/a3-ending-a.jpg" width="960" height="586" alt="Lane A held at its last recorded frame, F48: the gripper is still above the bench with the red cube slipping out of its jaws." fetchpriority="high">
+            <canvas hidden aria-hidden="true"></canvas>
+          </div>
+        </div>
+        <div class="caption"><h2>A stopped at F48</h2><p>Both arms had to stack the red cube on the teal one. A’s cube was slipping out, so the standard controller ended its run. What A would have done next is unknown.</p></div>
+      </div>
+      <div class="lane">
+        <div class="scene">
+          <p class="headline" aria-hidden="true">Two endings.</p>
+          <div class="picture">
+            <img src="/field/shared-clock/media/a3-ending-b.jpg" width="960" height="586" alt="Lane B at its last recorded frame, F145: the red cube stands on the teal cube and the arm has moved away.">
+            <canvas hidden aria-hidden="true"></canvas>
+          </div>
+        </div>
+        <div class="caption"><h2>B picked it up again</h2><p>It backed away, let the cube settle, gripped it again and stacked it at F137. The stack was still standing at F145.</p></div>
+      </div>
+    </div>
+    <div class="actions">
+      <a class="btn main" id="continue-a3" href="/live?run=live-a945169e54dbdb9c">Step through it in the Lab</a>
+      <button class="btn" type="button" id="opening-toggle" hidden><svg width="12" height="13" viewBox="0 0 12 13" fill="currentColor" aria-hidden="true"><path d="M0 0l12 6.500L0 13z"/></svg><span>Play the recording</span></button>
+      <a class="btn" href="/decide.html">Make the call</a>
+      <p>Recorded in simulation. One matched pair from the later controller, not a benchmark result.<br><span class="id">live-a945169e54dbdb9c, seed 61023, 20 Hz</span></p>
+    </div>
+    <div class="timeline">
+      <div class="flags" aria-hidden="true">
+        <span class="flag fault" style="--a:47"><span class="wide">Both grippers forced open, F47</span><span class="narrow">Fault, F47</span></span>
+        <span class="flag stack" style="--a:137"><span class="wide">B stacks it, F137</span><span class="narrow">Stack, F137</span></span>
+      </div>
+      <div class="strip" role="img" aria-label="Both recordings on one clock. Both grippers are forced open at F47, 2.35 seconds. Lane A stops at F48 and has no later record. Lane B withdraws, regrasps, stacks the cube at F137 and ends at F145, 7.25 seconds.">
+        <div class="strip-lane lane-a"><i style="--a:0;--b:30"><b>A</b><span>Approach</span></i><i style="--a:30;--b:33"></i><i style="--a:33;--b:43"><span>Lift</span></i><i style="--a:43;--b:48"></i><em style="--a:48"><span class="wide">A stopped at F48. Nothing was recorded after this.</span><span class="narrow">No record after F48</span></em></div>
+        <div class="strip-lane lane-b"><i style="--a:0;--b:30"><b>B</b><span>Approach</span></i><i style="--a:30;--b:33"></i><i style="--a:33;--b:43"><span>Lift</span></i><i style="--a:43;--b:48"></i><i class="rec" style="--a:48;--b:61"><span>Withdraw</span></i><i class="rec" style="--a:61;--b:83"><span>Reapproach</span></i><i class="rec" style="--a:83;--b:86"></i><i class="rec" style="--a:86;--b:96"><span>Lift</span></i><i style="--a:96;--b:111"><span>Transport</span></i><i style="--a:111;--b:118"></i><i style="--a:118;--b:136"><span>Descent</span></i><i style="--a:136;--b:137"></i><i style="--a:137;--b:145"></i></div>
+        <span class="fault-mark"></span>
+      </div>
+      <span class="playhead" hidden></span>
+      <label class="sr" for="opening-frame">Recorded frame</label>
+      <input id="opening-frame" type="range" min="0" max="145" value="145" step="1" hidden>
+      <div class="seconds num" aria-hidden="true"><span style="--a:0">0 s</span><span style="--a:20">1 s</span><span style="--a:40">2 s</span><span style="--a:60">3 s</span><span style="--a:80">4 s</span><span style="--a:100">5 s</span><span style="--a:120">6 s</span><span style="--a:140">7 s</span></div>
+    </div>
+    <p class="sr" id="opening-status" role="status"></p>
+    <p class="opening-error" id="opening-error" hidden>The recording could not be played here. The Lab shows the same run frame by frame.</p>
+  </section>
+
+  <section class="task wrap" aria-labelledby="task-title">
+    <h2 id="task-title">Pick up the red cube. Stack it on the teal one.</h2>
+    <div>
+      <p>Two simulated Panda arms start from the same pose with the same controller. While they carry the cube, both grippers are forced open for 50 ms. Arm A keeps the standard controller. Arm B is allowed one extra move, a guarded regrasp. What each does next is the experiment.</p>
+      <p class="lineage lineage-controller">Later controller demonstration</p>
+    </div>
+  </section>
+
+  <section id="study" class="study wrap" aria-labelledby="study-title">
+    <div class="study-copy">
+      <h2 id="study-title">A simple rule saved most. No other recovery saved the rest.</h2>
+      <p class="lineage lineage-research">Recovery choices study, a different controller</p>
+      <p>We planned 288 cases in which the cube is knocked away or the gripper is forced open. The fault struck in 279 of them. We ran each case ten ways from the same moment. Other start times, another first move and another rule stacked none of the 54 cases the fixed rule had failed.</p>
+      <p>Recovery already started almost at once, so this points to the robot’s two recovery moves as the limit here. It says little about faults that are noticed late. It is a lead to test, not a settled result.</p>
+      <p class="links"><a href="/decide.html">Make the call yourself</a> <a href="/study.html">See all 288 cases</a></p>
+    </div>
+    <div>
+      <div class="result wide-result">
+        <h3>Left alone <span>no recovery</span></h3>
+        <div class="bar" aria-hidden="true"><i style="--k:67"></i></div>
+        <p class="count num">67 <span>of 288</span></p>
+      </div>
+      <div class="result wide-result">
+        <h3>A fixed rule <span>regrasp if it can, otherwise realign</span></h3>
+        <div class="bar" aria-hidden="true"><i style="--k:234"></i></div>
+        <p class="count num">234 <span>of 288</span></p>
+      </div>
+      <div class="result wide-result">
+        <h3>Any of the ten choices <span>the best one picked afterwards, case by case</span></h3>
+        <div class="bar" aria-hidden="true"><i style="--k:236"></i></div>
+        <p class="count num">236 <span>of 288</span></p>
+      </div>
+      <p class="note">Two cases finished when left alone and failed under the rule, which is why the last bar reaches 236. One simulated task, one learned policy. The counts do not describe the pair above.</p>
+      <h3 class="before">Before that: did learned recovery beat a simple rule? No.</h3>
+      <p class="note">In the frozen M9 study of 36 disturbed trials, a fixed retry stacked 36, the selected DQN 19 and no recovery 16. Paired whole-seed 95% intervals: DQN versus no recovery +8.3 points [0.0, 19.4], DQN versus fixed retry −47.2 points [−55.6, −38.9]. Six seed groups make these intervals coarse.</p>
+      <p class="links"><a href="/study.html#earlier">Read the earlier study</a> <a href="/lab.html">Replay its trials in Rescue Lab</a></p>
+      <details class="study-details">
+      <summary>Detector warnings and recorded trial</summary>
+      <p>The calibrated combined detector gave advance warning in <strong>6 of 20</strong> eligible physical-event episodes. Median lead among those six detections was <strong>175 ms</strong>.</p>
+      <div id="sequence">
+        <p>Follow the frozen M9 fixed-retry trial in Rescue Lab.</p>
+        <ul class="study-events">
+          <li><a href="/lab.html?case=core-70002-grasp_disruption-medium&amp;event=failure#recordings">2.95 s · Object drops</a></li>
+          <li><a href="/lab.html?case=core-70002-grasp_disruption-medium&amp;event=recovery#recordings">3.05 s · Alert and regrasp start</a></li>
+          <li><a href="/lab.html?case=core-70002-grasp_disruption-medium&amp;event=primitive#recordings">5.90 s · Recovery action ends</a></li>
+          <li><a href="/lab.html?case=core-70002-grasp_disruption-medium&amp;event=outcome#recordings">7.90 s · Task completes</a></li>
+        </ul>
+        <a href="/lab/manifest.json" download>Download the frozen evidence manifest</a>
+      </div>
+    </details>
+    </div>
+  </section>
+
+  <section id="film" class="film dark" aria-labelledby="film-title">
+    <div class="film-copy">
+      <h2 id="film-title">Watch it in 51 seconds.</h2>
+      <p>The film opens with the later state-feedback controller. At 15.2 seconds a chapter card introduces the frozen M9 learned policy and its three recovery methods. It is silent, with English captions.</p>
+      <p class="links"><a href="/film.html">Open the film with chapters</a> <a href="/field/recovery-study-labelled-transcript.txt">Read the timed transcript</a></p>
+      <details class="film-history"><summary>Earlier films</summary>
+          <ul>
+            <li><a href="/field/flagship-replay.html">60-second M9 film</a></li>
+            <li><a href="/field/flagship-transcript.txt">Original transcript</a></li>
+            <li><a href="/field/recovery-study.mp4">Previous 45-second cut</a></li>
+            <li><a href="/field/recovery-study-chapters.mp4">This film before the lane A label</a></li>
+          </ul>
+        </details>
+    </div>
+    <figure>
+      <div class="film-screen" id="film-screen">
+          <video id="flagship" controls playsinline preload="none" width="1920" height="1080" poster="/field/shared-clock/media/film-both-endings.jpg" aria-label="FailGuard recovery film">
+            <source src="/field/recovery-study-labelled.mp4" type="video/mp4">
+            <track kind="captions" src="/field/recovery-study-labelled.en.vtt" srclang="en" label="English" default>
+            <p><a href="/field/recovery-study-labelled.mp4">Open the film</a>.</p>
+          </video>
+          <button class="film-cover" id="film-start" type="button" hidden><span id="film-start-label">Play the recovery film</span></button>
+        </div>
+      <p id="film-status" role="status"></p>
+    </figure>
+  </section>
+
+  <section class="more wrap" aria-labelledby="more-title">
+    <h2 id="more-title">Check it yourself</h2>
+    <ul>
+      <li><a href="/live">Experimental Lab</a><p>All 28 recorded pairs from the later controller, with measured traces.</p></li>
+      <li><a href="/lab.html">Rescue Lab</a><p>The frozen study’s trials, detector signals and recovery decisions.</p></li>
+      <li><a href="/experiment.html">Placement Archive</a><p>Starting positions that were tested, and how each run ended.</p></li>
+      <li><a href="/research.html">Methods</a><p>Control paths, evidence files and how to reproduce the results.</p></li>
+      <li><a href="/research.html#a3-contact">Why A stopped</a><p>The contacts and the hold rule at F46, F47 and F48.</p></li>
+      <li><a href="/live?setup=1">Design an experiment</a><p>Needs the full launcher on the development computer.</p></li>
+    </ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <a class="brand" href="/"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+  <nav aria-label="Project links">
+    <a href="/experiment.html">Placement Archive</a>
+    <a href="/research.html#reproduction">Reproduce</a>
+    <a href="/lab/manifest.json">Evidence manifest</a>
+  </nav>
+</footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: Cite the accompanying report and frozen evidence. No public DOI or release has been issued.
+title: 'FailGuard: failure monitoring and bounded physical recovery in simulation'
+type: software
+version: 0.1.0
+authors:
+  - name: FailGuard contributors
+license: Apache-2.0

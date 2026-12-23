@@ -1,0 +1,69 @@
+{
+  "analysis_choices": {
+    "action_only_seed_groups_must_be_disjoint": true,
+    "timing_change_requires_an_actual_delayed_start": true,
+    "unstable_comparator_blocks_both_tracks": true
+  },
+  "bootstrap": {
+    "draws": 20000,
+    "generator": "PCG64",
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "seed": 3200901,
+    "unit": "whole_environment_seed_within_layout"
+  },
+  "caps": {
+    "controls": 624000,
+    "cpu_hours": 8,
+    "gpu": 0,
+    "primary_slots": 3088,
+    "retries": 32,
+    "slots": 3120,
+    "wall_hours": 8,
+    "workers": 1
+  },
+  "executor_implementation_identity": "1e569013c6f1119b1f0f09de254862af51d3bb4649d07ab928b2c2874cfd1622",
+  "files_sha256": {
+    "amendment.md": "8a6014cec39a3cb0875a2a3eadfe005017bff145614deffec54d46eaf59503e4",
+    "parent-trees.json": "ff995bee202359b8174ee5a406ea12dbc1fc7898af6bfb815f0a19ee57a5c992",
+    "planned-slots.json": "4d3b164c3e7da0877e1199ffc5d89060203c93d3a336698f61fd3c025b504d93",
+    "preregistration.md": "2ea10552507908feedb2dba0984abd1f436efbb61db83f4ec8c9028b10e3050a",
+    "protected-sha256.json": "08b0e8bbf029c64650c17e6e4240f433ac1d4eef9a3c0b081d00a74eba22e61c",
+    "qualification-cases.json": "9ae6166440bc99f44b562894b76f1515f2a5d3d87515bb835a817fee3c9b5b60",
+    "reference-lock-parent.json": "fab0d3679f57db47d53269f21edaceaa992324ac09f6363dbc58998cc6a3f735"
+  },
+  "frozen_at_utc": "2026-12-02T02:14:23.366870+00:00",
+  "parent_tree_sha256": {
+    "harder-v1-calibration": "9a7b97c59831faf2845ebc56baa67d242a4b05e965360e13c9f06993ed0e7fbc",
+    "recovery-opportunity-v1": "19bcc2d851802dec5ab5b1624f457643a73b6ea44452b956ac6761c19ab83364",
+    "recovery-opportunity-v1a-workspace-guard": "c966602f188b073f4f79fe7b0dd4c39ff3e4b291060d81e58613b26662fbbda0",
+    "v1a-unsafe-descent-guard": "c545cbd49f03cac0ab02a7625adad62b94d89af8ce4a457e95949484170d43df"
+  },
+  "preservation": {
+    "demo_entries": 175,
+    "m9_episodes": 828,
+    "m9_inputs": 40,
+    "m9_protected": 241,
+    "v2_members": 711
+  },
+  "reference": {
+    "alternate_selector": "geometry",
+    "lock_sha256": "fab0d3679f57db47d53269f21edaceaa992324ac09f6363dbc58998cc6a3f735",
+    "selector": "fixed_priority",
+    "threshold": 0.5,
+    "trigger": "phase_geometry"
+  },
+  "repeat_case_ids": [
+    "3201000-outward_workspace_displacement-high",
+    "3201024-transport_grasp_disruption-high"
+  ],
+  "run_id": "v1a-headroom-qualification",
+  "runtime_contract_sha256": "d8d3e4ed11d5f593f1a5fe2a7c601c5fa5b5423f07964f774b8cf159604c6c1a",
+  "scope": [
+    "headroom_qualification"
+  ],
+  "sealed_confirmation_sha256": "b53ad1f7ace02e8171f22c927742d397f66869ce588c784e0ee5aabccc3bf21d",
+  "status": "approved_and_frozen"
+}

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The 51-second FailGuard film: a later controller demonstration and the frozen M9 study, in eight labelled chapters.">
+  <title>Film · FailGuard</title>
+  <link rel="icon" href="/field/mark.svg">
+  <link rel="preload" href="/field/shared-clock/fonts/source-sans-3-400-750.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/field/shared-clock/bench.css">
+  <link rel="stylesheet" href="/field/shared-clock/pages.css">
+  <script type="module" src="/field/shared-clock/film-start.mjs"></script>
+  <script type="module" src="/field/shared-clock/film-page.mjs"></script>
+</head>
+<body class="pages dark">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mast">
+  <a class="brand" href="/"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+  <button class="btn menu-button" type="button" popovertarget="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" popover aria-label="Main navigation">
+    <a href="/decide.html">You decide</a>
+    <a href="/film.html" aria-current="page">Film</a>
+    <a href="/live">Experimental Lab</a>
+    <a href="/study.html">Study</a>
+    <a href="/experiment.html">Placement Archive</a>
+    <a href="/research.html">Methods</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="film-head">
+    <h1 class="title">Two studies, one film, eight chapters.</h1>
+    <p>50.8 s · 1920 × 1080 · 20 fps · silent<br>English captions and transcript</p>
+  </section>
+
+  <section id="film" aria-label="Film and chapters">
+      <div class="film-screen" id="film-screen">
+        <video id="flagship" controls playsinline preload="metadata" width="1920" height="1080" poster="/field/shared-clock/media/film-both-endings.jpg" aria-label="FailGuard recovery film">
+          <source src="/field/recovery-study-labelled.mp4" type="video/mp4">
+          <track kind="captions" src="/field/recovery-study-labelled.en.vtt" srclang="en" label="English" default>
+          <p><a href="/field/recovery-study-labelled.mp4">Open the film</a>.</p>
+        </video>
+        <button class="film-cover" id="film-start" type="button" hidden><span id="film-start-label">Play the recovery film</span></button>
+      </div>
+      <p id="film-status" role="status"></p>
+      <div class="film-clock">
+        <p class="chapter-now" id="chapter-now" data-study="controller"><span>1 · Chapter card · Lineage II</span><span>0.0–2.4 s</span></p>
+        <div class="film-map-track" id="film-map" aria-hidden="true"><span style="--s:2.4"></span><span class="controller" style="--s:12.8"></span><span style="--s:3.4"></span><span class="research" style="--s:9.3"></span><span class="research" style="--s:7.4"></span><span class="research" style="--s:7.3"></span><span class="research" style="--s:4.7"></span><span class="controller" style="--s:3.5"></span><i></i></div>
+        <p class="film-map-times" aria-hidden="true"><span style="--at:0">0.0 s</span><span class="middle" style="--at:15.2">15.2 s · the study changes</span><span class="middle" style="--at:42.6">42.6 s</span><span>50.8 s</span></p>
+        <p class="key"><span><i class="controller"></i>Lineage II · later controller</span><span><i class="research"></i>Lineage I · frozen M9 research</span><span><i></i>Chapter card</span></p>
+      </div>
+    <nav class="chapter-list" aria-labelledby="chapters-title">
+      <h2 id="chapters-title">Chapters · select to jump</h2>
+      <ol id="chapters">
+          <li><button type="button" class="controller" data-from="0" data-to="2.4" aria-current="true"><time>0.0 s</time><small>1 · Chapter card · Lineage II</small><span>Later controller demonstration</span></button></li>
+          <li><button type="button" class="controller" data-from="2.4" data-to="15.2"><time>2.4 s</time><small>2 · Lineage II · Later controller</small><span>A3 · standard control vs guarded regrasp</span></button></li>
+          <li><button type="button" class="research" data-from="15.2" data-to="18.6"><time>15.2 s</time><small>3 · Chapter card · Lineage I</small><span>Frozen M9 research</span></button></li>
+          <li><button type="button" class="research" data-from="18.6" data-to="27.9"><time>18.6 s</time><small>4 · Lineage I · Frozen M9</small><span>Trial 70002 · fixed retry vs no recovery</span></button></li>
+          <li><button type="button" class="research" data-from="27.9" data-to="35.3"><time>27.9 s</time><small>5 · Lineage I · Frozen M9</small><span>Scores · 36, 19 and 16 of 36</span></button></li>
+          <li><button type="button" class="research" data-from="35.3" data-to="42.6"><time>35.3 s</time><small>6 · Lineage I · Frozen M9</small><span>Early warning · 6 of 20 events</span></button></li>
+          <li><button type="button" class="research" data-from="42.6" data-to="47.3"><time>42.6 s</time><small>7 · Lineage I · Frozen M9</small><span>Trial 70000 · DQN, task incomplete</span></button></li>
+          <li><button type="button" class="controller" data-from="47.3" data-to="50.8"><time>47.3 s</time><small>8 · Lineage II · Later controller</small><span>Return to A3 after retreat</span></button></li>
+      </ol>
+    </nav>
+  </section>
+
+  <section class="wrap film-notes">
+    <div>
+      <h2 id="cues-title">Captions in this chapter</h2>
+      <ul class="film-cues" id="film-cues" aria-labelledby="cues-title"></ul>
+      <p id="no-cues">This chapter is a title card. Its text is in the picture, so it has no caption.</p>
+      <p class="links"><a href="/field/recovery-study-labelled-transcript.txt">Read the full timed transcript</a></p>
+      <article class="film-versions">
+        <h3>Earlier versions</h3>
+        <p>This copy adds the lane A label and updates two on-screen names. The footage and timing are unchanged.</p>
+        <ul>
+          <li><a href="/field/recovery-study-chapters.mp4">Same film before the label</a></li>
+          <li><a href="/field/recovery-study.mp4">45-second cut</a></li>
+          <li><a href="/field/flagship-replay.html">60-second M9 film</a> · <a href="/field/flagship-transcript.txt">transcript</a></li>
+        </ul>
+      </article>
+    </div>
+    <div class="film-side">
+      <article>
+        <h3>The study changes at 15.2 s</h3>
+        <p>The card there reads “The benchmark scores that follow apply to this study.” The scores in chapters 5 and 6 describe the frozen M9 policy. They never describe the A3 controller demonstration.</p>
+      </article>
+      <article>
+        <h3>Lane A stops at F48</h3>
+        <p>In chapter 2 the standard controller’s run ends at F48. The film then holds that frame and labels it, while lane B carries on. What lane A would have done next is unknown.</p>
+      </article>
+      <article>
+        <h3>Where the footage comes from</h3>
+        <p>Chapters 2 and 8 replay the saved A3 pair <span class="mono">live-a945169e54dbdb9c</span>, the same recording the Experimental Lab opens. Chapters 4 and 7 rebuild M9 trials from their recorded poses. They are not the original benchmark renders.</p>
+      </article>
+      <p class="links"><a href="/study.html">The M9 results in full</a><a href="/live?run=live-a945169e54dbdb9c">Inspect the A3 pair frame by frame</a></p>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>Everything in the film is simulation.</p>
+  <nav aria-label="Project links">
+    <a href="/research.html">Methods</a>
+    <a href="/lab.html">Rescue Lab</a>
+  </nav>
+</footer>
+</body>
+</html>

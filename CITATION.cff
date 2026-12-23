@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: Cite the accompanying report and frozen evidence. No public DOI or release has been issued.
-title: 'FailGuard: failure monitoring and bounded physical recovery in simulation'
+message: Please cite this project if you use it.
+title: 'FailGuard: what limits robot recovery in one simulated stacking task'
 type: software
-version: 0.1.0
+version: 0.2.0
 authors:
   - name: FailGuard contributors
 license: Apache-2.0
+repository-code: https://github.com/peeta-devaraj/FailGuard

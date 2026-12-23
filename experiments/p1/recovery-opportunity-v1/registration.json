@@ -1,0 +1,36 @@
+{
+  "approved_document_sha256": "faf2415c56947008115221bf7661c3363b6486a3d3caabbfa569a046aa7196ee",
+  "approved_scope": "P1 baseline selection and 72-case opportunity pilot only",
+  "caps": {
+    "controls": 600000,
+    "cpu_hours": 8,
+    "gpu": 0,
+    "primary_slots": 2968,
+    "retries": 32,
+    "slots": 3000,
+    "wall_hours": 8,
+    "workers": 1
+  },
+  "files_sha256": {
+    "p1-cases.json": "c3efd5b4554e6c0059e44b5472b8d0c7e75df18ad2debd2e3a43d0830557dfbe",
+    "preregistration.md": "faf2415c56947008115221bf7661c3363b6486a3d3caabbfa569a046aa7196ee",
+    "protected-sha256.json": "08b0e8bbf029c64650c17e6e4240f433ac1d4eef9a3c0b081d00a74eba22e61c",
+    "sealed-blind-case-list.json": "ed4c8673a38342eed6b52399e6d8a3e5a4c4ef021e3b1cee37f24faa40e608fa"
+  },
+  "frozen_at_utc": "2026-12-01T10:23:58.023081+00:00",
+  "preservation": {
+    "demo_entries": 175,
+    "m9_episodes": 828,
+    "m9_inputs": 40,
+    "m9_protected": 241,
+    "v2_members": 711
+  },
+  "seed_check": {
+    "assigned": 892,
+    "historical_declarations_checked": 1248,
+    "m9_records_checked": 828,
+    "numeric_seed_values_checked": 2607,
+    "proposed_overlap_found": false
+  },
+  "status": "approved_and_frozen"
+}

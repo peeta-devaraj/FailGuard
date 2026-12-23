@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="288 disturbed cases, each run ten ways. A simple recovery rule raised completed stacks from 67 to 234, and no other tested timing or first move rescued the rest.">
+  <title>Research study · FailGuard</title>
+  <link rel="icon" href="/field/mark.svg">
+  <link rel="preload" href="/field/shared-clock/fonts/source-sans-3-400-750.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/field/shared-clock/bench.css">
+  <link rel="stylesheet" href="/field/shared-clock/pages.css">
+  <link rel="stylesheet" href="/field/shared-clock/cases.css">
+  <script type="module" src="/field/shared-clock/atlas.mjs"></script>
+  <script type="module" src="/field/shared-clock/study-page.mjs"></script>
+</head>
+<body class="pages">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mast">
+  <a class="brand" href="/"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+  <button class="btn menu-button" type="button" popovertarget="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" popover aria-label="Main navigation">
+    <a href="/decide.html">You decide</a>
+    <a href="/film.html">Film</a>
+    <a href="/live">Experimental Lab</a>
+    <a href="/study.html" aria-current="page">Study</a>
+    <a href="/experiment.html">Placement Archive</a>
+    <a href="/research.html">Methods</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+<section class="wrap study-head">
+    <h1 class="title">Did other timings or first moves rescue the failures? <strong class="answer">No.</strong></h1>
+    <p class="lead">A simple recovery rule raised completed stacks from 67 to 234 of 288. We then replayed every case with other start times, another first move and another rule. None of them stacked any of the 54 cases the rule had failed. The rule already started almost at once, so the start times mostly test waiting longer.</p>
+    <p class="lineage lineage-research">Lineage I · Recovery choices study · Simulation only</p>
+  </section>
+
+  <section class="wrap section" aria-labelledby="ten">
+    <h2 id="ten">Ten choices, the same 288 cases</h2>
+    <p class="note">Each case plans one fault: the cube is shoved away before pickup, or the gripper is forced open while carrying it. The fault struck in 279 cases. In the other nine the gripper fault never triggered, and they stay in every count here. Each case was run ten times from the same moment.</p>
+    <table class="choice-table">
+      <caption class="sr">Completed stacks for each recovery choice, out of 288 cases</caption>
+      <thead><tr><th scope="col">Recovery choice</th><th scope="col"><span class="sr">Bar</span></th><th scope="col">Stacked, of 288</th><th scope="col">Points against the rule, 95% interval</th></tr></thead>
+      <tbody>
+        <tr data-choice="unprotected"><th scope="row">Leave it alone</th><td class="bar"><div><i style="--k:67"></i></div></td><td>67</td><td>−58.0 [−67.0, −48.6]</td></tr>
+        <tr data-choice="reference"><th scope="row">Fixed rule, on the alarm</th><td class="bar"><div><i style="--k:234"></i></div></td><td>234</td><td>the comparison</td></tr>
+        <tr data-choice="alternate"><th scope="row">Geometry rule, on the alarm</th><td class="bar"><div><i style="--k:134"></i></div></td><td>134</td><td>−34.7 [−40.3, −29.2]</td></tr>
+        <tr data-choice="force_regrasp"><th scope="row">Regrasp first</th><td class="bar"><div><i style="--k:234"></i></div></td><td>234</td><td>same moves as the rule</td></tr>
+        <tr data-choice="force_realign"><th scope="row">Realign first</th><td class="bar"><div><i style="--k:227"></i></div></td><td>227</td><td>−2.4 [−5.6, 0.0]</td></tr>
+        <tr data-choice="delay_0"><th scope="row">Fixed rule, at once</th><td class="bar"><div><i style="--k:234"></i></div></td><td>234</td><td>no change in any case</td></tr>
+        <tr data-choice="delay_2"><th scope="row">Fixed rule, after 0.1 s</th><td class="bar"><div><i style="--k:230"></i></div></td><td>230</td><td>−1.4 [−3.5, 0.0]</td></tr>
+        <tr data-choice="delay_5"><th scope="row">Fixed rule, after 0.25 s</th><td class="bar"><div><i style="--k:228"></i></div></td><td>228</td><td>−2.1 [−4.2, −0.3]</td></tr>
+        <tr data-choice="delay_10"><th scope="row">Fixed rule, after 0.5 s</th><td class="bar"><div><i style="--k:228"></i></div></td><td>228</td><td>−2.1 [−4.2, −0.3]</td></tr>
+        <tr data-choice="delay_20"><th scope="row">Fixed rule, after 1 s</th><td class="bar"><div><i style="--k:226"></i></div></td><td>226</td><td>−2.8 [−5.6, −0.7]</td></tr>
+      </tbody>
+    </table>
+    <details class="study-about">
+      <summary>About these choices and intervals</summary>
+      <p class="note">The fixed rule regrasps the cube if it can and otherwise realigns. The geometry rule chooses from where the cube is. “On the alarm” waits for a hand-written check of the cube and gripper positions, not the learned detector further down this page. The timed choices count from the first moment after the fault. “Regrasp first” and “Realign first” fix the first move only, and the rule’s own run counts when that move was not possible. “Regrasp first” made the same moves as the fixed rule in all 279 cases with a fault, because the rule already regrasps when it can. It checks the rule and is not a separate alternative. The intervals resample whole starting layouts, 48 in all, because the six cases on one start are related.</p>
+    </details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="every">
+    <h2 id="every">Every case, one square</h2>
+    <p class="note">Each block is one starting layout. Shoves are on the left, gripper faults on the right, strongest at the top. Change the choice and watch the crossed squares: they never fill.</p>
+    <p class="note" id="atlas-missing">The grid needs JavaScript. <a href="/study-288/outcomes.csv">The same 2,880 outcomes are in this table</a>.</p>
+    <div id="atlas-tool" hidden>
+      <div class="atlas-pick">
+        <label for="atlas-choice">Recovery choice<select id="atlas-choice"></select></label>
+        <p aria-live="polite"><strong id="atlas-count"></strong></p>
+      </div>
+      <div class="atlas" id="atlas" role="group"></div>
+      <p class="key atlas-key"><span><i class="on"></i>Stacked</span><span><i></i>Not stacked</span><span><i class="never"></i>Not stacked by any of the ten, 52 cases</span><span><i class="quiet"></i>The fault never happened, 9 cases</span></p>
+      <div class="atlas-case" id="atlas-case" aria-live="polite" hidden></div>
+    </div>
+    <p class="links"><a href="/decide.html">Make the call yourself</a><a href="/study-288/outcomes.csv" download>Download every outcome</a></p>
+  </section>
+
+  <section class="dark band limits-band" aria-labelledby="meaning">
+    <div class="wrap">
+      <div>
+        <h2 id="meaning">What this suggests, and what it does not</h2>
+        <p>With recovery starting this fast, the robot’s two moves look like the limit here, more than a later start or the choice between them. The study says little about faults that are noticed late or missed. That is a lead to test next, not a settled result.</p>
+      </div>
+      <ul class="facts">
+        <li>In 28 of the 54 failures, the robot ended the run still holding the cube. It had no recovery move for carrying the cube to the target. Six of these are cases where the fault never happened.</li>
+        <li>The plan set a bar before the runs: a smarter chooser was worth building only if the best timing or first move, picked afterwards, gained 15 points. It gained none.</li>
+        <li>Recovery already started fast. When the rule moved, it started within 0.05 s of the fault ending in 214 of 235 cases, and within 0.35 s in all of them. So the timed choices mostly show what waiting costs. This measures when the move began, not how reliably the alarm spots faults.</li>
+        <li>The choice of first move was only partly tested. Forcing a realign changed the first move in 25 of the 48 failures that had a fault. In the others a regrasp was not possible, or no move started.</li>
+        <li>Only these ten choices were run. Other timings, mixes or moves could still help.</li>
+        <li>The 48 failures with a fault come from just 16 starting layouts. Zero rescues in 48 would still fit a true rescue rate of about 6%, and more if cases on one layout behave alike.</li>
+        <li>In nine cases the gripper fault never happened, because the carried cube never passed through the zone where it was set to fire. They stay in the count, as planned before the study. Three were stacked and six were not.</li>
+        <li>The weakest gripper faults did little harm. 42 of those 48 cases finished when left alone.</li>
+        <li>Recovery also cost something. Two cases finished when left alone and failed under the rule.</li>
+        <li>This is one simulated task with one learned policy. It makes no claim about a physical robot.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="earlier wrap" id="earlier">
+    <h2 class="title">Earlier study: did learned recovery beat a simple rule? <strong class="answer">No.</strong></h2>
+    <p class="lead">Across 36 matched disturbed trials in six seed groups, a fixed retry completed every stack. The selected DQN completed 19, three more than no recovery at all.</p>
+    <p class="lineage lineage-research">Lineage I · Frozen M9 benchmark · Simulation only</p>
+  </div>
+
+  <section class="wrap section" aria-labelledby="counts">
+    <div class="figure-bar">
+      <h2 id="counts">Completed stacks by population</h2>
+      <div class="switch" id="populations" role="group" aria-label="Population" hidden></div>
+    </div>
+    <p class="note" id="population-note" aria-live="polite">The primary population: 36 matched disturbed trials over six environment seeds, two disturbance families and three severities.</p>
+    <dl class="results" id="results" aria-label="Completed stacks by recovery method">
+      <div data-method="fixed_retry">
+        <dt>Fixed retry<span>scripted rule</span></dt>
+        <dd class="dots" aria-hidden="true" style="--n:36;--k:36"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></dd>
+        <dd class="count">36<span>/36</span></dd>
+        <dd class="interval">95% interval<br> 100%–100%</dd>
+      </div>
+      <div data-method="dqn_seed_1">
+        <dt>Selected DQN<span>learned policy, seed 1</span></dt>
+        <dd class="dots" aria-hidden="true" style="--n:36;--k:19"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></dd>
+        <dd class="count">19<span>/36</span></dd>
+        <dd class="interval">95% interval<br> 44%–61%</dd>
+      </div>
+      <div data-method="no_recovery">
+        <dt>No recovery<span>baseline</span></dt>
+        <dd class="dots" aria-hidden="true" style="--n:36;--k:16"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></dd>
+        <dd class="count">16<span>/36</span></dd>
+        <dd class="interval">95% interval<br> 39%–50%</dd>
+      </div>
+    </dl>
+    <details class="study-about">
+      <summary>About these intervals</summary>
+      <p class="note">These are percentile intervals that resample whole seed groups. With so few groups they can collapse to one value. Fixed retry’s 100%–100% means every resample succeeded. It does not mean failure is impossible. Filled squares count completed stacks and are not in trial order.</p>
+    </details>
+  </section>
+
+  <section class="wrap section" aria-labelledby="paired">
+    <h2 id="paired">Paired difference, same 36 trials</h2>
+    <div class="paired">
+      <figure>
+        <div role="img" aria-label="Difference in completed stacks. DQN minus no recovery: plus 8.3 points, 95% interval 0.0 to 19.4. DQN minus fixed retry: minus 47.2 points, 95% interval minus 55.6 to minus 38.9.">
+          <div class="forest-row"><strong>DQN − no recovery</strong><div class="forest-track" style="--from:0;--at:8.3;--to:19.4"><i></i><b></b><span>+8.3 [0.0, 19.4]</span></div></div>
+          <div class="forest-row"><strong>DQN − fixed retry</strong><div class="forest-track" style="--from:-55.6;--at:-47.2;--to:-38.9"><i></i><b></b><span>−47.2 [−55.6, −38.9]</span></div></div>
+          <div class="forest-axis"><span style="--at:-60">−60</span><span style="--at:-40">−40</span><span style="--at:-20">−20</span><span style="--at:0">0</span><span style="--at:20">+20</span></div>
+        </div>
+        <figcaption>Percentage points of completed stacks, with 95% intervals. Left of the dashed line, the DQN did worse.</figcaption>
+      </figure>
+      <p class="paired-reading">The gap to fixed retry is large, and its interval stays far from zero. The gain over no recovery has an interval that touches zero, so it is <strong>not a demonstrated improvement.</strong></p>
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="warnings">
+    <h2 id="warnings">Did the detector warn before the failure?</h2>
+    <div class="warning">
+      <div>
+        <div class="squares" role="img" aria-label="20 eligible physical-event episodes: 6 with advance warning, 14 without"><span class="warned"></span><span class="warned"></span><span class="warned"></span><span class="warned"></span><span class="warned"></span><span class="warned"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <p class="key"><span><i class="warned"></i>Advance warning</span><span><i></i>No advance warning</span></p>
+      </div>
+      <div>
+        <p class="big-number">6 <span>of 20</span></p>
+        <p class="note">The calibrated combined detector warned before onset in 6 of 20 eligible physical-event episodes. The median lead among those six was <strong>175 ms</strong>, or 3.5 control steps at 20 Hz. The other 14 had no advance warning. This looks back at the no-recovery trials and is separate from the recovery comparison.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="case">
+    <h2 id="case">One case, three methods · Trial 70002, medium grasp disruption</h2>
+    <p class="note">These are the final recorded frames. Both recovery methods finish this case, and the run without recovery reaches the time limit. The case was chosen for its outcomes, so it does not show how often each one happens.</p>
+    <div class="finals">
+      <figure><img src="/field/shared-clock/media/m9-70002-fixed_retry-final.jpg" width="512" height="512" loading="lazy" alt="Fixed retry, final frame: the red cube rests on the green cube."><figcaption><strong>Fixed retry</strong><span class="stacked">stacked · ends 7.95 s</span></figcaption></figure>
+      <figure><img src="/field/shared-clock/media/m9-70002-dqn_seed_1-final.jpg" width="512" height="512" loading="lazy" alt="Selected DQN, final frame: the red cube rests on the green cube."><figcaption><strong>Selected DQN</strong><span class="stacked">stacked · ends 9.95 s</span></figcaption></figure>
+      <figure><img src="/field/shared-clock/media/m9-70002-no_recovery-final.jpg" width="512" height="512" loading="lazy" alt="No recovery, final frame: the two cubes lie apart on the table."><figcaption><strong>No recovery</strong><span>not stacked · 10 s limit</span></figcaption></figure>
+    </div>
+    <div class="event-links">
+      <p>Follow the fixed-retry trial in Rescue Lab:</p>
+      <ul>
+        <li><a href="/lab.html?case=core-70002-grasp_disruption-medium&amp;event=failure#recordings">2.95 s · Object drops</a></li>
+        <li><a href="/lab.html?case=core-70002-grasp_disruption-medium&amp;event=recovery#recordings">3.05 s · Alert and regrasp start</a></li>
+        <li><a href="/lab.html?case=core-70002-grasp_disruption-medium&amp;event=primitive#recordings">5.90 s · Recovery action ends</a></li>
+        <li><a href="/lab.html?case=core-70002-grasp_disruption-medium&amp;event=outcome#recordings">7.90 s · Task completes</a></li>
+      </ul>
+    </div>
+    <p class="links"><a href="/lab.html">Compare the recorded trials in Rescue Lab</a><a href="/reference/final_results.html">Full results and intervals</a><a href="/lab/manifest.json" download>Download the frozen evidence manifest</a></p>
+  </section>
+
+  <section class="dark band limits-band" aria-labelledby="limits">
+    <div class="wrap">
+      <div>
+        <h2 id="limits">What the earlier study does not show</h2>
+        <p>These are bounded findings in simulation. Read them with these limits.</p>
+      </div>
+      <ul class="facts">
+        <li>It makes no claim about a physical robot.</li>
+        <li>It does not show that the DQN learned something general, or that learned recovery is better.</li>
+        <li>Six seed groups make the intervals coarse.</li>
+        <li>Only two M9 scenarios have recordings of all three methods. There is no low-severity footage.</li>
+        <li>The Experimental Lab’s guarded regrasp is a later controller. It is not the fixed retry measured here. <a href="/research.html#method">See the difference</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <p>The 288-case counts are recounted from the raw recordings, <a href="/study-288/outcomes.csv">outcomes.csv</a>. The 36-trial counts come from the frozen M9 export, <a href="/lab/manifest.json">manifest.json</a>.</p>
+  <nav aria-label="Project links">
+    <a href="/research.html">Methods</a>
+    <a href="/lab.html">Rescue Lab</a>
+  </nav>
+</footer>
+</body>
+</html>

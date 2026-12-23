@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "recordings": 6,
+  "scenarios": 2,
+  "frames_checked": 1105,
+  "source_sha256": {
+    "experiments/evaluation/m9-v1/episodes/core-70002-grasp_disruption-medium--full--no_recovery.json.gz": "86bc6f761b17fbf0a3b356e54269a1e5b4c6118a7aec85285c5fee76c5081dc3",
+    "experiments/evaluation/m9-v1/videos/core-70002-grasp_disruption-medium--full--no_recovery.mp4": "08c950e5bf1c8e0e96faec2aacd5c12c7303523ebd7e8817aac5a340be207446",
+    "experiments/evaluation/m9-v1/episodes/core-70002-grasp_disruption-medium--full--fixed_retry.json.gz": "6ae87d80c356e76045e6201802965d0723efae97e0bcc9f4c5aa5e4b143ea3b1",
+    "experiments/evaluation/m9-v1/videos/core-70002-grasp_disruption-medium--full--fixed_retry.mp4": "4842e5f5133a78f07d876c824a0edd6f3194f6b51f690040f6e26ae74bf6144f",
+    "experiments/evaluation/m9-v1/episodes/core-70002-grasp_disruption-medium--full--dqn_seed_1.json.gz": "40642679f797198432047f6fff70f55e207193508f0319507d52e8c2245a6554",
+    "experiments/evaluation/m9-v1/videos/core-70002-grasp_disruption-medium--full--dqn_seed_1.mp4": "999f8ace0032fb049afb4ae46f9084903551607811659412d124afd8898d4571",
+    "experiments/evaluation/m9-v1/episodes/core-70000-source_impulse-high--full--no_recovery.json.gz": "b257abc9c49c12129963bd9ffd0954329db71c427d1787f510ce4a05e2de0bac",
+    "experiments/evaluation/m9-v1/videos/core-70000-source_impulse-high--full--no_recovery.mp4": "8e14132589a49b63937acd5badc6c4b44d0bacab6f53a1e0b33b5c89ee48e473",
+    "experiments/evaluation/m9-v1/episodes/core-70000-source_impulse-high--full--fixed_retry.json.gz": "88b1629109d2c9427b4bd7487c8686f81f5d444f10330c08386eddf314ba7302",
+    "experiments/evaluation/m9-v1/videos/core-70000-source_impulse-high--full--fixed_retry.mp4": "463770e69bcff73bf7682a6b8bc9af8edaf49f7268cf87df0631de0f2b2f3488",
+    "experiments/evaluation/m9-v1/episodes/core-70000-source_impulse-high--full--dqn_seed_1.json.gz": "7c5cd9effd800ad958bed4e1453c0d9882102959b5283f625d5b4b0bb5ffcf83",
+    "experiments/evaluation/m9-v1/videos/core-70000-source_impulse-high--full--dqn_seed_1.mp4": "b4a80c6444784646738ae8734043032e97fa4d1bd0b4e04e3b358bdd3793a9c0",
+    "experiments/results/milestone9.json": "8fdd1d3adc8d9c2b9123d2743bc4b7cf10159e3d4cdc89d21c1a3e9c7bd1cd44",
+    "experiments/results/milestone9-recomputed.json": "98b699a462f8316fc4ed8cecc91e4845a7d7c33d267de8761c54095d85f060c6",
+    "experiments/results/milestone9-recordings.json": "55d580f6c8e572ec7940e2e8638f894373148eab2ced95a2d9cfc23cab11e8d5",
+    "experiments/detection/m6-v1-calibration/detector.json": "39a0f1cdc3996f33b0147f5895fbdb6c2ba8b45bfef4f3ce5505ce16e90c5c1f"
+  },
+  "manifest_sha256": "3644980f80ca7d8f6a1acff401a93ca1f1277bd64d8385d3df1ca1df38b223b5"
+}

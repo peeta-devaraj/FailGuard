@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Archived V2 development research · FailGuard</title>
+  <link rel="icon" href="/field/mark.svg">
+  <link rel="stylesheet" href="/field/shared-clock/bench.css">
+  <link rel="stylesheet" href="/field/shared-clock/pages.css">
+  <link rel="stylesheet" href="/field/shared-clock/document.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mast">
+  <a class="brand" href="/"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+  <button class="btn menu-button" type="button" popovertarget="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" popover aria-label="Main navigation">
+    <a href="/decide.html">You decide</a>
+    <a href="/film.html">Film</a>
+    <a href="/live">Experimental Lab</a>
+    <a href="/study.html">Study</a>
+    <a href="/experiment.html">Placement Archive</a>
+    <a href="/research.html">Methods</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1" class="wrap document">
+<p class="document-source"><a href="/research.html">Methods</a> · Project document · <a href="v2_archive.md">View source text</a></p>
+<h1>Archived V2 development research</h1>
+<p><strong>Closed after V2-05. No V2 improvement was promoted into frozen V1.</strong> These investigations use development states and bounded pilots, not new held-out efficacy evidence. Their gates are decisions about specific proposals, not proofs that every alternative is infeasible.</p>
+<ul><li><strong>V2-01: NO-GO for adaptive learning.</strong> Twenty requested states yield fourteen reached states. All 83 attempts, including a technical failure and four repeats, remain retained. No reproducible state-category action advantage passes the learning gate. Report <span class="archived-path">(project file docs/v2_decision_pilot.md)</span>, registration <span class="archived-path">(project file configs/v2_decision_pilot.json)</span>, analysis <span class="archived-path">(project file experiments/v2/decision-pilot-01/analysis.json)</span>.</li><li>**V2-02: NO-GO for <code>lift_place</code> expansion.** Across sixteen retained comparison states, experimental recovery succeeds in 4/16, fixed retry 11/16 and no recovery 9/16. Guard failures, clean regressions and unreachable late states remain retained. Report <span class="archived-path">(project file docs/v2_near_target_recovery.md)</span>, registration <span class="archived-path">(project file configs/v2_near_target_pilot.json)</span>, analysis <span class="archived-path">(project file experiments/v2/near-target-02/analysis.json)</span>.</li><li><strong>V2-03: GO only for a separately reviewed command-profile revision. NO-GO for changing V1's controller or promoting the action.</strong> Three saved diagnostic states show unequal transient joint tracking during large vertical targets. Small targets reduce individual-control drift. The original controller contract remains valid. Raw failures, contact-order annotation differences and the interrupted continuation are preserved. Report <span class="archived-path">(project file docs/v2_vertical_tracking.md)</span>, registration <span class="archived-path">(project file configs/v2_tracking_diagnosis.json)</span>, analysis <span class="archived-path">(project file experiments/v2/tracking-diagnosis-03/analysis.json)</span>.</li><li><strong>V2-04: NO-GO.</strong> Three primary incremental descents and three exact repeats stop at the original TCP column guard. Primitive completion and native task success are both 0/3 primary attempts. Stage B is not registered or run. Report <span class="archived-path">(project file docs/v2_incremental_descent.md)</span>, registration <span class="archived-path">(project file configs/v2_incremental_descent.json)</span>, analysis <span class="archived-path">(project file experiments/v2/incremental-descent-04/analysis.json)</span>.</li><li><strong>V2-05: NO-GO for prioritizing detector research under its registered gate.</strong> Native successes at delays 0, 2, 5, 10 and 20 are 35, 36, 36, 35 and 34 out of 36. No recovery gives 12/36 and the constrained detector comparator 34/36. Immediate versus uncensored detector lift is 3.3 points [0.0, 10.0], with only one winning seed and no qualifying missed/reactive-alert wins. Timing matters in individual cases without a universal early-is-better effect. Report <span class="archived-path">(project file docs/v2_opportunity_window.md)</span>, registration <span class="archived-path">(project file configs/v2_opportunity_window.json)</span>, analysis <span class="archived-path">(project file experiments/v2/opportunity-window-05/experiment/analysis.json)</span>.</li></ul>
+<p>The original <code>experiments/v2/</code> tree remains in place. <code>failguard-v2-original-archive.zip</code> includes every file in that tree, all five V2 configurations and the original pilot reports. Its per-member SHA-256 manifest verifies original bytes, including preregistrations, saved states, raw traces, failures, unreached states, repeats, test receipts and original decisions. Archiving does not move, overwrite or reclassify an unsuccessful attempt.</p>
+<p>Original evidence contains historical local paths and is marked for privacy review before publication. Publication documentation copies redact those paths with a declared transformation manifest. Original registrations and results remain available unchanged. V1's recovery executor, DQN, thresholds, checkpoints, experiments and Rescue Lab remain frozen. No further development, training, retuning or held-out evaluation follows this archive.</p>
+</main>
+</body>
+</html>

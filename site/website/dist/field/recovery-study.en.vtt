@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.350 line:14%
+Later demo · State-feedback controller
+Same start, with and without guarded regrasp.
+
+00:00:02.350 --> 00:00:05.350 line:76%
+After the 50 ms jaw-open override,
+both native grasp flags turn false.
+
+00:00:05.350 --> 00:00:06.700 line:76%
+A stops on hold geometry at F48.
+B withdraws and approaches again.
+
+00:00:06.700 --> 00:00:08.800 line:76%
+B regrips, lifts, and resumes transport.
+
+00:00:08.800 --> 00:00:12.800 line:76%
+B stacks and retreats. The cube stays on target.
+
+00:00:12.800 --> 00:00:15.900 line:14%
+Frozen M9 · Learned policy
+Trial 70002 · Fixed retry comparison
+
+00:00:15.900 --> 00:00:19.000 line:76%
+Both undergo matched slip. Fixed retry attempts a regrasp.
+
+00:00:19.000 --> 00:00:22.100 line:76%
+The fixed-retry run reaches native stack success.
+
+00:00:22.100 --> 00:00:25.800 line:76%
+Frozen M9 · Fixed retry completes 36 of 36 disturbed trials.
+
+00:00:25.800 --> 00:00:29.500 line:76%
+The selected DQN completes 19. No recovery completes 16.
+
+00:00:29.500 --> 00:00:33.000 line:76%
+The detector warns early on 6 of 20 eligible events.
+
+00:00:33.000 --> 00:00:36.800 line:76%
+Median warning lead is 175 ms among those six. Fourteen had no advance warning.
+
+00:00:36.800 --> 00:00:41.500 line:76%
+In M9 trial 70000, the DQN selects two recovery actions. The task stays incomplete.
+
+00:00:41.500 --> 00:00:45.000 line:76%
+Back to the later guarded-regrasp demo after retreat.

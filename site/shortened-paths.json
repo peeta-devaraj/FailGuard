@@ -1,0 +1,20 @@
+[
+ {
+  "path": "site/recordings/scene/native-scene.json",
+  "original_sha256": "e2b0c8d0568977177b13ebfac947d144de9c369dede43b6e792dcf08548cecb6",
+  "copy_sha256": "d83a41c71ceba69558b39adb7f8d725f6af660c299ded11959ce450902855264",
+  "change": "Local folder paths shortened to <LOCAL_PATH>. Nothing else changed."
+ },
+ {
+  "path": "site/recordings/scene/fixture-assets.json",
+  "original_sha256": "c0831ebd044df7a7b618798a302cbc9cc4237a34a35675f3ff496f56ea67dad3",
+  "copy_sha256": "6488a7ae2d3354019e302ea5a2478041218047ce29e3cadfcdae6bbc1a6a4ca4",
+  "change": "Local folder paths shortened to <LOCAL_PATH>. Nothing else changed."
+ },
+ {
+  "path": "site/recordings/legacy/journey.json",
+  "original_sha256": "079d48fbdf2dcdb65e9cff4764908f4b38f25040808ac9e6246c5c0401ad6540",
+  "copy_sha256": "3d90226177b1bdf236671991437563b5e228041a3ef26064c21524d3c999b4d5",
+  "change": "Local folder paths shortened to <LOCAL_PATH>. Nothing else changed."
+ }
+]

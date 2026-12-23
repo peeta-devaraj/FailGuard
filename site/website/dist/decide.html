@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A simulated robot has just lost the cube. Choose what it does next, then watch the recorded run of that choice.">
+  <title>You decide · FailGuard</title>
+  <link rel="icon" href="/field/mark.svg">
+  <link rel="preload" href="/field/shared-clock/fonts/source-sans-3-400-750.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/field/shared-clock/bench.css">
+  <link rel="stylesheet" href="/field/shared-clock/pages.css">
+  <link rel="stylesheet" href="/field/shared-clock/cases.css">
+  <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+  <script type="module" src="/field/shared-clock/decide.mjs"></script>
+</head>
+<body class="pages dark">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="mast call-mast">
+  <a class="brand" href="/"><img src="/field/mark.svg" width="21" height="21" alt="">FailGuard</a>
+  <button class="btn menu-button" type="button" popovertarget="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" popover aria-label="Main navigation">
+    <a href="/decide.html" aria-current="page">You decide</a>
+    <a href="/film.html">Film</a>
+    <a href="/live">Experimental Lab</a>
+    <a href="/study.html">Study</a>
+    <a href="/experiment.html">Placement Archive</a>
+    <a href="/research.html">Methods</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <section class="call" id="call" aria-labelledby="call-title">
+    <div class="call-stage" id="stage-box">
+      <h1 id="call-title">You make the call.</h1>
+      <canvas id="stage" aria-hidden="true"></canvas>
+      <button class="btn call-zoom" id="zoom" type="button" aria-pressed="false" hidden>Close-up</button>
+      <p class="call-error" id="stage-error" role="status"></p>
+    </div>
+    <div class="call-clock">
+      <div class="call-strip" id="strip" aria-hidden="true"></div>
+      <label class="sr" for="frame">Recorded time</label>
+      <input id="frame" type="range" min="0" max="200" value="0" step="1" disabled>
+      <p class="call-times num" aria-hidden="true"><span>0 s</span><span id="clock"></span><span>10 s limit</span></p>
+    </div>
+    <div class="call-panel">
+      <div class="call-question">
+        <h2 id="prompt">Loading a recorded case…</h2>
+        <p id="detail"></p>
+        <p class="call-case">Case <span class="id" id="case-id"></span></p>
+      </div>
+      <div class="call-choices" id="choices" role="group" aria-labelledby="prompt" hidden>
+        <button type="button" data-choice="unprotected"><strong>Leave it alone</strong><span>The policy carries on without help.</span></button>
+        <button type="button" data-choice="force_regrasp"><strong>Regrasp</strong><span>Go back for the cube, if the robot’s checks allow it.</span></button>
+        <button type="button" data-choice="force_realign"><strong>Realign</strong><span>Open the jaws, rise, then carry on.</span></button>
+        <button type="button" data-choice="delay_20"><strong>Wait one second</strong><span>Then let the fixed rule choose.</span></button>
+      </div>
+      <div class="call-actions" id="after" hidden>
+        <button class="btn main" id="next" type="button">Next case</button>
+        <button class="btn" id="again" type="button">Watch again</button>
+      </div>
+      <p class="sr" id="said" role="status"></p>
+    </div>
+  </section>
+
+  <section class="wrap section call-all" id="all" aria-labelledby="all-title" hidden>
+    <h2 id="all-title">All ten recorded choices for this case</h2>
+    <p class="note" id="all-note"></p>
+    <p class="links"><a id="case-link" href="/study.html">Find this case in the study</a><a href="/study-288/outcomes.csv">Download every outcome</a></p>
+    <ol class="call-list" id="list"></ol>
+  </section>
+
+  <section class="wrap section call-about" aria-labelledby="about-title">
+    <h2 id="about-title">What you are watching</h2>
+    <ul class="facts">
+      <li>Every outcome was recorded in simulation before this page existed. Your choice opens the matching recording. Nothing is computed live.</li>
+      <li>All ten runs of a case share exactly the same states and commands up to the fault. They differ only in what happens next.</li>
+      <li>Cases appear in a fixed shuffled order. They were not picked for their outcomes. The nine cases where the fault never happened are left out.</li>
+      <li>Regrasp and realign fix the first move only, and it starts when the alarm sounds. In 26 of the 279 cases a regrasp was not possible at that moment, so the robot realigned instead. In 44 no recovery move started. After the first move the policy takes over, and the rule may step in once more.</li>
+      <li>The arm is redrawn from recorded joint angles, at 20 frames a second.</li>
+    </ul>
+    <p class="links"><a href="/study.html">See all 288 cases in the study</a><a href="/research.html">Methods</a></p>
+  </section>
+  <noscript><p class="wrap section">This page needs JavaScript to play the recordings. <a href="/study.html">The study page has the results.</a></p></noscript>
+</main>
+<footer class="site-footer">
+  <p>From the 288-case recovery study. Simulation only.</p>
+  <nav aria-label="Project links">
+    <a href="/study.html">Study</a>
+    <a href="/research.html">Methods</a>
+  </nav>
+</footer>
+</body>
+</html>

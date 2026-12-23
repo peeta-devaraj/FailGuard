@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "exported_at_utc": "2026-11-19T04:41:34.458916+00:00",
+  "control_hz": 20,
+  "source": "Frozen M9 full-episode recordings; no new simulation or outcome footage",
+  "thresholds": {
+    "ensemble_score": 1.9143045213227383,
+    "volatility_score": 1.4308566165453613,
+    "failure_classifier_score": 1.208319557338762,
+    "combined": 1.9143045213227383
+  },
+  "signals": [
+    "ensemble_score",
+    "volatility_score",
+    "failure_classifier_score",
+    "combined"
+  ],
+  "methods": {
+    "no_recovery": "No recovery",
+    "fixed_retry": "Fixed retry",
+    "dqn_seed_1": "Frozen DQN"
+  },
+  "scenarios": [
+    {
+      "id": "core-70000-source_impulse-high",
+      "family": "source_impulse",
+      "severity": "high",
+      "seed": 70000,
+      "title": "A retry finishes the stack",
+      "description": "Fixed retry completes the task; the DQN completes physical actions but times out.",
+      "max_duration_s": 10.0,
+      "baseline_detection": {
+        "physical_event": true,
+        "advance_alert": false,
+        "first_onset_frame": 41,
+        "first_alert_step": 42,
+        "lead_controls": null
+      }
+    },
+    {
+      "id": "core-70002-grasp_disruption-medium",
+      "family": "grasp_disruption",
+      "severity": "medium",
+      "seed": 70002,
+      "title": "Recovering after a dropped grasp",
+      "description": "Both recovery methods finish this case; the unprotected policy times out.",
+      "max_duration_s": 10.0,
+      "baseline_detection": {
+        "physical_event": true,
+        "advance_alert": false,
+        "first_onset_frame": 60,
+        "first_alert_step": 61,
+        "lead_controls": null
+      }
+    }
+  ],
+  "study": {
+    "groups": {
+      "full/core/disturbed": {
+        "no_recovery": {
+          "successes": 16,
+          "episodes": 36,
+          "success_ci95": [
+            0.3888888888888889,
+            0.5
+          ],
+          "mean_controls": 157.08333333333334,
+          "mean_interventions": 0.0,
+          "conditional_recovery_success": null,
+          "conditional_recovery_n": 0
+        },
+        "fixed_retry": {
+          "successes": 36,
+          "episodes": 36,
+          "success_ci95": [
+            1.0,
+            1.0
+          ],
+          "mean_controls": 126.91666666666667,
+          "mean_interventions": 0.5555555555555556,
+          "conditional_recovery_success": 1.0,
+          "conditional_recovery_n": 20
+        },
+        "dqn_seed_1": {
+          "successes": 19,
+          "episodes": 36,
+          "success_ci95": [
+            0.4444444444444444,
+            0.6111111111111112
+          ],
+          "mean_controls": 155.80555555555554,
+          "mean_interventions": 0.7777777777777778,
+          "conditional_recovery_success": 0.1875,
+          "conditional_recovery_n": 16
+        }
+      },
+      "full/core/clean": {
+        "no_recovery": {
+          "successes": 6,
+          "episodes": 6,
+          "success_ci95": [
+            1.0,
+            1.0
+          ],
+          "mean_controls": 97.0,
+          "mean_interventions": 0.0,
+          "conditional_recovery_success": null,
+          "conditional_recovery_n": 0
+        },
+        "fixed_retry": {
+          "successes": 6,
+          "episodes": 6,
+          "success_ci95": [
+            1.0,
+            1.0
+          ],
+          "mean_controls": 97.0,
+          "mean_interventions": 0.0,
+          "conditional_recovery_success": null,
+          "conditional_recovery_n": 0
+        },
+        "dqn_seed_1": {
+          "successes": 6,
+          "episodes": 6,
+          "success_ci95": [
+            1.0,
+            1.0
+          ],
+          "mean_controls": 97.0,
+          "mean_interventions": 0.0,
+          "conditional_recovery_success": null,
+          "conditional_recovery_n": 0
+        }
+      },
+      "full/nominal/clean": {
+        "no_recovery": {
+          "successes": 28,
+          "episodes": 30,
+          "success_ci95": [
+            0.8333333333333334,
+            1.0
+          ],
+          "mean_controls": 96.66666666666667,
+          "mean_interventions": 0.0,
+          "conditional_recovery_success": null,
+          "conditional_recovery_n": 0
+        },
+        "fixed_retry": {
+          "successes": 29,
+          "episodes": 30,
+          "success_ci95": [
+            0.9,
+            1.0
+          ],
+          "mean_controls": 93.9,
+          "mean_interventions": 0.1,
+          "conditional_recovery_success": 0.5,
+          "conditional_recovery_n": 2
+        },
+        "dqn_seed_1": {
+          "successes": 28,
+          "episodes": 30,
+          "success_ci95": [
+            0.8333333333333334,
+            1.0
+          ],
+          "mean_controls": 96.66666666666667,
+          "mean_interventions": 0.1,
+          "conditional_recovery_success": 0.0,
+          "conditional_recovery_n": 2
+        }
+      },
+      "full/geometry/clean": {
+        "no_recovery": {
+          "successes": 8,
+          "episodes": 10,
+          "success_ci95": [
+            0.5,
+            1.0
+          ],
+          "mean_controls": 102.8,
+          "mean_interventions": 0.0,
+          "conditional_recovery_success": null,
+          "conditional_recovery_n": 0
+        },
+        "fixed_retry": {
+          "successes": 8,
+          "episodes": 10,
+          "success_ci95": [
+            0.5,
+            1.0
+          ],
+          "mean_controls": 102.8,
+          "mean_interventions": 0.2,
+          "conditional_recovery_success": 0.0,
+          "conditional_recovery_n": 1
+        },
+        "dqn_seed_1": {
+          "successes": 8,
+          "episodes": 10,
+          "success_ci95": [
+            0.5,
+            1.0
+          ],
+          "mean_controls": 102.8,
+          "mean_interventions": 0.1,
+          "conditional_recovery_success": 0.0,
+          "conditional_recovery_n": 1
+        }
+      }
+    },
+    "paired_dqn": {
+      "no_recovery": {
+        "difference": 0.08333333333333333,
+        "ci95": [
+          0.0,
+          0.19444444444444445
+        ]
+      },
+      "fixed_retry": {
+        "difference": -0.4722222222222222,
+        "ci95": [
+          -0.5555555555555556,
+          -0.3888888888888889
+        ]
+      }
+    },
+    "core_seed_groups": 6,
+    "physical_failure_episodes": 20,
+    "missed_advance_alerts": 14,
+    "median_detected_lead_s": 0.17500000000000002,
+    "scope": "36 disturbed core scenarios; six environment-seed groups. Nominal and geometry populations are separate.",
+    "qualification": "DQN generalizable improvement remains unproven. Fixed retry is stronger in this held-out sample. Percentile intervals can degenerate with limited samples."
+  },
+  "timing": {
+    "video_frame": "Video frame index t shows observation frame t+1, after control t",
+    "score": "Score t is causal and measured before control t; plotted at video PTS t/20",
+    "post_control_events": "Evaluator onset frame f and primitive end frame f appear at video PTS (f-1)/20",
+    "finished_recordings": "The shorter recording holds its last real frame; no additional physics is implied"
+  },
+  "demo": {
+    "video": "demo/rescue-lab-60s.mp4?v=6bbadd3c5ac0",
+    "captions": "demo/en.vtt?v=04e22f61bd31",
+    "transcript": "demo/transcript.txt?v=a4e58534d433"
+  },
+  "source_sha256": {
+    "experiments/evaluation/m9-v1/episodes/core-70002-grasp_disruption-medium--full--no_recovery.json.gz": "86bc6f761b17fbf0a3b356e54269a1e5b4c6118a7aec85285c5fee76c5081dc3",
+    "experiments/evaluation/m9-v1/videos/core-70002-grasp_disruption-medium--full--no_recovery.mp4": "08c950e5bf1c8e0e96faec2aacd5c12c7303523ebd7e8817aac5a340be207446",
+    "experiments/evaluation/m9-v1/episodes/core-70002-grasp_disruption-medium--full--fixed_retry.json.gz": "6ae87d80c356e76045e6201802965d0723efae97e0bcc9f4c5aa5e4b143ea3b1",
+    "experiments/evaluation/m9-v1/videos/core-70002-grasp_disruption-medium--full--fixed_retry.mp4": "4842e5f5133a78f07d876c824a0edd6f3194f6b51f690040f6e26ae74bf6144f",
+    "experiments/evaluation/m9-v1/episodes/core-70002-grasp_disruption-medium--full--dqn_seed_1.json.gz": "40642679f797198432047f6fff70f55e207193508f0319507d52e8c2245a6554",
+    "experiments/evaluation/m9-v1/videos/core-70002-grasp_disruption-medium--full--dqn_seed_1.mp4": "999f8ace0032fb049afb4ae46f9084903551607811659412d124afd8898d4571",
+    "experiments/evaluation/m9-v1/episodes/core-70000-source_impulse-high--full--no_recovery.json.gz": "b257abc9c49c12129963bd9ffd0954329db71c427d1787f510ce4a05e2de0bac",
+    "experiments/evaluation/m9-v1/videos/core-70000-source_impulse-high--full--no_recovery.mp4": "8e14132589a49b63937acd5badc6c4b44d0bacab6f53a1e0b33b5c89ee48e473",
+    "experiments/evaluation/m9-v1/episodes/core-70000-source_impulse-high--full--fixed_retry.json.gz": "88b1629109d2c9427b4bd7487c8686f81f5d444f10330c08386eddf314ba7302",
+    "experiments/evaluation/m9-v1/videos/core-70000-source_impulse-high--full--fixed_retry.mp4": "463770e69bcff73bf7682a6b8bc9af8edaf49f7268cf87df0631de0f2b2f3488",
+    "experiments/evaluation/m9-v1/episodes/core-70000-source_impulse-high--full--dqn_seed_1.json.gz": "7c5cd9effd800ad958bed4e1453c0d9882102959b5283f625d5b4b0bb5ffcf83",
+    "experiments/evaluation/m9-v1/videos/core-70000-source_impulse-high--full--dqn_seed_1.mp4": "b4a80c6444784646738ae8734043032e97fa4d1bd0b4e04e3b358bdd3793a9c0",
+    "experiments/results/milestone9.json": "8fdd1d3adc8d9c2b9123d2743bc4b7cf10159e3d4cdc89d21c1a3e9c7bd1cd44",
+    "experiments/results/milestone9-recomputed.json": "98b699a462f8316fc4ed8cecc91e4845a7d7c33d267de8761c54095d85f060c6",
+    "experiments/results/milestone9-recordings.json": "55d580f6c8e572ec7940e2e8638f894373148eab2ced95a2d9cfc23cab11e8d5",
+    "experiments/detection/m6-v1-calibration/detector.json": "39a0f1cdc3996f33b0147f5895fbdb6c2ba8b45bfef4f3ce5505ce16e90c5c1f"
+  },
+  "limitations": [
+    "Only two M9 scenarios have all three verified recordings; low-severity footage is unavailable",
+    "Inspection examples are outcome-selected and do not estimate their population frequency",
+    "Primitive completion is a geometry proxy, distinct from native task success",
+    "Six core seed groups make intervals coarse; no DQN generalizable-learning or superiority claim"
+  ]
+}

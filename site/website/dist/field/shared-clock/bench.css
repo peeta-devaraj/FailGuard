@@ -1,0 +1,146 @@
+/* FailGuard shared styles: "The bench". Colours come from the recorded scene. See DESIGN-BRIEF.md.
+   Red marks the fault and teal marks a completed stack. Nothing else uses them. */
+@font-face { font-family: "Source Sans 3"; src: url("fonts/source-sans-3-400-750.woff2") format("woff2"); font-weight: 400 750; font-display: swap; }
+/* Arial scaled to the width of Source Sans, shown until the real font arrives, so lines do not rewrap. */
+@font-face { font-family: "Source Sans Size"; src: local("Arial"); size-adjust: 92%; ascent-override: 111%; descent-override: 43%; line-gap-override: 0%; }
+@font-face { font-family: "IBM Plex Mono"; src: url("fonts/ibm-plex-mono-400.woff2") format("woff2"); font-display: swap; }
+:root {
+  --sky: #a4aeb1;
+  --enamel: #f4f6f6;
+  --joint: #12181b;
+  --soft: #3b474c;
+  --rule: #ccd4d6;
+  --shadow: #1f2b31;
+  --shadow-2: #2a383f;
+  --shadow-3: #37474f;
+  --on-dark: #f4f6f6;
+  --on-dark-soft: #b9c5ca;
+  --edge: rgb(255 255 255 / .14);
+  --red: #c2281f;
+  --red-mark: #e5483c;
+  --red-on-dark: #ff8a7d;
+  --teal: #0d766b;
+  --teal-on-dark: #5fd0c3;
+  --lane-a: #f4f6f6;
+  --lane-b: #9cc6e4;
+  --lane-b-dim: #53748a;
+  --research: #7a4a1c;
+  --controller: #2c566f;
+  --sans: "Source Sans 3", "Source Sans Size", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --gutter: 40px;
+  --out: cubic-bezier(.2, 0, 0, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-padding-top: 16px; }
+body { margin: 0; background: var(--enamel); color: var(--joint); font: 17px/1.5 var(--sans); -webkit-font-smoothing: antialiased; }
+img, video { display: block; max-width: 100%; }
+h1, h2, h3, p, figure { margin: 0; }
+h1, h2, h3 { font-weight: 750; text-wrap: balance; }
+p { text-wrap: pretty; }
+a { color: inherit; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+@media (hover: hover) { a:hover { text-decoration-thickness: 2px; } }
+summary { cursor: pointer; }
+@media (hover: hover) { summary:hover { text-decoration: underline; text-underline-offset: 3px; } }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+.num { font-variant-numeric: tabular-nums; }
+.id { font: 400 13px/1.5 var(--mono); overflow-wrap: anywhere; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip-link { position: absolute; z-index: 9; top: 8px; left: 8px; padding: 10px 16px; border-radius: 6px; background: var(--enamel); color: var(--joint); }
+.skip-link:not(:focus) { transform: translateY(-200%); }
+
+/* The browser's own surfaces: selection, caret and scrollbars. */
+::selection { background: var(--lane-b); color: var(--joint); }
+html { caret-color: currentColor; scrollbar-color: #8b999f var(--enamel); }
+html:has(> body.dark) { background: var(--shadow); scrollbar-color: #5d717a var(--shadow); }
+.dark { scrollbar-color: #5d717a transparent; }
+
+/* Buttons are white or slate, so colour always means evidence. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 6px;
+  background: rgb(18 24 27 / .1);
+  color: inherit;
+  font: 600 16px/1.2 var(--sans);
+  text-decoration: none;
+  cursor: pointer;
+}
+@media (hover: hover) { .btn:hover { background: rgb(18 24 27 / .17); } }
+.btn.main { background: var(--joint); color: var(--enamel); }
+@media (hover: hover) { .btn.main:hover { background: #33424a; } }
+.dark .btn { background: rgb(255 255 255 / .11); }
+@media (hover: hover) { .dark .btn:hover { background: rgb(255 255 255 / .19); } }
+.dark .btn.main { background: var(--enamel); color: var(--joint); }
+@media (hover: hover) { .dark .btn.main:hover { background: #fff; } }
+.dark { color-scheme: dark; background: var(--shadow); color: var(--on-dark); }
+
+/* Lineage: a ring marks the later controller, a square marks the frozen M9 study. */
+.lineage { display: flex; align-items: center; gap: 9px; font-size: 16px; line-height: 1.35; }
+.lineage::before { content: ""; flex: 0 0 11px; height: 11px; }
+.lineage-controller { color: var(--controller); }
+.lineage-controller::before { border: 2.5px solid currentColor; border-radius: 50%; }
+.lineage-research { color: var(--research); }
+.lineage-research::before { background: currentColor; }
+.dark .lineage-controller { color: var(--lane-b); }
+
+/* Masthead. The menu is a popover on phones and a plain row elsewhere. */
+.mast { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 68px; padding-inline: var(--gutter); }
+.brand { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; font-size: 19px; font-weight: 700; text-decoration: none; }
+.site-nav { display: flex; gap: 4px; position: static; width: auto; height: auto; margin: 0 -12px 0 0; padding: 0; border: 0; background: none; color: inherit; overflow: visible; }
+.site-nav a { display: inline-flex; align-items: center; min-height: 44px; padding-inline: 12px; font-size: 16px; text-decoration: none; white-space: nowrap; }
+@media (hover: hover) { .site-nav a:hover { text-decoration: underline; } }
+.site-nav [aria-current="page"] { font-weight: 700; }
+.menu-button { display: none; }
+@media (max-width: 760px) { :root { --gutter: 18px; } }
+/* Six page names need this much room beside the logo. */
+@media (max-width: 860px) {
+  .mast { height: 56px; }
+  @supports selector(:popover-open) {
+    .menu-button, .dark .menu-button { display: inline-flex; margin-right: -14px; padding-inline: 14px; background: none; }
+    .site-nav:not(:popover-open) { display: none; }
+    .site-nav:popover-open { position: absolute; inset: 56px 0 auto; display: grid; width: 100%; margin: 0; padding: 4px var(--gutter) 14px; background: var(--shadow); color: var(--on-dark); box-shadow: 0 18px 50px rgb(0 0 0 / .4); }
+    .site-nav:popover-open::backdrop { background: rgb(18 24 27 / .5); }
+    .site-nav:popover-open a { min-height: 52px; padding: 0; font-size: 20px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .site-nav:popover-open { transition: opacity .18s var(--out), translate .18s var(--out); }
+      @starting-style { .site-nav:popover-open { opacity: 0; translate: 0 -8px; } }
+    }
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  button, .btn, .button { transition: background-color .12s var(--out), transform .12s var(--out); }
+  :is(button, .btn, .button):active:not([aria-disabled="true"], :disabled, .film-cover) { transform: scale(.98); }
+}
+
+.site-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 28px; padding: 18px var(--gutter) 28px; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px; }
+.site-footer nav a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* The play mark sits on the seam between the two lanes, so it covers neither cube. Its words show again if the film fails. */
+.film-cover { position: absolute; inset: 0; display: grid; place-items: center; width: 100%; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.film-cover::before { content: ""; grid-area: 1 / 1; width: 76px; height: 76px; border-radius: 6px; background: var(--enamel); }
+.film-cover::after { content: ""; grid-area: 1 / 1; width: 25px; height: 28px; margin-left: 5px; background: var(--joint); clip-path: polygon(0 0, 100% 50%, 0 100%); }
+@media (hover: hover) { .film-cover:hover::before { background: #fff; } }
+.film-screen:not(:has(+ #film-status:not(:empty))) .film-cover span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.film-screen:has(+ #film-status:not(:empty)) .film-cover::before, .film-screen:has(+ #film-status:not(:empty)) .film-cover::after { display: none; }
+.film-cover span { padding: 14px 20px; border-radius: 6px; background: var(--enamel); color: var(--joint); font: 600 17px/1.2 var(--sans); }
+@media (max-width: 760px) { .film-cover::before { width: 56px; height: 56px; } .film-cover::after { width: 18px; height: 21px; margin-left: 4px; } }
+
+/* High-contrast mode replaces every background. The panels and marks that carry data keep their own colours, and controls get an edge. */
+@media (forced-colors: active) {
+  .timeline, .film-clock, .trace-panel, .trace-figure, .transport { forced-color-adjust: none; background: var(--shadow); color: var(--on-dark); }
+  i, .dots span, .squares span, .forest-track :is(i, b), .lineage::before, .film-cover::before, .film-cover::after { forced-color-adjust: none; }
+  .squares .warned, .warning .key .warned, .forest-track :is(i, b) { border-color: CanvasText !important; background: CanvasText !important; }
+  .lane-mark, .film-cover::before { outline: 1px solid CanvasText; }
+  :is(button, .btn, .button):not(.film-cover, .flags button), select { border: 1px solid ButtonText !important; }
+  #opening-toggle { white-space: nowrap; }
+  :is(button[aria-pressed="true"], button[aria-current="true"], .segment label.selected) { forced-color-adjust: none; background: Highlight !important; }
+  :is(button[aria-pressed="true"], button[aria-current="true"], .segment label.selected), :is(button[aria-pressed="true"], button[aria-current="true"], .segment label.selected) * { color: HighlightText !important; }
+}

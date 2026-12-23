@@ -1,0 +1,9 @@
+{
+  "purpose": "FG-I3 native lifecycle correction at the exact interrupted owner placement",
+  "historical_request": "live-eaccc4e3e12f51bb",
+  "slots": [
+    {"id":"owner-point-reliability","config":{"x":16,"y":17.137,"mode":"methods","experiment":"jaw_fault"}},
+    {"id":"owner-point-separate-playback","config":{"x":16,"y":17.137,"mode":"methods","experiment":"jaw_fault"}},
+    {"id":"fgi6-a3-browser-closed","config":{"x":6.123,"y":-11.237,"mode":"methods","experiment":"jaw_fault"}}
+  ]
+}

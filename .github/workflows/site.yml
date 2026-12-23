@@ -1,0 +1,25 @@
+# Starts the recorded site and checks its pages against the study data. Installs nothing beyond Node.
+name: Site
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  site:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        node: ['22', '24']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: site
+        shell: bash
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node --test website/source/tests/*.test.mjs
+      - run: node check-site.mjs

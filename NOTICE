@@ -7,7 +7,10 @@ ManiSkill v3.0.1 supplies simulator tasks and motion-planning examples.
 Official demonstrations provide supervised action targets.
 See THIRD_PARTY_NOTICES.md and the collected dependency license evidence.
 
-AI-assistance disclosure: Codex assisted implementation, experiments,
+Robot and table models in site/recordings/scene/panda-assets come from
+ManiSkill and use CC BY-NC 4.0, not Apache-2.0.
+
+AI-assistance disclosure: Codex and Claude assisted implementation, experiments,
 verification, analysis, release tooling and technical writing. Saved traces
 and receipts substantiate measured claims. This disclosure is not faculty
 approval, a claim of independent human authorship, or safety certification.

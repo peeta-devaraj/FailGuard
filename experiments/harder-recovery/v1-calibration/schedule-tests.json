@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "counts": {
+    "passed": 18,
+    "failed": 0,
+    "error": 0,
+    "skipped": 0,
+    "xfailed": 0,
+    "xpassed": 0
+  },
+  "exit_code": 0,
+  "args": [
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "experiments\\harder-recovery\\v1-calibration\\test_harder_schedule.py"
+  ],
+  "native_controls": 0,
+  "usage": {
+    "wall_seconds": 24.265325700000176,
+    "cpu_seconds": 10.609375
+  },
+  "utc": "2026-12-01T15:21:00.355617+00:00",
+  "source_sha256": {
+    "experiments/harder-recovery/v1-calibration/test_harder_schedule.py": "79dc3c8c565b2404bedb79655b24fa67fb3b0f665d7795aa1548003efea16823",
+    "experiments/harder-recovery/v1-calibration/harder_disturbances.py": "b00fa90e270c62ef3836a94398dc22c22c5eb7ffc6c55a0eaa827df9f1759fbf",
+    "experiments/harder-recovery/v1-calibration/run_calibration_selection.py": "b95803ca0587d9e3055bb57b464b2490da4b9906095f4f3f36b4bf14f595a012"
+  }
+}

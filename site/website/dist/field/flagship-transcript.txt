@@ -1,0 +1,77 @@
+FAILGUARD / RECOVERY UNDER DISTURBANCE
+
+Timed transcript · matches the caption sidecar
+
+00:00:00.000 – 00:00:03.000
+The Panda attempts a two-cube stack.
+
+00:00:03.600 – 00:00:06.450
+The grasp fails at source time 2.95 s.
+
+00:00:06.450 – 00:00:10.650
+With no recovery, the stack stays incomplete.
+
+00:00:11.750 – 00:00:14.600
+Fixed retry starts a regrasp
+at source time 3.05 s.
+
+00:00:14.600 – 00:00:16.600
+Recovery action complete.
+The stack is pending.
+
+00:00:16.600 – 00:00:19.050
+Native task success at source 7.90 s.
+Endpoint held after capture.
+
+00:00:19.050 – 00:00:20.800
+Source impulse. Same clock.
+
+00:00:20.800 – 00:00:23.650
+Fixed retry attempts a regrasp.
+
+00:00:23.650 – 00:00:26.000
+The gripper moves toward the target.
+
+00:00:26.000 – 00:00:28.550
+Native success for fixed retry at 7.30 s.
+Held endpoints follow.
+
+00:00:28.550 – 00:00:32.100
+Fixed retry completed all 36
+held-out disturbed core episodes.
+
+00:00:32.100 – 00:00:35.550
+Selected DQN completed 19 of 36.
+No recovery completed 16 of 36.
+
+00:00:35.550 – 00:00:38.550
+6 of 20 eligible episodes received warning.
+Fourteen received none in advance.
+
+00:00:38.550 – 00:00:41.550
+Median predictive lead was 175 ms
+among the six detected episodes.
+
+00:00:41.550 – 00:00:44.700
+This selected DQN case attempts
+two realign actions.
+
+00:00:44.700 – 00:00:47.600
+Both actions are complete.
+The stack is still pending.
+
+00:00:47.600 – 00:00:50.550
+Selected StackCube simulations
+from six core seed groups.
+
+00:00:50.550 – 00:00:54.750
+A second selected DQN case,
+this time with grasp disruption.
+
+00:00:54.750 – 00:00:55.800
+Native success. Held.
+
+00:00:55.800 – 00:01:00.000
+Explore Rescue Lab for synchronized footage
+and detector traces.
+
