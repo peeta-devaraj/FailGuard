@@ -17,6 +17,8 @@ FailGuard studies that question in one small simulated task. A Panda arm picks u
 
 The [two-page paper](paper/paper.pdf) has the method, the intervals and the limits.
 
+Next, we test that explanation by adding the missing moves. [The plan and its pass marks](experiments/missing-moves/README.md) were published before the run.
+
 ## Check the numbers yourself
 
 The recordings are in their own repository, because they take about 290 MB:
