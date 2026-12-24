@@ -1,0 +1,224 @@
+{
+ "cases": 600,
+ "fault_struck": 567,
+ "stacked": {
+  "unprotected": 136,
+  "today": 474,
+  "carry": 534,
+  "pickup": 501,
+  "both": 561,
+  "dummy": 480,
+  "both_late_10": 543,
+  "both_late_20": 501,
+  "today_fair": 461,
+  "both_fair": 543,
+  "today_grip": 453,
+  "both_grip": 536
+ },
+ "clean_stacked": {
+  "unprotected": 91,
+  "today": 91,
+  "both": 98,
+  "dummy": 89,
+  "today_fair": 92,
+  "both_fair": 97,
+  "both_grip": 100,
+  "script": 100
+ },
+ "clean_net_loss": -7,
+ "differences": {
+  "both - today": {
+   "points": 14.5,
+   "low": 9.833333,
+   "high": 19.3375,
+   "gained": 87,
+   "lost": 0,
+   "layouts_gained": 34
+  },
+  "both - dummy": {
+   "points": 13.5,
+   "low": 9.0,
+   "high": 18.333333,
+   "gained": 81,
+   "lost": 0,
+   "layouts_gained": 31
+  },
+  "dummy - today": {
+   "points": 1.0,
+   "low": -1.166667,
+   "high": 3.333333,
+   "gained": 14,
+   "lost": 8,
+   "layouts_gained": 7
+  },
+  "carry - today": {
+   "points": 10.0,
+   "low": 6.0,
+   "high": 14.333333,
+   "gained": 60,
+   "lost": 0,
+   "layouts_gained": 20
+  },
+  "pickup - today": {
+   "points": 4.5,
+   "low": 2.333333,
+   "high": 7.0,
+   "gained": 27,
+   "lost": 0,
+   "layouts_gained": 14
+  },
+  "today - unprotected": {
+   "points": 56.333333,
+   "low": 50.833333,
+   "high": 61.504167,
+   "gained": 340,
+   "lost": 2,
+   "layouts_gained": 88
+  },
+  "both - 0.5 s late": {
+   "points": 3.0,
+   "low": 1.5,
+   "high": 4.666667,
+   "gained": 18,
+   "lost": 0,
+   "layouts_gained": 14
+  },
+  "both - 1 s late": {
+   "points": 10.0,
+   "low": 6.5,
+   "high": 13.833333,
+   "gained": 61,
+   "lost": 1,
+   "layouts_gained": 28
+  },
+  "both - today, fair": {
+   "points": 13.666667,
+   "low": 9.333333,
+   "high": 18.166667,
+   "gained": 82,
+   "lost": 0,
+   "layouts_gained": 35
+  },
+  "both - today, gripper": {
+   "points": 13.833333,
+   "low": 9.5,
+   "high": 18.5,
+   "gained": 84,
+   "lost": 1,
+   "layouts_gained": 35
+  }
+ },
+ "claims": {
+  "missing moves were the limit": true,
+  "carry helps alone": true,
+  "pickup helps alone": true,
+  "little harm": true,
+  "timing now matters": true,
+  "survives fair sensing": true,
+  "survives gripper-only alarm": true
+ },
+ "today_failures": {
+  "cube too close to the target": {
+   "cases": 33,
+   "carry": 0,
+   "pickup": 27,
+   "both": 27,
+   "dummy": 13
+  },
+  "other": {
+   "cases": 27,
+   "carry": 10,
+   "pickup": 0,
+   "both": 10,
+   "dummy": 0
+  },
+  "still holding the cube": {
+   "cases": 66,
+   "carry": 50,
+   "pickup": 0,
+   "both": 50,
+   "dummy": 1
+  }
+ },
+ "failed_by_every_version": 23,
+ "moves_with_both": {
+  "carry": {
+   "started": 75,
+   "finished": 55
+  },
+  "pickup": {
+   "started": 39,
+   "finished": 26
+  }
+ },
+ "alarm_before_fault": {
+  "today": 6,
+  "today_fair": 20,
+  "today_grip": 11
+ },
+ "clean_false_alarms": {
+  "today": 3,
+  "today_fair": 6,
+  "both_grip": 5
+ },
+ "by_layout": {
+  "native": {
+   "unprotected": 76,
+   "today": 248,
+   "both": 276
+  },
+  "shifted": {
+   "unprotected": 60,
+   "today": 226,
+   "both": 285
+  }
+ },
+ "by_fault": {
+  "source_impulse": {
+   "unprotected": 40,
+   "today": 227,
+   "both": 285
+  },
+  "grasp_disruption": {
+   "unprotected": 96,
+   "today": 247,
+   "both": 276
+  }
+ },
+ "after_the_run": {
+  "fault_struck": {
+   "unprotected": 567,
+   "today": 573,
+   "both": 594
+  },
+  "rescued": 87,
+  "rescued_struck_without_recovery": 70,
+  "rescued_new_move_before_fault": 17,
+  "struck_only": {
+   "gain": 70,
+   "cases": 567,
+   "points": 12.345679,
+   "low": 8.591065,
+   "high": 16.396396
+  },
+  "rescued_script_in_control_at_success": 48,
+  "rescued_carry_ran_to_its_end": 45,
+  "rescued_with_pickup": 27,
+  "rescued_with_pickup_policy_in_control": 27,
+  "dummy_pairs": {
+   "same_start": 112,
+   "different_length": 105,
+   "real_steps": 3841,
+   "dummy_steps": 4474
+  },
+  "late_second_alarm_moves": {
+   "all": 44,
+   "at_once": 30
+  },
+  "target_side_effect": {
+   "pickup_rescues": 27,
+   "over_5_mm": 8,
+   "largest_mm": 19.718558
+  }
+ }
+}

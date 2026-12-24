@@ -122,6 +122,11 @@
     <h2 id="limits-title">Evidence and limits</h2>
     <div class="evidence-cards">
       <article class="research">
+        <h3>600 cases</h3>
+        <p>Six planned faults on each of 100 new layouts, run with twelve versions. The fixed rule stacked 474, and two added scripted moves raised that to 561. All seven claims met pass marks published before the run. A script with no learned policy stacked all 100 runs without a fault.</p>
+        <div><p class="lineage lineage-research">Lineage I · Missing moves</p><p class="source">study-600/outcomes.csv</p></div>
+      </article>
+      <article class="research">
         <h3>288 cases</h3>
         <p>Planned faults, each run ten ways from the same moment. The fault struck in 279. The fixed rule stacked 234, and leaving the robot alone stacked 67. No other tested start time, first move or rule stacked any of the 54 it failed.</p>
         <div><p class="lineage lineage-research">Lineage I · Recovery choices</p><p class="source">study-288/outcomes.csv</p></div>
@@ -144,11 +149,11 @@
     </div>
     <ul class="facts">
       <li>Everything here is simulation. No result is claimed for a physical robot.</li>
-      <li>The M9 and 288-case scores apply only to the frozen learned policy and the recovery choices tested with it. They cannot be compared with the later controller’s pairs.</li>
+      <li>The M9, 288-case and 600-case scores apply only to the frozen learned policy and the recovery versions tested with it. They cannot be compared with the later controller’s pairs.</li>
       <li>A recorded case shows one outcome, at one placement. The five saved guarded-regrasp fault recordings cover three distinct cases, because two are frame-identical repeats. An earlier regrasp variant was recorded twice and never triggered.</li>
       <li>The later controller has a fixed target and a screened source region. Admission estimates reach, and a new run can still stop or fail to stack.</li>
     </ul>
-    <p class="links"><a href="/study.html">Both studies at a glance</a><a href="/reference/final_results.html">Full results and intervals</a><a href="/reference/v2_archive.html">Archived follow-up studies</a></p>
+    <p class="links"><a href="/study.html">All three studies at a glance</a><a href="/reference/final_results.html">Full results and intervals</a><a href="/reference/v2_archive.html">Archived follow-up studies</a></p>
   </section>
 
   <section id="reproduction" class="wrap section" aria-labelledby="reproduction-title">
@@ -160,7 +165,12 @@
         <pre tabindex="0"><code>node viewer/server.mjs --serve 8537</code></pre>
       </article>
       <article>
-        <h3>Recount both studies</h3>
+        <h3>Recount the newest study</h3>
+        <p>Rereads all 8,024 recordings of the 600-case study from their raw steps and rebuilds every count, interval and pass mark. It needs Python 3.9 or newer, no simulator and no other packages. It is in the <a href="https://github.com/peeta-devaraj/FailGuard-missing-moves-data">missing-moves data repository</a>.</p>
+        <pre tabindex="0"><code>python recount.py</code></pre>
+      </article>
+      <article>
+        <h3>Recount the two earlier studies</h3>
         <p>Reads all 3,721 raw recordings behind the 288-case and 36-trial studies, checks every file, and rebuilds the counts, intervals and charts. It needs Python 3.9 or newer, no simulator and no other packages. It is in the <a href="https://github.com/peeta-devaraj/FailGuard-recovery-data">recovery data repository</a>.</p>
         <pre tabindex="0"><code>python recount.py</code></pre>
       </article>

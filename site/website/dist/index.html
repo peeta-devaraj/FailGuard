@@ -95,29 +95,32 @@
 
   <section id="study" class="study wrap" aria-labelledby="study-title">
     <div class="study-copy">
-      <h2 id="study-title">A simple rule saved most. No other recovery saved the rest.</h2>
-      <p class="lineage lineage-research">Recovery choices study, a different controller</p>
-      <p>We planned 288 cases in which the cube is knocked away or the gripper is forced open. The fault struck in 279 of them. We ran each case ten ways from the same moment. Other start times, another first move and another rule stacked none of the 54 cases the fixed rule had failed.</p>
-      <p>Recovery already started almost at once, so this points to the robot’s two recovery moves as the limit here. It says little about faults that are noticed late. It is a lead to test, not a settled result.</p>
-      <p class="links"><a href="/decide.html">Make the call yourself</a> <a href="/study.html">See all 288 cases</a></p>
+      <h2 id="study-title">Two new moves rescued most of what a simple rule could not.</h2>
+      <p class="lineage lineage-research">Missing moves study, a different controller</p>
+      <p>The robot’s fixed rule failed 126 of 600 disturbed cases. We gave it two scripted moves: carry a cube it is stuck holding to the target, and pick up a cube lying too close to it. On 100 new starting layouts they rescued 87 of those 126, and lost none the rule had stacked.</p>
+      <p>The pass marks were published before the run, and all seven claims met them. This is one simulated task. A script with no learned policy also stacked all 100 runs without a fault, so the task may not need one.</p>
+      <p class="links"><a href="/study.html#watch">Watch the 126 cases</a> <a href="/study.html">Read the study</a></p>
     </div>
     <div>
       <div class="result wide-result">
         <h3>Left alone <span>no recovery</span></h3>
-        <div class="bar" aria-hidden="true"><i style="--k:67"></i></div>
-        <p class="count num">67 <span>of 288</span></p>
+        <div class="bar" aria-hidden="true"><i style="--k:136"></i></div>
+        <p class="count num">136 <span>of 600</span></p>
       </div>
       <div class="result wide-result">
         <h3>A fixed rule <span>regrasp if it can, otherwise realign</span></h3>
-        <div class="bar" aria-hidden="true"><i style="--k:234"></i></div>
-        <p class="count num">234 <span>of 288</span></p>
+        <div class="bar" aria-hidden="true"><i style="--k:474"></i></div>
+        <p class="count num">474 <span>of 600</span></p>
       </div>
       <div class="result wide-result">
-        <h3>Any of the ten choices <span>the best one picked afterwards, case by case</span></h3>
-        <div class="bar" aria-hidden="true"><i style="--k:236"></i></div>
-        <p class="count num">236 <span>of 288</span></p>
+        <h3>The rule with both new moves <span>carry and place, pick up beside the target</span></h3>
+        <div class="bar" aria-hidden="true"><i style="--k:561"></i></div>
+        <p class="count num">561 <span>of 600</span></p>
       </div>
-      <p class="note">Two cases finished when left alone and failed under the rule, which is why the last bar reaches 236. One simulated task, one learned policy. The counts do not describe the pair above.</p>
+      <p class="note">The new moves added 14.5 points, 95% interval 9.8 to 19.3. The counts do not describe the pair above.</p>
+      <h3 class="before">What led to it: did other timings or first moves help? No.</h3>
+      <p class="note">We planned 288 earlier cases and ran each one ten ways. The fault struck in 279 of them. Leaving the robot alone stacked 67 and the fixed rule 234. Other start times, another first move and another rule stacked none of the 54 cases the rule had failed.</p>
+      <p class="links"><a href="/decide.html">Make the call yourself</a> <a href="/study.html#before">See all 288 cases</a></p>
       <h3 class="before">Before that: did learned recovery beat a simple rule? No.</h3>
       <p class="note">In the frozen M9 study of 36 disturbed trials, a fixed retry stacked 36, the selected DQN 19 and no recovery 16. Paired whole-seed 95% intervals: DQN versus no recovery +8.3 points [0.0, 19.4], DQN versus fixed retry −47.2 points [−55.6, −38.9]. Six seed groups make these intervals coarse.</p>
       <p class="links"><a href="/study.html#earlier">Read the earlier study</a> <a href="/lab.html">Replay its trials in Rescue Lab</a></p>

@@ -17,6 +17,7 @@ const recount=JSON.parse(page('study-288/recount.json')).study_288;
 const {cases,choices,scale}=JSON.parse(page('study-288/cases.json'));
 const stacked=(item,key)=>Boolean(item.choices[choices.indexOf(key)][0]);
 const tally=key=>cases.filter(item=>stacked(item,key)).length;
+const later=JSON.parse(page('study-600/cases.json')),counted=JSON.parse(page('study-600/recount.json'));
 const scenario=id=>JSON.parse(page(`lab/scenarios/${id}.json`)).recordings;
 const pair=JSON.parse(read('native/owner-runs/live-a945169e54dbdb9c/pair.json'));
 const signed=value=>(value<0?'−':'+')+Math.abs(value*100).toFixed(1);
@@ -44,7 +45,10 @@ test('home page: the opening follows pair.json and the study rows follow the man
   has(html,'One matched pair from the later controller, not a benchmark result');
   assert.ok(a.frames[47].source[2]-last.source[2]>.005);
   const bars=[...html.matchAll(/class="result wide-result"[\s\S]*?--k:(\d+)[\s\S]*?class="count num">(\d+) /g)].map(match=>match.slice(1).map(Number));
-  assert.deepEqual(bars,[tally('unprotected'),tally('reference'),cases.length-cases.filter(nothingStacked).length].map(count=>[count,count]));
+  assert.deepEqual(bars,['unprotected','today','both'].map(key=>[counted.stacked[key],counted.stacked[key]]));
+  const gain=counted.differences['both - today'],missed=counted.cases-counted.stacked.today;
+  has(html,`failed ${missed} of ${counted.cases} disturbed cases`,`rescued ${gain.gained} of those ${missed}`,`added ${gain.points.toFixed(1)} points, 95% interval ${gain.low.toFixed(1)} to ${gain.high.toFixed(1)}`,
+    `alone stacked ${tally('unprotected')} and the fixed rule ${tally('reference')}`,`none of the ${cases.length-tally('reference')} cases`);
   has(html,`a fixed retry stacked ${core.fixed_retry.successes}, the selected DQN ${core.dqn_seed_1.successes} and no recovery ${core.no_recovery.successes}`);
   const {study:_,...rest}=study.paired_dqn;
   for(const {difference,ci95} of Object.values(rest))has(html,`${signed(difference)} points [${ci95.map(bound).join(', ')}]`);
@@ -96,6 +100,57 @@ test('288 cases: the study page shows the recounted figures',()=>{
   has(html,`in ${wait.at_once+wait.one_step} of ${moved} cases, and within ${(wait.longest*.05).toFixed(2)} s in all of them`);
   const weak=cases.filter(item=>item.fault==='grip'&&item.strength==='low');
   has(html,`${weak.filter(item=>stacked(item,'unprotected')).length} of those ${weak.length} cases finished when left alone`);
+});
+
+test('600 cases: the replay files, the recount and the outcome table agree',()=>{
+  const [head,...rows]=page('study-600/outcomes.csv').trim().split('\n').map(line=>line.split(','));
+  const arms=head.slice(5);
+  assert.equal(rows.length,counted.cases);
+  assert.deepEqual(Object.fromEntries(arms.map((arm,at)=>[arm,rows.filter(row=>row[5+at]==='stacked').length])),counted.stacked);
+  const table=new Map(rows.map(row=>[row[0],row]));
+  assert.deepEqual(new Set(later.cases.map(item=>item.id)),new Set(rows.filter(row=>row[5+arms.indexOf('today')]!=='stacked').map(row=>row[0])));
+  for(const item of later.cases){
+    for(const [arm,run] of [['today',item.rule],['both',item.both]]){
+      assert.equal(table.get(item.id)[5+arms.indexOf(arm)],run.stacked?'stacked':run.holding?'holding':'not stacked',item.id);
+      if(!run.stacked)assert.equal(run.last,200,item.id);
+    }
+    assert.deepEqual([item.rule.last,item.both.last],item.frames.map(count=>item.shared+count-1),item.id);
+    assert.equal(readFileSync(new URL(`website/dist/study-600/runs/${item.id}.bin`,root)).length,(item.shared+item.frames[0]+item.frames[1])*later.scale.length*2,item.id);
+  }
+});
+
+test('600 cases: the study page shows the recounted figures',()=>{
+  const html=page('study.html'),{stacked:sums,clean_stacked:clean,differences,after_the_run:after}=counted;
+  const show=([points,low,high])=>`${points<0?'−':'+'}${Math.abs(points).toFixed(1)} [${[low,high].map(value=>(value<0?'−':'')+Math.abs(value).toFixed(1)).join(', ')}]`;
+  const same=name=>{const {points,low,high}=differences[name];return show([points,low,high]);};
+  const turned=name=>{const {points,low,high}=differences[name];return show([-points,-high,-low]);};
+  const shown={unprotected:turned('today - unprotected'),today:'the comparison',carry:same('carry - today'),pickup:same('pickup - today'),both:same('both - today'),dummy:same('dummy - today'),
+    both_late_10:turned('both - 0.5 s late'),both_late_20:turned('both - 1 s late'),today_fair:'the comparison',both_fair:same('both - today, fair'),today_grip:'the comparison',both_grip:same('both - today, gripper')};
+  assert.deepEqual(Object.keys(shown),Object.keys(sums));
+  for(const [arm,range] of Object.entries(shown)){
+    const row=html.split(`<tr data-version="${arm}">`)[1].split('</tr>')[0];
+    assert.ok(row.includes(`--k:${sums[arm]}"`),arm);
+    assert.equal(text(row).trim().endsWith(`${sums[arm]} ${range}`),true,arm);
+  }
+  const gain=differences['both - today'],missed=counted.cases-sums.today,rescued=later.cases.filter(item=>item.both.stacked);
+  assert.equal(rescued.length,gain.gained);
+  assert.equal(gain.lost,0);
+  assert.ok(Object.values(counted.claims).length===7&&Object.values(counted.claims).every(Boolean));
+  has(html,`from ${sums.today} to ${sums.both} of ${counted.cases}`,`rescued ${gain.gained} of the ${missed} cases`,`All ${missed} cases the fixed rule failed are here, including the ${missed-gain.gained} that still fail`,
+    `rescued ${differences['carry - today'].gained} cases on its own`,`rescued the other ${differences['pickup - today'].gained}`,
+    `stacked all ${clean.script} runs that had no fault. The policy alone stacked ${clean.unprotected}`,`in control when ${after.rescued_script_in_control_at_success} of the ${after.rescued} rescues`,
+    `${after.rescued_new_move_before_fault} of the ${after.rescued} rescues repaired the policy`,`only the ${after.struck_only.cases} cases where the fault struck without recovery, the gain is ${after.struck_only.points.toFixed(1)} points [${after.struck_only.low.toFixed(1)}, ${after.struck_only.high.toFixed(1)}]`,
+    `In ${after.target_side_effect.over_5_mm} of the ${after.target_side_effect.pickup_rescues} pickup rescues`,`by up to ${Math.round(after.target_side_effect.largest_mm)} mm`,
+    `${counted.failed_by_every_version} cases were stacked by none`,`the fixed rule stacked ${clean.today} and both new moves stacked ${clean.both}`);
+  // The case shown before anyone presses play, and the wording used when a fault struck only in one run.
+  const [first]=later.cases.filter(item=>item.both.stacked&&item.both.moves.some(([name])=>name==='carry')),at=frame=>+(frame/20).toFixed(2)+' s';
+  has(html,`Case ${first.id}. The cube was shoved away at ${at(first.rule.hit)}`,`to the target from ${at(first.both.moves.find(([name])=>name==='carry')[1])}`,`Stacked at ${at(first.both.last)}`);
+  assert.deepEqual([first.rule.stacked,first.rule.holding],[0,1]);
+  const late=later.cases.filter(item=>item.rule.hit===null&&item.both.hit!==null);
+  assert.equal(late.filter(item=>item.both.stacked).length,after.rescued_new_move_before_fault);
+  for(const item of late)assert.ok(['carry','pickup'].includes(item.both.moves[0][0])&&item.both.moves[0][1]<item.both.hit,item.id);
+  has(page('research.html'),`The fixed rule stacked ${sums.today}, and two added scripted moves raised that to ${sums.both}`);
+  has(page('decide.html'),`Watch two new moves rescue ${gain.gained} later cases`);
 });
 
 test('the arm rebuilt from joint angles matches the saved link poses',async()=>{

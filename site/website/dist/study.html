@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="288 disturbed cases, each run ten ways. A simple recovery rule raised completed stacks from 67 to 234, and no other tested timing or first move rescued the rest.">
+  <meta name="description" content="Two added moves raised completed stacks from 474 to 561 of 600 disturbed cases on 100 new layouts. Watch all 126 cases the old rule failed, side by side.">
   <title>Research study · FailGuard</title>
   <link rel="canonical" href="https://failguard-zeta.vercel.app/study.html">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Research study · FailGuard">
-  <meta property="og:description" content="288 disturbed cases, each run ten ways. A simple recovery rule raised completed stacks from 67 to 234, and no other tested timing or first move rescued the rest.">
+  <meta property="og:description" content="Two added moves raised completed stacks from 474 to 561 of 600 disturbed cases on 100 new layouts. Watch all 126 cases the old rule failed, side by side.">
   <meta property="og:url" content="https://failguard-zeta.vercel.app/study.html">
   <meta property="og:image" content="https://failguard-zeta.vercel.app/field/shared-clock/media/film-both-endings.jpg">
   <meta property="og:image:alt" content="Two simulated robot arms after the same fault. One stopped. The other stacked the red cube on the teal one.">
@@ -18,6 +18,8 @@
   <link rel="stylesheet" href="/field/shared-clock/bench.css">
   <link rel="stylesheet" href="/field/shared-clock/pages.css">
   <link rel="stylesheet" href="/field/shared-clock/cases.css">
+  <script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+  <script type="module" src="/field/shared-clock/pairs.mjs"></script>
   <script type="module" src="/field/shared-clock/atlas.mjs"></script>
   <script type="module" src="/field/shared-clock/study-page.mjs"></script>
 </head>
@@ -37,10 +39,117 @@
 </header>
 <main id="main" tabindex="-1">
 <section class="wrap study-head">
-    <h1 class="title">Did other timings or first moves rescue the failures? <strong class="answer">No.</strong></h1>
+    <h1 class="title">Did two new moves rescue the failures? <strong class="answer">Most.</strong></h1>
+    <p class="lead">The study before this one suggested that recovery failed because the robot lacked the right moves. We added two scripted moves, published the pass marks, then ran 100 new starting layouts. Completed stacks rose from 474 to 561 of 600. The new moves rescued 87 of the 126 cases the fixed rule had failed, and lost none it had stacked.</p>
+    <p class="lineage lineage-research">Lineage I · Missing moves study · Simulation only</p>
+    <nav class="on-page" aria-label="On this page"><a href="#watch">Watch the cases</a><a href="#versions">All twelve versions</a><a href="#new-limits">What it does not show</a><a href="#before">The 288-case study</a><a href="#earlier">The first study</a></nav>
+  </section>
+
+  <section class="dark band pairs" id="watch" aria-labelledby="watch-title">
+    <div class="wrap pairs-head">
+      <div>
+        <h2 id="watch-title">Same start, two more moves</h2>
+        <p class="note">All 126 cases the fixed rule failed are here, including the 39 that still fail. Each pair starts from the same layout with the same planned fault. The arms are redrawn from recorded joint angles.</p>
+      </div>
+      <div class="pairs-pick" id="pairs-pick" hidden>
+        <label for="pairs-case">Recorded case<select id="pairs-case"></select></label>
+        <button class="btn" type="button" id="pairs-next">Next case</button>
+      </div>
+    </div>
+    <div class="pairs-names">
+      <div><h3>Fixed rule</h3><p id="pairs-rule">Still holding the cube at the 10&nbsp;s limit</p></div>
+      <div><h3>Both new moves</h3><p class="yes" id="pairs-both">Stacked at 6.2 s</p></div>
+    </div>
+    <div class="pairs-stage" id="pairs-stage">
+      <picture><source media="(max-width: 760px)" srcset="/field/shared-clock/media/missing-moves-pair-narrow.jpg"><img src="/field/shared-clock/media/missing-moves-pair.jpg" width="1600" height="640" loading="lazy" alt="The last recorded frames of case 3301003-shove-low. On the left, the arm under the fixed rule still holds the red cube away from the teal one. On the right, with the new moves, the red cube stands on the teal cube."></picture>
+      <canvas id="pairs-canvas" aria-hidden="true" hidden></canvas>
+      <button class="film-cover" id="pairs-start" type="button" hidden><span>Play both recordings</span></button>
+    </div>
+    <div class="pairs-clock" id="pairs-clock" hidden>
+      <div class="pairs-strips" aria-hidden="true"><div class="call-strip" id="pairs-strip-rule"></div><div class="call-strip" id="pairs-strip-both"></div></div>
+      <label class="sr" for="pairs-frame">Recorded time</label>
+      <input id="pairs-frame" type="range" min="0" max="200" value="0" step="1">
+      <p class="call-times num" aria-hidden="true"><span>0 s</span><span id="pairs-now"></span><span>10 s limit</span></p>
+    </div>
+    <div class="wrap pairs-foot" id="pairs-foot">
+      <button class="btn" id="pairs-zoom" type="button" aria-pressed="false" hidden>Close-up</button>
+      <p id="pairs-story" aria-live="polite">Case 3301003-shove-low. The cube was shoved away at 1.35 s, and both arms picked it up again. Under the fixed rule the arm then stalled while holding it. With the new moves, it carried the cube to the target from 4.95 s.</p>
+      <p class="key" id="pairs-key" hidden><span><i class="hit"></i>Fault</span><span><i class="move"></i>Earlier move</span><span><i class="move new"></i>New move</span><span><i class="done"></i>Stacked</span></p>
+      <p class="note" id="pairs-missing">Playing the recordings needs JavaScript. <a href="/study-600/outcomes.csv">All 7,200 outcomes are in this table</a>.</p>
+    </div>
+  </section>
+
+  <section class="wrap section" aria-labelledby="moves-title">
+    <h2 id="moves-title">The two new moves</h2>
+    <div class="two-moves">
+      <div><h3>Carry and place</h3><p>For a robot that is stuck while holding the cube. It carries the cube to the target, lowers it and lets go. It rescued 60 cases on its own.</p></div>
+      <div><h3>Pick up beside the target</h3><p>For a cube lying so close to the target that the rule refuses to pick it up. If the open gripper does not fit, it first pushes the cube away. It rescued the other 27.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="versions" aria-labelledby="versions-title">
+    <h2 id="versions-title">Twelve versions, the same 600 cases</h2>
+    <p class="note">Each of 100 new layouts gets six planned faults: the cube is shoved, or the gripper is forced open, at three strengths. The dummy moves start under the same rules as the new ones but do nothing useful, so they test whether pausing alone helps.</p>
+    <table class="choice-table version-table" style="--of:600">
+      <caption class="sr">Completed stacks for each version, out of 600 cases</caption>
+      <thead><tr><th scope="col">Version</th><th scope="col"><span class="sr">Bar</span></th><th scope="col">Stacked, of 600</th><th scope="col">Difference in points, 95% interval</th></tr></thead>
+      <tbody>
+        <tr class="group"><th scope="rowgroup" colspan="4">Exact sensing, against the fixed rule</th></tr>
+        <tr data-version="unprotected"><th scope="row">No recovery</th><td class="bar"><div><i style="--k:136"></i></div></td><td>136</td><td>−56.3 [−61.5, −50.8]</td></tr>
+        <tr data-version="today"><th scope="row">Fixed rule</th><td class="bar"><div><i style="--k:474"></i></div></td><td>474</td><td>the comparison</td></tr>
+        <tr data-version="carry"><th scope="row">Rule + carry and place</th><td class="bar"><div><i style="--k:534"></i></div></td><td>534</td><td>+10.0 [6.0, 14.3]</td></tr>
+        <tr data-version="pickup"><th scope="row">Rule + pick up beside target</th><td class="bar"><div><i style="--k:501"></i></div></td><td>501</td><td>+4.5 [2.3, 7.0]</td></tr>
+        <tr data-version="both"><th scope="row">Rule + both new moves</th><td class="bar"><div><i style="--k:561"></i></div></td><td>561</td><td>+14.5 [9.8, 19.3]</td></tr>
+        <tr data-version="dummy"><th scope="row">Rule + two dummy moves</th><td class="bar"><div><i style="--k:480"></i></div></td><td>480</td><td>+1.0 [−1.2, 3.3]</td></tr>
+      </tbody>
+      <tbody>
+        <tr class="group"><th scope="rowgroup" colspan="4">Starting late, against both new moves on time</th></tr>
+        <tr data-version="both_late_10"><th scope="row">Both new moves, 0.5 s late</th><td class="bar"><div><i style="--k:543"></i></div></td><td>543</td><td>−3.0 [−4.7, −1.5]</td></tr>
+        <tr data-version="both_late_20"><th scope="row">Both new moves, 1 s late</th><td class="bar"><div><i style="--k:501"></i></div></td><td>501</td><td>−10.0 [−13.8, −6.5]</td></tr>
+      </tbody>
+      <tbody>
+        <tr class="group"><th scope="rowgroup" colspan="4">Imperfect sensing</th></tr>
+        <tr data-version="today_fair"><th scope="row">Fixed rule, imperfect sensing</th><td class="bar"><div><i style="--k:461"></i></div></td><td>461</td><td>the comparison</td></tr>
+        <tr data-version="both_fair"><th scope="row">Both new moves, imperfect sensing</th><td class="bar"><div><i style="--k:543"></i></div></td><td>543</td><td>+13.7 [9.3, 18.2]</td></tr>
+      </tbody>
+      <tbody>
+        <tr class="group"><th scope="rowgroup" colspan="4">Gripper-only alarm</th></tr>
+        <tr data-version="today_grip"><th scope="row">Fixed rule, gripper-only alarm</th><td class="bar"><div><i style="--k:453"></i></div></td><td>453</td><td>the comparison</td></tr>
+        <tr data-version="both_grip"><th scope="row">Both new moves, gripper-only alarm</th><td class="bar"><div><i style="--k:536"></i></div></td><td>536</td><td>+13.8 [9.5, 18.5]</td></tr>
+      </tbody>
+    </table>
+    <details class="study-about">
+      <summary>About these versions and intervals</summary>
+      <p class="note">With exact sensing, recovery sees the true cube positions. Imperfect sensing adds 5 mm of jitter, a steady 5 mm error and a 0.25 s delay to them. The gripper-only alarm uses no cube position: it fires when the hand is told to close and its fingers are nearer together than a cube is wide. The policy itself always sees exact positions. The intervals resample whole starting layouts, 100 in all, because the six cases on one layout are related. They are not adjusted for making several comparisons.</p>
+    </details>
+    <p class="links"><a href="https://github.com/peeta-devaraj/FailGuard/blob/main/experiments/missing-moves/paper.pdf">Read the paper</a><a href="https://github.com/peeta-devaraj/FailGuard/pull/4">See the plan, published before the run</a><a href="https://github.com/peeta-devaraj/FailGuard-missing-moves-data">Recount the recordings</a><a href="/study-600/outcomes.csv" download>Download every outcome</a></p>
+  </section>
+
+  <section class="dark band limits-band" id="new-limits" aria-labelledby="new-limits-title">
+    <div class="wrap">
+      <div>
+        <h2 id="new-limits-title">What this shows, and what it does not</h2>
+        <p>All seven claims met the pass marks set before the run. This is good evidence that a lack of suitable moves limited recovery in this task. It does not show that it was the only limit.</p>
+      </div>
+      <ul class="facts">
+        <li>The task may not need a learned policy. A script without one stacked all 100 runs that had no fault. The policy alone stacked 91.</li>
+        <li>The carry script, not the policy, was in control when 48 of the 87 rescues succeeded.</li>
+        <li>17 of the 87 rescues repaired the policy, not damage from the fault. The policy got stuck first, and the fault struck only after the new move had started. Counting only the 567 cases where the fault struck without recovery, the gain is 12.3 points [8.6, 16.4]. We worked out these counts after the run.</li>
+        <li>With exact sensing, the simulator tells recovery when the fault has fully struck. A real robot could not know this. The imperfect-sensing and gripper-only versions get no such help, so they are the better guide.</li>
+        <li>In 8 of the 27 pickup rescues, the target cube ended more than 5 mm from where it began, by up to 20 mm. The simulator still counts these as stacked.</li>
+        <li>23 cases were stacked by none of the twelve versions.</li>
+        <li>On 100 runs with no fault, the fixed rule stacked 91 and both new moves stacked 98, so we saw no harm there.</li>
+        <li>After the run, an outside check by an AI tool led us to narrow some wording. No count, interval or pass mark changed.</li>
+        <li>This is one simulated task with one learned policy. It makes no claim about a physical robot.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="earlier wrap" id="before">
+    <h2 class="title">The study before: did other timings or first moves rescue the failures? <strong class="answer">No.</strong></h2>
     <p class="lead">A simple recovery rule raised completed stacks from 67 to 234 of 288. We then replayed every case with other start times, another first move and another rule. None of them stacked any of the 54 cases the rule had failed. The rule already started almost at once, so the start times mostly test waiting longer.</p>
     <p class="lineage lineage-research">Lineage I · Recovery choices study · Simulation only</p>
-  </section>
+  </div>
 
   <section class="wrap section" aria-labelledby="ten">
     <h2 id="ten">Ten choices, the same 288 cases</h2>
@@ -86,8 +195,8 @@
   <section class="dark band limits-band" aria-labelledby="meaning">
     <div class="wrap">
       <div>
-        <h2 id="meaning">What this suggests, and what it does not</h2>
-        <p>With recovery starting this fast, the robot’s two moves look like the limit here, more than a later start or the choice between them. The study says little about faults that are noticed late or missed. That is a lead to test next, not a settled result.</p>
+        <h2 id="meaning">What the 288 cases suggest, and what they do not</h2>
+        <p>With recovery starting this fast, the robot’s two moves look like the limit here, more than a later start or the choice between them. The study says little about faults that are noticed late or missed. That was a lead to test, and <a href="#watch">the newer study</a> tested it.</p>
       </div>
       <ul class="facts">
         <li>In 28 of the 54 failures, the robot ended the run still holding the cube. It had no recovery move for carrying the cube to the target. Six of these are cases where the fault never happened.</li>
@@ -105,7 +214,7 @@
   </section>
 
   <div class="earlier wrap" id="earlier">
-    <h2 class="title">Earlier study: did learned recovery beat a simple rule? <strong class="answer">No.</strong></h2>
+    <h2 class="title">The first study: did learned recovery beat a simple rule? <strong class="answer">No.</strong></h2>
     <p class="lead">Across 36 matched disturbed trials in six seed groups, a fixed retry completed every stack. The selected DQN completed 19, three more than no recovery at all.</p>
     <p class="lineage lineage-research">Lineage I · Frozen M9 benchmark · Simulation only</p>
   </div>
@@ -194,7 +303,7 @@
   <section class="dark band limits-band" aria-labelledby="limits">
     <div class="wrap">
       <div>
-        <h2 id="limits">What the earlier study does not show</h2>
+        <h2 id="limits">What the first study does not show</h2>
         <p>These are bounded findings in simulation. Read them with these limits.</p>
       </div>
       <ul class="facts">
@@ -208,7 +317,7 @@
   </section>
 </main>
 <footer class="site-footer">
-  <p>The 288-case counts are recounted from the raw recordings, <a href="/study-288/outcomes.csv">outcomes.csv</a>. The 36-trial counts come from the frozen M9 export, <a href="/lab/manifest.json">manifest.json</a>.</p>
+  <p>The 600-case and 288-case counts are recounted from the raw recordings. Every outcome is in a table: <a href="/study-600/outcomes.csv">600 cases</a>, <a href="/study-288/outcomes.csv">288 cases</a>. The 36-trial counts come from the frozen M9 export, <a href="/lab/manifest.json">manifest.json</a>.</p>
   <nav aria-label="Project links">
     <a href="/research.html">Methods</a>
     <a href="/lab.html">Rescue Lab</a>

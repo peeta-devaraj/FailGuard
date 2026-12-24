@@ -49,10 +49,56 @@
 .choice-table thead th { border: 0; color: var(--soft); font-size: 16px; }
 .choice-table tbody th { width: 25%; font-size: 18px; font-weight: 600; }
 .choice-table .bar { width: 42%; }
-.choice-table .bar i { display: block; width: calc(var(--k) * 100% / 288); height: 20px; border-radius: 0 4px 4px 0; background: var(--teal); }
+.choice-table .bar i { display: block; width: calc(var(--k) * 100% / var(--of, 288)); height: 20px; border-radius: 0 4px 4px 0; background: var(--teal); }
 .choice-table .bar div { background: linear-gradient(var(--rule), var(--rule)) no-repeat 0 50% / 100% 1px; }
 .choice-table td:nth-child(3) { font-size: 22px; font-weight: 700; white-space: nowrap; }
 .choice-table td:last-child { padding-right: 0; white-space: nowrap; }
+.version-table tbody + tbody .group th { padding-top: 26px; }
+.version-table .group th { border: 0; color: var(--soft); font-size: 16px; font-weight: 400; }
+.version-table .group + tr > * { border-color: var(--joint); }
+.two-moves { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 72px; margin-top: 24px; }
+.two-moves h3 { font-size: 24px; line-height: 1.2; }
+.two-moves p { max-width: 56ch; margin-top: 6px; }
+
+/* Before and after: the fixed rule on the left, the same start with both new moves on the right. */
+.study-head .on-page { grid-column: 1 / -1; margin-top: 0; }
+.study-head + .pairs { margin-top: 30px; }
+.pairs { padding-block: clamp(40px, 4vw, 60px) 40px; }
+.pairs-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 18px 48px; }
+.pairs-head > div:first-child { flex: 1 1 480px; }
+.pairs-pick { display: flex; flex-wrap: wrap; align-items: end; gap: 10px; }
+.pairs-pick label { display: grid; gap: 4px; min-width: 0; color: var(--on-dark-soft); font-size: 16px; }
+.pairs-pick select { width: 390px; max-width: 100%; min-height: 44px; padding: 0 12px; border: 1.5px solid #7f8c91; border-radius: 6px; background: var(--shadow-2); color: var(--on-dark); font: 600 16px var(--sans); }
+.pairs-names { display: grid; grid-template-columns: 1fr 1fr; margin-top: 28px; }
+.pairs-names > div { padding: 0 var(--gutter) 12px; }
+.pairs-names h3 { font-size: 22px; line-height: 1.25; }
+.pairs-names p { color: var(--on-dark-soft); }
+.pairs-names .yes { color: var(--teal-on-dark); font-weight: 600; }
+.pairs-stage { position: relative; height: clamp(300px, 40vw, 100svh - 250px); overflow: hidden; background: var(--sky); }
+.pairs-stage img, .pairs-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pairs-stage::after { content: ""; position: absolute; inset: 0 auto 0 50%; width: 3px; margin-left: -1.5px; background: var(--shadow); }
+.pairs-stage .film-cover { z-index: 1; }
+.pairs-stage .film-cover:disabled { cursor: progress; }
+.pairs-stage .film-cover:disabled::before, .pairs-stage .film-cover:disabled::after { display: none; }
+.pairs-stage .film-cover span { grid-area: 1 / 1; }
+.pairs-stage .film-cover:not(:disabled) span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.pairs-clock { position: relative; overflow-x: clip; }
+.pairs-strips { display: grid; gap: 3px; padding-top: 3px; }
+.call-strip .new { background: var(--enamel); }
+/* A label that does not fit is left out. The line of text under the clock names the move. */
+.pairs-strips .move { container-type: inline-size; }
+@container (max-width: 62px) { .pairs-strips .move span { display: none; } }
+#pairs-frame { position: absolute; z-index: 2; inset: 0 -8px auto; width: calc(100% + 16px); height: 74px; margin: 0; opacity: 0; cursor: ew-resize; }
+.pairs-clock:has(:focus-visible) .pairs-strips { outline: 3px solid var(--on-dark); outline-offset: -3px; }
+.pairs-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; margin-top: 16px; }
+.pairs-foot > .btn { min-width: 124px; margin-right: -16px; }
+#pairs-story { flex: 1 1 420px; max-width: 86ch; }
+.pairs-foot .key { color: var(--on-dark-soft); }
+.pairs-foot .key .hit { background: var(--red-mark); }
+.pairs-foot .key .move { background: var(--lane-b); }
+.pairs-foot .key .new { background: var(--enamel); }
+.pairs-foot .key .done { background: var(--teal-on-dark); }
+.pairs-foot .note { flex-basis: 100%; }
 .atlas-pick { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 40px; margin-top: 26px; }
 .atlas-pick label { display: grid; gap: 4px; color: var(--soft); font-size: 16px; }
 .atlas-pick select { min-height: 44px; padding: 0 12px; border: 1.5px solid #7f8c91; border-radius: 6px; background: #fff; color: var(--joint); font: 600 17px var(--sans); }
@@ -107,10 +153,21 @@
   .choice-table td:nth-child(3) { grid-row: 1; grid-column: 2; }
   .choice-table td:last-child { grid-row: 3; grid-column: 1 / -1; white-space: normal; font-size: 16px; }
   .choice-table tbody .bar { grid-column: 1 / -1; width: 100%; }
+  .version-table tbody .group { display: block; padding-block: 0; border: 0; }
+  .version-table tbody + tbody .group { padding-top: 26px; }
+  .version-table tbody + tbody .group th { padding: 0; }
+  .two-moves { grid-template-columns: minmax(0, 1fr); }
+  .pairs-pick, .pairs-pick label { width: 100%; }
+  .pairs-pick label { flex: 1 1 100%; }
+  .pairs-pick select { width: 100%; }
+  .pairs-names > div { padding-right: 8px; }
+  .pairs-names h3 { font-size: 18px; }
+  .pairs-names p { font-size: 15px; line-height: 1.35; }
+  .pairs-stage { height: 62vw; }
   .atlas-starts { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
   .atlas-case ul { columns: 1; }
 }
 @media (forced-colors: active) {
-  .call-strip, .cell, .atlas-key i, .choice-table .bar i { forced-color-adjust: none; }
+  .call-strip, .cell, .atlas-key i, .pairs-foot .key i, .choice-table .bar i { forced-color-adjust: none; }
   .atlas .cell:not(.on), .atlas-key i:not(.on) { background-color: #fff; }
 }

@@ -1,0 +1,601 @@
+case,start,layout,fault,strength,unprotected,today,carry,pickup,both,dummy,both_late_10,both_late_20,today_fair,both_fair,today_grip,both_grip
+3301000-grip-low,3301000,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301000-grip-medium,3301000,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301000-grip-high,3301000,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,not stacked,not stacked
+3301000-shove-low,3301000,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301000-shove-medium,3301000,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301000-shove-high,3301000,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301001-grip-low,3301001,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301001-grip-medium,3301001,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,not stacked,not stacked
+3301001-grip-high,3301001,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301001-shove-low,3301001,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301001-shove-medium,3301001,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301001-shove-high,3301001,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301002-grip-low,3301002,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301002-grip-medium,3301002,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301002-grip-high,3301002,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301002-shove-low,3301002,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,holding,holding,holding
+3301002-shove-medium,3301002,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,holding,stacked,holding,holding,holding,holding,holding
+3301002-shove-high,3301002,native,shove,high,not stacked,holding,holding,holding,holding,holding,not stacked,not stacked,holding,holding,not stacked,not stacked
+3301003-grip-low,3301003,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301003-grip-medium,3301003,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,holding,holding,not stacked,not stacked,not stacked,not stacked
+3301003-grip-high,3301003,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,holding,holding,holding,holding,stacked,stacked
+3301003-shove-low,3301003,native,shove,low,not stacked,holding,stacked,holding,stacked,stacked,not stacked,holding,stacked,stacked,stacked,stacked
+3301003-shove-medium,3301003,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301003-shove-high,3301003,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301004-grip-low,3301004,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301004-grip-medium,3301004,native,grip,medium,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked
+3301004-grip-high,3301004,native,grip,high,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked
+3301004-shove-low,3301004,native,shove,low,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,stacked,not stacked,stacked,not stacked,not stacked
+3301004-shove-medium,3301004,native,shove,medium,not stacked,not stacked,not stacked,stacked,stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked
+3301004-shove-high,3301004,native,shove,high,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,stacked,not stacked,not stacked
+3301005-grip-low,3301005,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301005-grip-medium,3301005,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301005-grip-high,3301005,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301005-shove-low,3301005,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301005-shove-medium,3301005,native,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301005-shove-high,3301005,native,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301006-grip-low,3301006,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301006-grip-medium,3301006,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301006-grip-high,3301006,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301006-shove-low,3301006,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301006-shove-medium,3301006,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301006-shove-high,3301006,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301007-grip-low,3301007,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301007-grip-medium,3301007,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301007-grip-high,3301007,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301007-shove-low,3301007,native,shove,low,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301007-shove-medium,3301007,native,shove,medium,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301007-shove-high,3301007,native,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301008-grip-low,3301008,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301008-grip-medium,3301008,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301008-grip-high,3301008,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301008-shove-low,3301008,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301008-shove-medium,3301008,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301008-shove-high,3301008,native,shove,high,not stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked,holding,stacked
+3301009-grip-low,3301009,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301009-grip-medium,3301009,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301009-grip-high,3301009,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301009-shove-low,3301009,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301009-shove-medium,3301009,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301009-shove-high,3301009,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301010-grip-low,3301010,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301010-grip-medium,3301010,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,stacked,stacked,stacked
+3301010-grip-high,3301010,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,stacked,stacked,stacked
+3301010-shove-low,3301010,native,shove,low,not stacked,not stacked,stacked,not stacked,stacked,not stacked,stacked,not stacked,not stacked,stacked,not stacked,stacked
+3301010-shove-medium,3301010,native,shove,medium,not stacked,not stacked,stacked,not stacked,stacked,holding,stacked,holding,not stacked,stacked,not stacked,stacked
+3301010-shove-high,3301010,native,shove,high,not stacked,holding,holding,holding,holding,holding,not stacked,holding,holding,holding,holding,stacked
+3301011-grip-low,3301011,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301011-grip-medium,3301011,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,holding,stacked,stacked
+3301011-grip-high,3301011,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301011-shove-low,3301011,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301011-shove-medium,3301011,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301011-shove-high,3301011,native,shove,high,not stacked,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,not stacked
+3301012-grip-low,3301012,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301012-grip-medium,3301012,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301012-grip-high,3301012,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301012-shove-low,3301012,native,shove,low,not stacked,not stacked,not stacked,stacked,stacked,not stacked,stacked,not stacked,not stacked,not stacked,not stacked,not stacked
+3301012-shove-medium,3301012,native,shove,medium,not stacked,not stacked,not stacked,stacked,stacked,not stacked,stacked,stacked,not stacked,not stacked,not stacked,stacked
+3301012-shove-high,3301012,native,shove,high,not stacked,not stacked,not stacked,stacked,stacked,not stacked,stacked,stacked,holding,holding,not stacked,not stacked
+3301013-grip-low,3301013,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301013-grip-medium,3301013,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301013-grip-high,3301013,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301013-shove-low,3301013,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301013-shove-medium,3301013,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301013-shove-high,3301013,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301014-grip-low,3301014,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301014-grip-medium,3301014,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301014-grip-high,3301014,native,grip,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301014-shove-low,3301014,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301014-shove-medium,3301014,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301014-shove-high,3301014,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301015-grip-low,3301015,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301015-grip-medium,3301015,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301015-grip-high,3301015,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301015-shove-low,3301015,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301015-shove-medium,3301015,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301015-shove-high,3301015,native,shove,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301016-grip-low,3301016,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301016-grip-medium,3301016,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301016-grip-high,3301016,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301016-shove-low,3301016,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301016-shove-medium,3301016,native,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301016-shove-high,3301016,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301017-grip-low,3301017,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301017-grip-medium,3301017,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301017-grip-high,3301017,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301017-shove-low,3301017,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301017-shove-medium,3301017,native,shove,medium,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301017-shove-high,3301017,native,shove,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301018-grip-low,3301018,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301018-grip-medium,3301018,native,grip,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301018-grip-high,3301018,native,grip,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301018-shove-low,3301018,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301018-shove-medium,3301018,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301018-shove-high,3301018,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301019-grip-low,3301019,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301019-grip-medium,3301019,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301019-grip-high,3301019,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301019-shove-low,3301019,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301019-shove-medium,3301019,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301019-shove-high,3301019,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301020-grip-low,3301020,native,grip,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301020-grip-medium,3301020,native,grip,medium,not stacked,holding,holding,holding,holding,holding,holding,holding,holding,holding,stacked,stacked
+3301020-grip-high,3301020,native,grip,high,not stacked,holding,holding,holding,holding,holding,holding,holding,holding,holding,not stacked,not stacked
+3301020-shove-low,3301020,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301020-shove-medium,3301020,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,stacked,stacked,not stacked,not stacked
+3301020-shove-high,3301020,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,stacked,stacked,not stacked,not stacked
+3301021-grip-low,3301021,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301021-grip-medium,3301021,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301021-grip-high,3301021,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301021-shove-low,3301021,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked
+3301021-shove-medium,3301021,native,shove,medium,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,not stacked,not stacked
+3301021-shove-high,3301021,native,shove,high,not stacked,not stacked,not stacked,stacked,stacked,not stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301022-grip-low,3301022,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301022-grip-medium,3301022,native,grip,medium,not stacked,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301022-grip-high,3301022,native,grip,high,not stacked,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301022-shove-low,3301022,native,shove,low,not stacked,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301022-shove-medium,3301022,native,shove,medium,not stacked,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked
+3301022-shove-high,3301022,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,stacked,stacked,not stacked,not stacked
+3301023-grip-low,3301023,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301023-grip-medium,3301023,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301023-grip-high,3301023,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301023-shove-low,3301023,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301023-shove-medium,3301023,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301023-shove-high,3301023,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301024-grip-low,3301024,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301024-grip-medium,3301024,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301024-grip-high,3301024,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301024-shove-low,3301024,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301024-shove-medium,3301024,native,shove,medium,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301024-shove-high,3301024,native,shove,high,stacked,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301025-grip-low,3301025,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301025-grip-medium,3301025,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301025-grip-high,3301025,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301025-shove-low,3301025,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301025-shove-medium,3301025,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301025-shove-high,3301025,native,shove,high,not stacked,not stacked,not stacked,stacked,stacked,not stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301026-grip-low,3301026,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301026-grip-medium,3301026,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301026-grip-high,3301026,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301026-shove-low,3301026,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301026-shove-medium,3301026,native,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301026-shove-high,3301026,native,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301027-grip-low,3301027,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301027-grip-medium,3301027,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301027-grip-high,3301027,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301027-shove-low,3301027,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301027-shove-medium,3301027,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301027-shove-high,3301027,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301028-grip-low,3301028,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301028-grip-medium,3301028,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301028-grip-high,3301028,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301028-shove-low,3301028,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301028-shove-medium,3301028,native,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301028-shove-high,3301028,native,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301029-grip-low,3301029,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301029-grip-medium,3301029,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301029-grip-high,3301029,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301029-shove-low,3301029,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301029-shove-medium,3301029,native,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301029-shove-high,3301029,native,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301030-grip-low,3301030,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301030-grip-medium,3301030,native,grip,medium,not stacked,not stacked,not stacked,stacked,stacked,not stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301030-grip-high,3301030,native,grip,high,not stacked,not stacked,not stacked,stacked,stacked,not stacked,stacked,stacked,stacked,stacked,not stacked,stacked
+3301030-shove-low,3301030,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301030-shove-medium,3301030,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301030-shove-high,3301030,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301031-grip-low,3301031,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301031-grip-medium,3301031,native,grip,medium,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,stacked,not stacked,stacked
+3301031-grip-high,3301031,native,grip,high,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked
+3301031-shove-low,3301031,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301031-shove-medium,3301031,native,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301031-shove-high,3301031,native,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301032-grip-low,3301032,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301032-grip-medium,3301032,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301032-grip-high,3301032,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301032-shove-low,3301032,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301032-shove-medium,3301032,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301032-shove-high,3301032,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,stacked,stacked,not stacked,not stacked
+3301033-grip-low,3301033,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301033-grip-medium,3301033,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301033-grip-high,3301033,native,grip,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301033-shove-low,3301033,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301033-shove-medium,3301033,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301033-shove-high,3301033,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,stacked,stacked,not stacked,not stacked
+3301034-grip-low,3301034,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301034-grip-medium,3301034,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301034-grip-high,3301034,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301034-shove-low,3301034,native,shove,low,not stacked,holding,holding,holding,holding,holding,holding,holding,stacked,stacked,stacked,stacked
+3301034-shove-medium,3301034,native,shove,medium,not stacked,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding
+3301034-shove-high,3301034,native,shove,high,not stacked,holding,holding,holding,holding,holding,holding,holding,stacked,stacked,stacked,stacked
+3301035-grip-low,3301035,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301035-grip-medium,3301035,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301035-grip-high,3301035,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301035-shove-low,3301035,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301035-shove-medium,3301035,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301035-shove-high,3301035,native,shove,high,not stacked,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301036-grip-low,3301036,native,grip,low,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,stacked,stacked
+3301036-grip-medium,3301036,native,grip,medium,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,holding,holding,holding,holding
+3301036-grip-high,3301036,native,grip,high,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,holding,holding
+3301036-shove-low,3301036,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,stacked,stacked,not stacked,not stacked
+3301036-shove-medium,3301036,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,stacked,stacked,not stacked,not stacked
+3301036-shove-high,3301036,native,shove,high,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,holding,holding,not stacked,not stacked
+3301037-grip-low,3301037,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301037-grip-medium,3301037,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301037-grip-high,3301037,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301037-shove-low,3301037,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301037-shove-medium,3301037,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301037-shove-high,3301037,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301038-grip-low,3301038,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301038-grip-medium,3301038,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301038-grip-high,3301038,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301038-shove-low,3301038,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301038-shove-medium,3301038,native,shove,medium,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301038-shove-high,3301038,native,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301039-grip-low,3301039,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301039-grip-medium,3301039,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301039-grip-high,3301039,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,not stacked,not stacked
+3301039-shove-low,3301039,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301039-shove-medium,3301039,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301039-shove-high,3301039,native,shove,high,holding,not stacked,not stacked,not stacked,not stacked,not stacked,holding,not stacked,not stacked,not stacked,not stacked,not stacked
+3301040-grip-low,3301040,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301040-grip-medium,3301040,native,grip,medium,not stacked,not stacked,not stacked,stacked,stacked,holding,stacked,stacked,holding,holding,holding,holding
+3301040-grip-high,3301040,native,grip,high,not stacked,not stacked,not stacked,stacked,stacked,holding,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301040-shove-low,3301040,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301040-shove-medium,3301040,native,shove,medium,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301040-shove-high,3301040,native,shove,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301041-grip-low,3301041,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301041-grip-medium,3301041,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301041-grip-high,3301041,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301041-shove-low,3301041,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301041-shove-medium,3301041,native,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301041-shove-high,3301041,native,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301042-grip-low,3301042,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301042-grip-medium,3301042,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,not stacked,not stacked
+3301042-grip-high,3301042,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301042-shove-low,3301042,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301042-shove-medium,3301042,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301042-shove-high,3301042,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301043-grip-low,3301043,native,grip,low,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,stacked,stacked
+3301043-grip-medium,3301043,native,grip,medium,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,holding,holding
+3301043-grip-high,3301043,native,grip,high,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked
+3301043-shove-low,3301043,native,shove,low,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked
+3301043-shove-medium,3301043,native,shove,medium,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked
+3301043-shove-high,3301043,native,shove,high,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked
+3301044-grip-low,3301044,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301044-grip-medium,3301044,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301044-grip-high,3301044,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,holding,holding,not stacked,not stacked
+3301044-shove-low,3301044,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301044-shove-medium,3301044,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301044-shove-high,3301044,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301045-grip-low,3301045,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301045-grip-medium,3301045,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301045-grip-high,3301045,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301045-shove-low,3301045,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301045-shove-medium,3301045,native,shove,medium,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301045-shove-high,3301045,native,shove,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301046-grip-low,3301046,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301046-grip-medium,3301046,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301046-grip-high,3301046,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301046-shove-low,3301046,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301046-shove-medium,3301046,native,shove,medium,not stacked,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,not stacked,stacked
+3301046-shove-high,3301046,native,shove,high,holding,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301047-grip-low,3301047,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301047-grip-medium,3301047,native,grip,medium,not stacked,not stacked,not stacked,stacked,stacked,not stacked,stacked,stacked,not stacked,not stacked,not stacked,not stacked
+3301047-grip-high,3301047,native,grip,high,not stacked,not stacked,not stacked,stacked,stacked,not stacked,stacked,stacked,not stacked,stacked,not stacked,not stacked
+3301047-shove-low,3301047,native,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301047-shove-medium,3301047,native,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301047-shove-high,3301047,native,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301048-grip-low,3301048,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301048-grip-medium,3301048,native,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301048-grip-high,3301048,native,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301048-shove-low,3301048,native,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301048-shove-medium,3301048,native,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301048-shove-high,3301048,native,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301049-grip-low,3301049,native,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301049-grip-medium,3301049,native,grip,medium,not stacked,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301049-grip-high,3301049,native,grip,high,not stacked,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301049-shove-low,3301049,native,shove,low,holding,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301049-shove-medium,3301049,native,shove,medium,stacked,not stacked,not stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301049-shove-high,3301049,native,shove,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301050-grip-low,3301050,shifted,grip,low,holding,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301050-grip-medium,3301050,shifted,grip,medium,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding
+3301050-grip-high,3301050,shifted,grip,high,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding
+3301050-shove-low,3301050,shifted,shove,low,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301050-shove-medium,3301050,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301050-shove-high,3301050,shifted,shove,high,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301051-grip-low,3301051,shifted,grip,low,not stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301051-grip-medium,3301051,shifted,grip,medium,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked
+3301051-grip-high,3301051,shifted,grip,high,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,holding,holding,not stacked,not stacked,stacked,stacked
+3301051-shove-low,3301051,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301051-shove-medium,3301051,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301051-shove-high,3301051,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301052-grip-low,3301052,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301052-grip-medium,3301052,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301052-grip-high,3301052,shifted,grip,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301052-shove-low,3301052,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301052-shove-medium,3301052,shifted,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301052-shove-high,3301052,shifted,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,holding
+3301053-grip-low,3301053,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301053-grip-medium,3301053,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301053-grip-high,3301053,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301053-shove-low,3301053,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301053-shove-medium,3301053,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301053-shove-high,3301053,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301054-grip-low,3301054,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301054-grip-medium,3301054,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301054-grip-high,3301054,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301054-shove-low,3301054,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,holding,holding,holding
+3301054-shove-medium,3301054,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301054-shove-high,3301054,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,holding,holding,holding
+3301055-grip-low,3301055,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301055-grip-medium,3301055,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301055-grip-high,3301055,shifted,grip,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301055-shove-low,3301055,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked,holding,stacked
+3301055-shove-medium,3301055,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301055-shove-high,3301055,shifted,shove,high,not stacked,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301056-grip-low,3301056,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301056-grip-medium,3301056,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301056-grip-high,3301056,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301056-shove-low,3301056,shifted,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301056-shove-medium,3301056,shifted,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301056-shove-high,3301056,shifted,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301057-grip-low,3301057,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301057-grip-medium,3301057,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301057-grip-high,3301057,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301057-shove-low,3301057,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301057-shove-medium,3301057,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301057-shove-high,3301057,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301058-grip-low,3301058,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301058-grip-medium,3301058,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301058-grip-high,3301058,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301058-shove-low,3301058,shifted,shove,low,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,stacked,stacked,stacked,stacked
+3301058-shove-medium,3301058,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301058-shove-high,3301058,shifted,shove,high,not stacked,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301059-grip-low,3301059,shifted,grip,low,holding,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301059-grip-medium,3301059,shifted,grip,medium,holding,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301059-grip-high,3301059,shifted,grip,high,holding,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301059-shove-low,3301059,shifted,shove,low,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301059-shove-medium,3301059,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301059-shove-high,3301059,shifted,shove,high,not stacked,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding
+3301060-grip-low,3301060,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301060-grip-medium,3301060,shifted,grip,medium,not stacked,not stacked,not stacked,stacked,stacked,not stacked,stacked,stacked,stacked,stacked,not stacked,not stacked
+3301060-grip-high,3301060,shifted,grip,high,not stacked,not stacked,not stacked,stacked,stacked,not stacked,stacked,stacked,not stacked,stacked,not stacked,not stacked
+3301060-shove-low,3301060,shifted,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301060-shove-medium,3301060,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301060-shove-high,3301060,shifted,shove,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301061-grip-low,3301061,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301061-grip-medium,3301061,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301061-grip-high,3301061,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301061-shove-low,3301061,shifted,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301061-shove-medium,3301061,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301061-shove-high,3301061,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301062-grip-low,3301062,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301062-grip-medium,3301062,shifted,grip,medium,not stacked,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding
+3301062-grip-high,3301062,shifted,grip,high,not stacked,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding,holding
+3301062-shove-low,3301062,shifted,shove,low,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,stacked,stacked,holding,stacked
+3301062-shove-medium,3301062,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301062-shove-high,3301062,shifted,shove,high,not stacked,holding,stacked,holding,stacked,holding,holding,holding,holding,stacked,holding,stacked
+3301063-grip-low,3301063,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301063-grip-medium,3301063,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301063-grip-high,3301063,shifted,grip,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301063-shove-low,3301063,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301063-shove-medium,3301063,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301063-shove-high,3301063,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301064-grip-low,3301064,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301064-grip-medium,3301064,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301064-grip-high,3301064,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301064-shove-low,3301064,shifted,shove,low,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301064-shove-medium,3301064,shifted,shove,medium,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301064-shove-high,3301064,shifted,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301065-grip-low,3301065,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301065-grip-medium,3301065,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301065-grip-high,3301065,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301065-shove-low,3301065,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301065-shove-medium,3301065,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked,holding,holding
+3301065-shove-high,3301065,shifted,shove,high,not stacked,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301066-grip-low,3301066,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301066-grip-medium,3301066,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301066-grip-high,3301066,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301066-shove-low,3301066,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301066-shove-medium,3301066,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301066-shove-high,3301066,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301067-grip-low,3301067,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301067-grip-medium,3301067,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301067-grip-high,3301067,shifted,grip,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301067-shove-low,3301067,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301067-shove-medium,3301067,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,holding,stacked
+3301067-shove-high,3301067,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,holding,holding,holding,holding
+3301068-grip-low,3301068,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301068-grip-medium,3301068,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301068-grip-high,3301068,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301068-shove-low,3301068,shifted,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301068-shove-medium,3301068,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301068-shove-high,3301068,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301069-grip-low,3301069,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301069-grip-medium,3301069,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301069-grip-high,3301069,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301069-shove-low,3301069,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301069-shove-medium,3301069,shifted,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301069-shove-high,3301069,shifted,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301070-grip-low,3301070,shifted,grip,low,holding,holding,stacked,holding,stacked,holding,holding,holding,holding,stacked,holding,stacked
+3301070-grip-medium,3301070,shifted,grip,medium,holding,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301070-grip-high,3301070,shifted,grip,high,holding,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301070-shove-low,3301070,shifted,shove,low,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301070-shove-medium,3301070,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301070-shove-high,3301070,shifted,shove,high,not stacked,holding,stacked,holding,stacked,holding,stacked,holding,holding,holding,holding,holding
+3301071-grip-low,3301071,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301071-grip-medium,3301071,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301071-grip-high,3301071,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301071-shove-low,3301071,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301071-shove-medium,3301071,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,stacked,stacked,stacked
+3301071-shove-high,3301071,shifted,shove,high,not stacked,not stacked,stacked,not stacked,stacked,not stacked,stacked,not stacked,not stacked,stacked,not stacked,stacked
+3301072-grip-low,3301072,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301072-grip-medium,3301072,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,holding,holding,stacked,stacked,stacked,stacked
+3301072-grip-high,3301072,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301072-shove-low,3301072,shifted,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301072-shove-medium,3301072,shifted,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301072-shove-high,3301072,shifted,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301073-grip-low,3301073,shifted,grip,low,not stacked,not stacked,stacked,not stacked,stacked,holding,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301073-grip-medium,3301073,shifted,grip,medium,not stacked,not stacked,holding,not stacked,holding,holding,holding,not stacked,not stacked,holding,not stacked,holding
+3301073-grip-high,3301073,shifted,grip,high,not stacked,not stacked,holding,not stacked,holding,holding,holding,not stacked,not stacked,holding,not stacked,holding
+3301073-shove-low,3301073,shifted,shove,low,holding,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301073-shove-medium,3301073,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301073-shove-high,3301073,shifted,shove,high,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301074-grip-low,3301074,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301074-grip-medium,3301074,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301074-grip-high,3301074,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,stacked,stacked,stacked,stacked
+3301074-shove-low,3301074,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301074-shove-medium,3301074,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301074-shove-high,3301074,shifted,shove,high,not stacked,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301075-grip-low,3301075,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301075-grip-medium,3301075,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301075-grip-high,3301075,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301075-shove-low,3301075,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301075-shove-medium,3301075,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301075-shove-high,3301075,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301076-grip-low,3301076,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301076-grip-medium,3301076,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301076-grip-high,3301076,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301076-shove-low,3301076,shifted,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301076-shove-medium,3301076,shifted,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301076-shove-high,3301076,shifted,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301077-grip-low,3301077,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301077-grip-medium,3301077,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301077-grip-high,3301077,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301077-shove-low,3301077,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301077-shove-medium,3301077,shifted,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301077-shove-high,3301077,shifted,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301078-grip-low,3301078,shifted,grip,low,holding,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301078-grip-medium,3301078,shifted,grip,medium,holding,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301078-grip-high,3301078,shifted,grip,high,holding,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301078-shove-low,3301078,shifted,shove,low,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,holding,holding,holding
+3301078-shove-medium,3301078,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301078-shove-high,3301078,shifted,shove,high,not stacked,holding,stacked,holding,stacked,holding,stacked,holding,not stacked,not stacked,holding,holding
+3301079-grip-low,3301079,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,not stacked,stacked,stacked
+3301079-grip-medium,3301079,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301079-grip-high,3301079,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301079-shove-low,3301079,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked
+3301079-shove-medium,3301079,shifted,shove,medium,not stacked,not stacked,stacked,not stacked,stacked,not stacked,stacked,not stacked,not stacked,stacked,not stacked,stacked
+3301079-shove-high,3301079,shifted,shove,high,not stacked,not stacked,stacked,not stacked,stacked,not stacked,stacked,stacked,not stacked,stacked,not stacked,not stacked
+3301080-grip-low,3301080,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301080-grip-medium,3301080,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked
+3301080-grip-high,3301080,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301080-shove-low,3301080,shifted,shove,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301080-shove-medium,3301080,shifted,shove,medium,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301080-shove-high,3301080,shifted,shove,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301081-grip-low,3301081,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301081-grip-medium,3301081,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301081-grip-high,3301081,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301081-shove-low,3301081,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301081-shove-medium,3301081,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301081-shove-high,3301081,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301082-grip-low,3301082,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301082-grip-medium,3301082,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301082-grip-high,3301082,shifted,grip,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301082-shove-low,3301082,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301082-shove-medium,3301082,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301082-shove-high,3301082,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301083-grip-low,3301083,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301083-grip-medium,3301083,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301083-grip-high,3301083,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301083-shove-low,3301083,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301083-shove-medium,3301083,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301083-shove-high,3301083,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301084-grip-low,3301084,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301084-grip-medium,3301084,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301084-grip-high,3301084,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301084-shove-low,3301084,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301084-shove-medium,3301084,shifted,shove,medium,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301084-shove-high,3301084,shifted,shove,high,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301085-grip-low,3301085,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301085-grip-medium,3301085,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301085-grip-high,3301085,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301085-shove-low,3301085,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301085-shove-medium,3301085,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301085-shove-high,3301085,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301086-grip-low,3301086,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301086-grip-medium,3301086,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301086-grip-high,3301086,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301086-shove-low,3301086,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301086-shove-medium,3301086,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301086-shove-high,3301086,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301087-grip-low,3301087,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301087-grip-medium,3301087,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301087-grip-high,3301087,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301087-shove-low,3301087,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301087-shove-medium,3301087,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301087-shove-high,3301087,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301088-grip-low,3301088,shifted,grip,low,holding,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301088-grip-medium,3301088,shifted,grip,medium,holding,holding,stacked,holding,stacked,holding,holding,holding,holding,stacked,holding,stacked
+3301088-grip-high,3301088,shifted,grip,high,holding,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301088-shove-low,3301088,shifted,shove,low,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,stacked,stacked,not stacked,stacked
+3301088-shove-medium,3301088,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,holding,stacked,holding,holding,stacked,stacked,stacked
+3301088-shove-high,3301088,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,holding,stacked,holding,stacked,stacked,stacked,stacked
+3301089-grip-low,3301089,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301089-grip-medium,3301089,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,holding,stacked,stacked
+3301089-grip-high,3301089,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301089-shove-low,3301089,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301089-shove-medium,3301089,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301089-shove-high,3301089,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301090-grip-low,3301090,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301090-grip-medium,3301090,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301090-grip-high,3301090,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301090-shove-low,3301090,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301090-shove-medium,3301090,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301090-shove-high,3301090,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301091-grip-low,3301091,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301091-grip-medium,3301091,shifted,grip,medium,not stacked,holding,holding,holding,holding,holding,not stacked,not stacked,holding,stacked,holding,stacked
+3301091-grip-high,3301091,shifted,grip,high,not stacked,holding,holding,holding,holding,holding,not stacked,not stacked,not stacked,not stacked,holding,stacked
+3301091-shove-low,3301091,shifted,shove,low,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301091-shove-medium,3301091,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301091-shove-high,3301091,shifted,shove,high,not stacked,holding,holding,holding,holding,holding,holding,holding,holding,stacked,holding,stacked
+3301092-grip-low,3301092,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301092-grip-medium,3301092,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301092-grip-high,3301092,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301092-shove-low,3301092,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked,not stacked,stacked
+3301092-shove-medium,3301092,shifted,shove,medium,not stacked,not stacked,stacked,not stacked,stacked,not stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301092-shove-high,3301092,shifted,shove,high,holding,not stacked,stacked,not stacked,stacked,holding,stacked,not stacked,not stacked,stacked,not stacked,stacked
+3301093-grip-low,3301093,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301093-grip-medium,3301093,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301093-grip-high,3301093,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301093-shove-low,3301093,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301093-shove-medium,3301093,shifted,shove,medium,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301093-shove-high,3301093,shifted,shove,high,holding,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301094-grip-low,3301094,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301094-grip-medium,3301094,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301094-grip-high,3301094,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301094-shove-low,3301094,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301094-shove-medium,3301094,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301094-shove-high,3301094,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301095-grip-low,3301095,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301095-grip-medium,3301095,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301095-grip-high,3301095,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,holding,holding,stacked,stacked
+3301095-shove-low,3301095,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301095-shove-medium,3301095,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301095-shove-high,3301095,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301096-grip-low,3301096,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301096-grip-medium,3301096,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301096-grip-high,3301096,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301096-shove-low,3301096,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,not stacked,stacked
+3301096-shove-medium,3301096,shifted,shove,medium,not stacked,not stacked,stacked,not stacked,stacked,holding,not stacked,stacked,stacked,stacked,not stacked,not stacked
+3301096-shove-high,3301096,shifted,shove,high,not stacked,not stacked,stacked,not stacked,stacked,not stacked,stacked,not stacked,not stacked,not stacked,stacked,stacked
+3301097-grip-low,3301097,shifted,grip,low,holding,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301097-grip-medium,3301097,shifted,grip,medium,holding,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301097-grip-high,3301097,shifted,grip,high,holding,holding,stacked,holding,stacked,holding,stacked,not stacked,holding,stacked,holding,stacked
+3301097-shove-low,3301097,shifted,shove,low,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301097-shove-medium,3301097,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301097-shove-high,3301097,shifted,shove,high,not stacked,holding,stacked,holding,stacked,holding,holding,holding,holding,stacked,holding,holding
+3301098-grip-low,3301098,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301098-grip-medium,3301098,shifted,grip,medium,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,stacked,not stacked,stacked
+3301098-grip-high,3301098,shifted,grip,high,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,not stacked,stacked,not stacked,stacked
+3301098-shove-low,3301098,shifted,shove,low,not stacked,holding,stacked,holding,stacked,holding,stacked,stacked,holding,stacked,holding,stacked
+3301098-shove-medium,3301098,shifted,shove,medium,not stacked,holding,stacked,holding,stacked,holding,stacked,holding,holding,stacked,holding,stacked
+3301098-shove-high,3301098,shifted,shove,high,not stacked,holding,holding,holding,holding,holding,holding,holding,holding,stacked,holding,stacked
+3301099-grip-low,3301099,shifted,grip,low,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301099-grip-medium,3301099,shifted,grip,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301099-grip-high,3301099,shifted,grip,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301099-shove-low,3301099,shifted,shove,low,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301099-shove-medium,3301099,shifted,shove,medium,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
+3301099-shove-high,3301099,shifted,shove,high,not stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked,stacked
