@@ -66,7 +66,7 @@
 .squares i { aspect-ratio: 1; border: 1.5px solid #7f8c91; }
 .squares .on { border: 0; background: var(--teal); }
 .wide-result .bar { height: 26px; background: linear-gradient(#aab6ba, #aab6ba) no-repeat 0 50% / 100% 1px; }
-.wide-result .bar i { display: block; width: calc(var(--k) * 100% / 288); height: 100%; border-radius: 0 4px 4px 0; background: var(--teal); }
+.wide-result .bar i { display: block; width: calc(var(--k) * 100% / 600); height: 100%; border-radius: 0 4px 4px 0; background: var(--teal); }
 .wide-result { grid-template-columns: minmax(0, 1fr) 150px; }
 .before { margin: 44px 0 8px; padding-top: 22px; border-top: 1px solid var(--rule); font-size: 22px; line-height: 1.25; }
 .study-copy p + p:not(.links, .lineage) { margin-top: 12px; }
