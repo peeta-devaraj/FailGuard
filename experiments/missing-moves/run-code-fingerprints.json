@@ -1,0 +1,12 @@
+{
+ "status": "frozen before any main-run or rehearsal step",
+ "utc": "2026-12-23T16:17:51.416453+00:00",
+ "files_sha256": {
+  "moves.py": "4b62e580e90f59277efae3926a285b8644c02aecb17819ef24310725073724d1",
+  "versions.py": "0138e9aebe260fd53ac543a1d5550efb534684d26dad9cdf76a9ed0a932570bb",
+  "run_main.py": "8ed351368335a3b79c4d9af3bc196850afb8b749361c2225d5535b426013dd32",
+  "analysis.py": "5ce40eb8cb9f466e781a71141e290f9e1da42857a8787d2fd715ced24b128cc8",
+  "supervise.py": "41209534f49b29ec0b8e51159ecddf386a09e2e6a12e1c71e924652e70524173",
+  "test_main.py": "8b85c0fd8ba1c06e5017186ed9cdb69d08165ae888e30c59fc867e4f261b5fb3"
+ }
+}

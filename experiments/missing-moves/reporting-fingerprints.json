@@ -1,0 +1,14 @@
+{
+ "status": "locked before the main run",
+ "utc": "2026-12-24T05:12:36.680521+00:00",
+ "files_sha256": {
+  "PLAN.md": "8da60b33b01789a10996205ab79e819186712afec6d9bbacfa797b05c68de8a8",
+  "main/frozen.json": "f805852e5708e76f9816188408a71d76955ded7ea503a1ba80e99286e155299f",
+  "reporting/pack.py": "0975e250dc8586d002ac254b4ad288d5c18cab1d05819009cb7ce2f68eb9594a",
+  "reporting/report.py": "8501c605089c91ec6270877860d1fbdac0de454ecdea011b6318ff336005f5cd",
+  "reporting/test_reporting.py": "01166afacc44587c0ff7bc9260c424a7254d81f65a92ce5c57ee4ff53ae56368",
+  "reporting/template/recount.py": "1f1a3c328983ab089d90eb697560b6db797bc983ab2b4e4c92ba2f9687da171d",
+  "reporting/template/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+  "reporting/template/NOTICE": "9a4c107814a5d7165eb77e2db9ebec25d4ef7d1be013b144db25acbea576e548"
+ }
+}
